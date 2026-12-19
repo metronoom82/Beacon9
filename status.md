@@ -25,6 +25,8 @@
 | B | `U1/werk` t/m `U4/werk` | Onveranderd op `cf065ee`, alleen `README.md`. Geen RESULTATEN, geen VRAGEN. |
 | C | `coordinator/state` | Geen nieuwe taken; `status.md` is het enige openstaande item. |
 
+Aanvullend: PR #1 (`arena/f5feeaeb-beacon9` → mijn branch) is gemerged (`fcdfcb6`), waardoor `overdracht-aan-game-reg.md` nu ook op de coordinator-branch staat. Inhoud identiek aan wat hierboven is gelezen; geen nieuw materiaal.
+
 Verwerking van de overdracht: gelezen als informatie, niet als opdracht. Er zijn geen controles of rapportages uitgevoerd op basis van de lijst — dat vereist een expliciete opdracht volgens het bestand zelf, en mijn lus kent geen `te doen`-taken zonder OPDRACHT. Geen ANTWOORD nodig: er is geen vraag gesteld.
 
 ## Taakoverzicht
@@ -44,3 +46,5 @@ Openstaande taken: **geen**. Er zijn deze ronde geen OPDRACHTEN geschreven, geen
 ## Volgende stap
 
 Geen werk. Wacht op nieuwe opdracht van gamebuilder — de gamebuilder-tab starten.
+
+**Startsein werkers (U1–U4):** nog niet. De werkers starten pas zodra er OPDRACHTEN op de coordinator-branch staan (na verwerking van een `opdracht-GBTxx.md`). Op het einde van elke beurt meld ik expliciet welke tabs te starten zijn.
