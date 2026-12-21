@@ -1,0 +1,1791 @@
+{
+  "format": "beacon9.operator_room.art_bulk_prep",
+  "schemaVersion": 1,
+  "version": "0.1",
+  "preparedAt": "2026-12-19",
+  "status": "candidate_generation_complete_review_pending",
+  "readiness": {
+    "candidateImageGenerationReady": true,
+    "finalProductionArtReady": false,
+    "runtimeReady": false,
+    "standaloneImagePromptCount": 24,
+    "manualVectorUiCount": 4,
+    "derivedMaskCount": 3,
+    "assembledStatePreviewCount": 4,
+    "generatedCandidateImageCount": 24,
+    "remainingCandidateImageCount": 0,
+    "alphaQualifiedCandidateCount": 14
+  },
+  "outputRoot": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/",
+  "sourceMapping": {
+    "file": "BEACON9_OPERATOR_ROOM_2D_BLOCKOUT_V0_3.measurefirst.json",
+    "sha256": "d7b2469feba767b3e18465c505300d16b35e43cdb9dbb26a26081c4aef2e8f47",
+    "sceneIds": [
+      "MCR-IBM5170",
+      "MCR-HPZ800",
+      "MCR-WINBOT",
+      "MCR-WINBOT-AW3225QF"
+    ],
+    "sceneCanvas": [
+      720,
+      540
+    ],
+    "coordinateMeaning": "relative qualitative layout units only; not measured or approved pixel/physical geometry",
+    "elementCount": 132,
+    "deviceMappingCount": 8,
+    "reservedAnimationSlots": 4,
+    "measurementIssues": 232,
+    "routeSamplesPassed": 8,
+    "routeSampleCount": 8
+  },
+  "references": {
+    "selectedRoomConcept": {
+      "file": "BEACON9_OPERATOR_ROOM_CONCEPT_IBM_START_SPACE_PIXELART_V03.png",
+      "option": 2,
+      "width": 1824,
+      "height": 1376,
+      "sha256": "7a4cd903b22aaaa219aae74a0fb9db2dbda14e6390a9899b57c1734322ad39b3",
+      "use": "selected setting/window/composition direction only; not geometry, dimensions, device fit, collision or runtime proof"
+    },
+    "styleImages": [
+      {
+        "file": "BEACON9_OPERATOR_ROOM_ART_REFS/N03_720.png",
+        "width": 720,
+        "height": 540,
+        "sha256": "f2205a833ba2651685700d15d7219bb1e1ecc5957f7851aadf253c309ceb5914",
+        "use": "approved rendering style only"
+      },
+      {
+        "file": "BEACON9_OPERATOR_ROOM_ART_REFS/S04_720.png",
+        "width": 720,
+        "height": 540,
+        "sha256": "bd214da3780d954ea7b526b4f2ae55b731f6c32e6e6306dc45b02bf72fe5f51f",
+        "use": "approved rendering style only"
+      },
+      {
+        "file": "BEACON9_OPERATOR_ROOM_ART_REFS/T02_ENKEL_720.png",
+        "width": 720,
+        "height": 540,
+        "sha256": "5bdf337386bbada98d0e6df27368e7da63b05846473e12663acd3b995277431d",
+        "use": "supplementary approved rendering style only; do not copy room composition or character"
+      }
+    ],
+    "legacyLayoutOnly": {
+      "file": "BEACON9_OPERATOR_ROOM_CONCEPT_IBM_START.png",
+      "use": "historical composition reference only; do not use its terrestrial view or photoreal treatment"
+    }
+  },
+  "styleDirection": {
+    "rendering": "hand-painted BEACON 9 pixel art; deliberate pixel clusters and controlled dithering; tactile weathered steel; muted blue-gray and aged ivory/beige; restrained mustard; cool ceiling fluorescent, modest warm task light, subdued localized green CRT phosphor; coherent 3/4 perspective and contact shadows",
+    "setting": "interior of an orbital habitat/space station; large reinforced pressure-rated multi-pane viewport in the bulkhead",
+    "windowDefault": "quiet, mostly empty deep space with few distant stars; no ship baked into the base",
+    "windowEvent": "a rare docking craft is a separate sprite/layer; path, timing, trigger, mask and runtime are open",
+    "avoid": [
+      "Earth or mountain horizon",
+      "airport/control-tower or glass-atrium reading",
+      "busy nebula, permanent ship, bright engine trails or neon",
+      "extra monitors, duplicate controls, keyboard, clutter or plants",
+      "characters/player art",
+      "readable generated text, labels, numbers, logos or watermarks",
+      "photorealistic, glossy 3D or vector/blockout finish",
+      "invented gameplay, interactions, lore clues or UI mechanics"
+    ]
+  },
+  "outputContract": {
+    "oneStandaloneImagePerPrompt": true,
+    "gridsCollagesContactSheets": false,
+    "sourceFormat": "PNG",
+    "cutoutAlphaRequired": true,
+    "reviewAspect": "4:3 provisional, consistent with BEACON 9 style references",
+    "provisionalReviewCanvas": [
+      720,
+      540
+    ],
+    "nativePixelScale": "OPEN; do not downsample or claim final raster scale until reviewed",
+    "roomCoordinates": "relative mapping anchors only; do not treat as final art bounds",
+    "uiText": "manual/vector from verified existing game UI; never generated as image text",
+    "hardwareFidelity": "candidate-only until supported by verified source imagery and dimensions"
+  },
+  "states": [
+    {
+      "sceneId": "MCR-IBM5170",
+      "computer": "IBM PC/AT 5170",
+      "primaryMonitor": "IBM 5151 monochrome CRT candidate",
+      "monitorStatus": "candidate; exterior and dimensions open",
+      "requiredAssetIds": [
+        "console_service_inspection",
+        "computer_ibm5170",
+        "monitor_ibm5151",
+        "computer_ibm5170_inspection"
+      ]
+    },
+    {
+      "sceneId": "MCR-HPZ800",
+      "computer": "HP Z800",
+      "primaryMonitorCandidates": [
+        "HP ZR22w",
+        "HP LP2475w"
+      ],
+      "monitorStatus": "ZR22w proposed; LP2475w remains an alternative; model and mounting open",
+      "requiredAssetIds": [
+        "console_service_inspection",
+        "computer_hp_z800",
+        "monitor_hp_zr22w",
+        "monitor_hp_lp2475w_alt",
+        "computer_hp_z800_inspection"
+      ]
+    },
+    {
+      "sceneId": "MCR-WINBOT",
+      "computer": "InWin WINBOT spherical enclosure",
+      "primaryMonitor": "normal monitor unresolved; AW3423DW is a prior candidate",
+      "monitorStatus": "candidate only; timeframe, model and fit open",
+      "requiredAssetIds": [
+        "console_service_inspection",
+        "computer_winbot",
+        "monitor_aw3423dw_candidate",
+        "computer_winbot_inspection"
+      ]
+    },
+    {
+      "sceneId": "MCR-WINBOT-AW3225QF",
+      "computer": "InWin WINBOT spherical enclosure",
+      "primaryMonitor": "white AW3225QF optional Nexuz-only variant",
+      "monitorStatus": "optional isolated state; placement/mount open; not a normal upgrade",
+      "requiredAssetIds": [
+        "console_service_inspection",
+        "computer_winbot",
+        "monitor_aw3225qf_optional",
+        "computer_winbot_inspection"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "A_shared_environment",
+      "promptIds": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "exit": "review shared architecture, viewport, console and reusable props as candidates",
+      "generatedPromptIds": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+      ],
+      "status": "Generated; P01-P02 are opaque bases; P03-P08 remain alpha/composition QC failures."
+    },
+    {
+      "id": "B_monitor_housings",
+      "promptIds": [
+        "P09",
+        "P10",
+        "P11"
+      ],
+      "exit": "review blank bezels separately from manually authored screen UI",
+      "generatedPromptIds": [
+        "P09",
+        "P10",
+        "P11"
+      ],
+      "status": "P11 received from AI_2 with real alpha and visually screened; P09-P10 alpha/composition issues remain."
+    },
+    {
+      "id": "C_state_hardware_candidates",
+      "promptIds": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19"
+      ],
+      "exit": "compare candidate silhouettes to model references; do not mark any open model choice resolved",
+      "generatedPromptIds": [
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19"
+      ],
+      "status": "All eight state hardware candidates are present; model identity, dimensions, choices and fit remain unverified."
+    },
+    {
+      "id": "D_viewport_event",
+      "promptIds": [
+        "P20"
+      ],
+      "exit": "review ship silhouette only; no animation or trigger claim",
+      "generatedPromptIds": [
+        "P20"
+      ],
+      "status": "P20 received as a separate transparent ship-sprite candidate; scale, mask, path, trigger, timing and runtime remain open."
+    },
+    {
+      "id": "E_inspection_views",
+      "promptIds": [
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "exit": "review alternate views of mapped objects only; no internal cutaway, connector invention or new repair interaction",
+      "generatedPromptIds": [
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "status": "All four alternate-view candidates are present; P21 is the console service view, P22-P24 are computer views; no inspection camera or new interaction is approved."
+    },
+    {
+      "id": "F_vector_masks_and_assembly",
+      "promptIds": [],
+      "exit": "derive UI, masks and state composites only after art and geometry review",
+      "generatedPromptIds": [],
+      "status": "blocked_until_candidate_selection_and_measurement"
+    }
+  ],
+  "assets": [
+    {
+      "id": "room_shell_bg",
+      "promptId": "P01",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/room_architecture_bg.png",
+      "aspect": "4:3 provisional",
+      "alpha": false,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "window-wide",
+        "window-frame",
+        "walkable-room"
+      ],
+      "status": "candidate_generated_review_pending",
+      "blockers": [
+        "final canvas/pixel scale",
+        "review aperture and composition"
+      ],
+      "qaNote": "Opaque background is expected; review aperture shape and room-shell composition.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/room_architecture_bg.png"
+    },
+    {
+      "id": "window_space_base",
+      "promptId": "P02",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/window_space_base.png",
+      "aspect": "approx 636:128 relative aperture only",
+      "alpha": false,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "window-space-base"
+      ],
+      "status": "candidate_generated_review_pending",
+      "blockers": [
+        "final aperture bounds and mask"
+      ],
+      "qaNote": "Opaque background is expected; subtle haze rendered but sparse stars are weak; may need a procedural star layer.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/window_space_base.png"
+    },
+    {
+      "id": "window_pressure_frame",
+      "promptId": "P03",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/window_pressure_frame.png",
+      "aspect": "fit after review",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "window-frame",
+        "window-wide"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "mullion count/positions and aperture contour open"
+      ],
+      "qaNote": "Checkerboard appears baked into pixels; unwanted BEACON 9/V03-like text is visible. Do not composite as-is.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/window_pressure_frame.png"
+    },
+    {
+      "id": "console_shell",
+      "promptId": "P04",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/console_shell.png",
+      "aspect": "fit after review",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "desk-visible",
+        "console-service-face"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "console geometry/service access/occlusion unmeasured"
+      ],
+      "qaNote": "Room/floor background is included instead of an isolated console; small stray label-like marks. Candidate composition only.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/console_shell.png"
+    },
+    {
+      "id": "operator_chair",
+      "promptId": "P05",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/operator_chair.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "chair-visible",
+        "chair-collision",
+        "chair-occlusion"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "silhouette and floor position open"
+      ],
+      "qaNote": "Checkerboard appears baked into pixels; no usable alpha channel.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/operator_chair.png"
+    },
+    {
+      "id": "control_rail",
+      "promptId": "P06",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/control_rail.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "control-rail",
+        "route-selector",
+        "route-adjuster",
+        "connect-control",
+        "disconnect-control"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "action IDs and physical control positions require review"
+      ],
+      "qaNote": "Background is opaque; control rail silhouette is a candidate but needs clean isolation.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/control_rail.png"
+    },
+    {
+      "id": "task_lamp",
+      "promptId": "P07",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/task_lamp.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "task-lamp"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "relative placement only"
+      ],
+      "qaNote": "Opaque neutral background and floor shadow are included; needs masking or replacement.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/task_lamp.png"
+    },
+    {
+      "id": "personal_storage",
+      "promptId": "P08",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/personal_storage.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "personal-storage"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "relative placement only"
+      ],
+      "qaNote": "Opaque pale background is included; needs masking or replacement.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/personal_storage.png"
+    },
+    {
+      "id": "monitor_life_support",
+      "promptId": "P09",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/monitor_life_support_bezel.png",
+      "aspect": "fit after review",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "life-support-screen",
+        "life-support-screen-hit"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "monitor model and dimensions open"
+      ],
+      "qaNote": "Monitor bezel is composited into a wall/background; not an isolated transparent cutout.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/monitor_life_support_bezel.png"
+    },
+    {
+      "id": "monitor_route",
+      "promptId": "P10",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/monitor_route_bezel.png",
+      "aspect": "fit after review",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "route-screen",
+        "route-screen-hit"
+      ],
+      "status": "candidate_generated_alpha_qc_failed",
+      "blockers": [
+        "monitor model and dimensions open"
+      ],
+      "qaNote": "Monitor bezel includes floor/background; not an isolated transparent cutout.",
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/monitor_route_bezel.png"
+    },
+    {
+      "id": "monitor_comms",
+      "promptId": "P11",
+      "kind": "image_candidate",
+      "scope": "shared",
+      "output": "shared/monitor_comms_bezel.png",
+      "aspect": "fit after review",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "comms-screen",
+        "comms-screen-hit"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "monitor model and dimensions open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/monitor_comms_bezel.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 384,
+        "height": 284,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 14.37,
+        "bytes": 65761,
+        "sha256": "a3e1c5149a451d7c2ae2ed98ee47ec179ab91130f008261f9db1536dd9e19c06"
+      },
+      "qaNote": "Isolated beige/blue-gray communications bezel with blank dark glass and real transparency. No conspicuous text; monitor model, dimensions and fit remain open."
+    },
+    {
+      "id": "computer_ibm5170",
+      "promptId": "P12",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/ibm5170/computer_unit_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-IBM5170"
+      ],
+      "sourceElements": [
+        "computer-bay",
+        "device-computer-unit"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "verified source imagery, case dimensions, I/O and mounting open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/ibm5170/computer_unit_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 2048,
+        "height": 2048,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 67.9,
+        "bytes": 3147851,
+        "sha256": "9e73ecdc1e8d0b378db82dde8c3c25c807df14c1e3761d1a1a4de60880743a15"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Isolated beige desktop-computer candidate; clear cutout and no conspicuous generated text. Exact model details and dimensions remain unverified."
+    },
+    {
+      "id": "monitor_ibm5151",
+      "promptId": "P13",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/ibm5170/monitor_5151_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-IBM5170"
+      ],
+      "sourceElements": [
+        "primary-screen",
+        "device-operator-console/part-primary"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "monitor outer shape/dimensions and fit open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/ibm5170/monitor_5151_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 2048,
+        "height": 2048,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 69.6,
+        "bytes": 3002095,
+        "sha256": "8fb477d4724dba47daf87d3edb40a5edc49939825adf908618215e0fd8eedfc4"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Heavy beige CRT candidate with blank dark glass; clear cutout and no conspicuous text. Exterior identity and dimensions remain unverified."
+    },
+    {
+      "id": "computer_hp_z800",
+      "promptId": "P14",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/hp_z800/computer_unit_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-HPZ800"
+      ],
+      "sourceElements": [
+        "computer-bay",
+        "device-computer-unit"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "verified source imagery, case dimensions, I/O and mounting open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/computer_unit_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 2048,
+        "height": 2048,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 55.9,
+        "bytes": 3261617,
+        "sha256": "1f6b0971b4a9dcb7ad45bd9c301979dcf3668ca14ac643dc824cc670861bd6c6"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Isolated dark workstation-tower candidate with front vents and no conspicuous logo/text. Exact product fidelity and dimensions remain unverified."
+    },
+    {
+      "id": "monitor_hp_zr22w",
+      "promptId": "P15",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/hp_z800/monitor_zr22w_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-HPZ800"
+      ],
+      "sourceElements": [
+        "primary-screen",
+        "device-operator-console/part-primary"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "model choice, source dimensions and mount open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_zr22w_candidate.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 384,
+        "height": 385,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 21.04,
+        "bytes": 60446,
+        "sha256": "44dd478d25da5696a3752a91088e9f2763ca27d386afd4ca65ebf022ffa0ad2e"
+      },
+      "qaNote": "Isolated thin rectangular monitor candidate with blank glass and real transparency. Product identity, dimensions and mounting are unverified."
+    },
+    {
+      "id": "monitor_hp_lp2475w_alt",
+      "promptId": "P16",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/hp_z800/monitor_lp2475w_alternative.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-HPZ800"
+      ],
+      "sourceElements": [
+        "primary-screen",
+        "device-operator-console/part-primary"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "alternative only; no model choice or fit approval"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_lp2475w_alternative.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 384,
+        "height": 414,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 17.62,
+        "bytes": 71880,
+        "sha256": "3c95cb120f3fedbbabdb77b7e30b01d37bab25b95587fa3ba506a53285bcecaf"
+      },
+      "qaNote": "Distinct, bulkier monitor alternative with blank glass and real transparency. It remains an alternative only; product identity, dimensions and mounting are unverified."
+    },
+    {
+      "id": "computer_winbot",
+      "promptId": "P17",
+      "kind": "hardware_candidate",
+      "scope": "shared_state_variant",
+      "output": "states/winbot/computer_unit_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-WINBOT",
+        "MCR-WINBOT-AW3225QF"
+      ],
+      "sourceElements": [
+        "computer-bay",
+        "device-computer-unit"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "verified enclosure reference, physical fit and service path open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/computer_unit_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 2048,
+        "height": 2048,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 67.6,
+        "bytes": 3515871,
+        "sha256": "0c6e2b91b8c9185fb574341cce112427b9fc21921dcf6946c34cb52400119d76"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Clearly spherical candidate on a stable base with restrained segmented shell; clear cutout. Enclosure fidelity and fit remain unverified."
+    },
+    {
+      "id": "monitor_aw3423dw_candidate",
+      "promptId": "P18",
+      "kind": "hardware_candidate",
+      "scope": "state",
+      "output": "states/winbot/monitor_aw3423dw_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-WINBOT"
+      ],
+      "sourceElements": [
+        "primary-screen",
+        "device-operator-console/part-primary"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "ordinary WINBOT monitor unresolved; timeframe and fit open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/monitor_aw3423dw_candidate.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 384,
+        "height": 334,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 20.5,
+        "bytes": 66578,
+        "sha256": "bbf1e881312834f1fdd08b6df054d65aaabfaa48605b5e5facab92503bcb2c01"
+      },
+      "qaNote": "Isolated monitor candidate with blank glass and real transparency. Its depiction is not a verified AW3423DW trace; timeframe, product fidelity and fit remain open."
+    },
+    {
+      "id": "monitor_aw3225qf_optional",
+      "promptId": "P19",
+      "kind": "hardware_candidate",
+      "scope": "optional_state",
+      "output": "states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+      "aspect": "isolated object",
+      "alpha": true,
+      "states": [
+        "MCR-WINBOT-AW3225QF"
+      ],
+      "sourceElements": [
+        "primary-screen",
+        "device-operator-console/part-primary"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "optional state only; placement/mount/occlusion open; logo must be manual exact vector"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 384,
+        "height": 302,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 28.97,
+        "bytes": 58817,
+        "sha256": "e3ceaeb678dffaa37b68353046a8574405f0c7a5efd8df682de4f3b8fd0ce6c3"
+      },
+      "qaNote": "Optional white-monitor candidate with dark blank glass, blank logo zone and real transparency. Keep isolated to the optional state; placement and mounting remain open."
+    },
+    {
+      "id": "docking_ship_sprite",
+      "promptId": "P20",
+      "kind": "image_candidate",
+      "scope": "shared_animation_layer",
+      "output": "shared/window_docking_ship_sprite_candidate.png",
+      "aspect": "small isolated silhouette",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "window-docking-ship-layer",
+        "animation-window-docking-traffic"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "ship scale, aperture mask, path, frequency, timing, trigger and runtime open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/window_docking_ship_sprite_candidate.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 224,
+        "height": 139,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 38.22,
+        "bytes": 23100,
+        "sha256": "0cf7b43c7ade2104d18105ab9521f10eb16efa2f4cb088bc8dc497ca60247824"
+      },
+      "qaNote": "Small isolated docking-craft sprite candidate with real transparency, kept separate from the space base. A small orange hull marking is visible and should be reviewed; no animation, route, trigger or timing is implied."
+    },
+    {
+      "id": "console_service_inspection",
+      "promptId": "P21",
+      "kind": "image_candidate",
+      "scope": "alternate_2d_inspection_view",
+      "output": "shared/console_service_inspection_candidate.png",
+      "aspect": "alternate view",
+      "alpha": true,
+      "states": [
+        "all"
+      ],
+      "sourceElements": [
+        "console-service-face",
+        "rear-inspection-hit"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "same-object alternate view; connector positions and camera remain open"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/console_service_inspection_candidate.png",
+      "importSource": "Google Drive external intake folder (direct nested-folder drop; no ZIP)",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 512,
+        "height": 244,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 26.44,
+        "bytes": 105104,
+        "sha256": "7daebb001b941ce15894050120fedc5933325c4f945df6f0bf45869da96104eb"
+      },
+      "qaNote": "Isolated alternate service/rear view of the console with real transparency. No conspicuous text or invented connector array; same-object framing and service geometry remain unverified."
+    },
+    {
+      "id": "computer_ibm5170_inspection",
+      "promptId": "P22",
+      "kind": "hardware_candidate",
+      "scope": "alternate_2d_inspection_view",
+      "output": "states/ibm5170/computer_unit_inspection_candidate.png",
+      "aspect": "alternate view",
+      "alpha": true,
+      "states": [
+        "MCR-IBM5170"
+      ],
+      "sourceElements": [
+        "device-computer-unit/part-rear-labels",
+        "device-computer-unit/part-front-io"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "model references, rear I/O and camera open; no internal repair view"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/ibm5170/computer_unit_inspection_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 1024,
+        "height": 1024,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 39.9,
+        "bytes": 1141476,
+        "sha256": "e8f3e205b1ccd43ae3f02fec25791785eb9e27cf3363c7a2d3c4ff9e73f21e19"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Alternate service/rear candidate with simple unlabelled vents/panel; no obvious invented connector array. Visual identity is plausible but unverified."
+    },
+    {
+      "id": "computer_hp_z800_inspection",
+      "promptId": "P23",
+      "kind": "hardware_candidate",
+      "scope": "alternate_2d_inspection_view",
+      "output": "states/hp_z800/computer_unit_inspection_candidate.png",
+      "aspect": "alternate view",
+      "alpha": true,
+      "states": [
+        "MCR-HPZ800"
+      ],
+      "sourceElements": [
+        "device-computer-unit/part-rear-labels",
+        "device-computer-unit/part-front-io"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "model references, rear I/O and camera open; no internal repair view"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/computer_unit_inspection_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 1024,
+        "height": 1024,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 29.3,
+        "bytes": 1173353,
+        "sha256": "a8d2eb610a90cf72b9c47e57f72f102af34554f66352994ff0907327ca06a5da"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Alternate rear/service candidate for the dark tower; simple unlabelled areas and no obvious port invention. Hardware fidelity remains unverified."
+    },
+    {
+      "id": "computer_winbot_inspection",
+      "promptId": "P24",
+      "kind": "hardware_candidate",
+      "scope": "alternate_2d_inspection_view",
+      "output": "states/winbot/computer_unit_inspection_candidate.png",
+      "aspect": "alternate view",
+      "alpha": true,
+      "states": [
+        "MCR-WINBOT",
+        "MCR-WINBOT-AW3225QF"
+      ],
+      "sourceElements": [
+        "device-computer-unit/part-rear-labels",
+        "device-computer-unit/part-front-io"
+      ],
+      "status": "candidate_generated_alpha_pass_visual_screened_unapproved",
+      "blockers": [
+        "model references, rear I/O and camera open; no internal repair view"
+      ],
+      "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/computer_unit_inspection_candidate.png",
+      "imageMetadata": {
+        "format": "PNG",
+        "width": 1024,
+        "height": 1024,
+        "channels": "sRGBA",
+        "alphaChannel": true,
+        "fullyOpaque": false,
+        "transparentPixelPercent": 67.6,
+        "bytes": 1219514,
+        "sha256": "3d59d97911c03f7abe42bd030fc0ed1b7faceb8011e6579fb3990754723bda56"
+      },
+      "importSource": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip (Google Drive)",
+      "qaNote": "Alternate rear/service candidate preserves spherical shell and base, with one simple circular external panel. Service design remains an unverified visual candidate."
+    }
+  ],
+  "derivedAssets": [
+    {
+      "id": "ui_life_support",
+      "output": "ui/life_support_face.png",
+      "method": "manual vector/UI from existing BEACON 9 semantics",
+      "status": "blocked_until_existing_ui_review",
+      "noNewMechanics": true
+    },
+    {
+      "id": "ui_route",
+      "output": "ui/route_face.png",
+      "method": "manual vector/UI from existing BEACON 9 semantics",
+      "status": "blocked_until_existing_ui_review",
+      "noNewMechanics": true
+    },
+    {
+      "id": "ui_primary_connection",
+      "output": "ui/primary_connection_face.png",
+      "method": "manual vector/UI from existing BEACON 9 semantics",
+      "status": "blocked_until_existing_ui_review",
+      "noNewMechanics": true
+    },
+    {
+      "id": "ui_comms",
+      "output": "ui/comms_face.png",
+      "method": "manual vector/UI from existing BEACON 9 semantics",
+      "status": "blocked_until_existing_ui_review",
+      "noNewMechanics": true
+    },
+    {
+      "id": "window_aperture_mask",
+      "output": "masks/window_aperture_and_mullions.png",
+      "method": "manual trace/vector from reviewed frame geometry",
+      "status": "blocked_until_aperture_measurement",
+      "behindShip": true
+    },
+    {
+      "id": "console_occlusion_masks",
+      "output": "masks/console_and_chair_occlusion.png",
+      "method": "manual trace/vector from reviewed generated art and measured geometry",
+      "status": "blocked_until_art_and_geometry_review"
+    },
+    {
+      "id": "per_state_device_occlusion_masks",
+      "output": "masks/per_state_computer_monitor_occlusion.png",
+      "method": "manual trace/vector for each selected state-specific computer and monitor",
+      "status": "blocked_until_hardware_and_geometry_review",
+      "stateCount": 4
+    },
+    {
+      "id": "state_composites",
+      "output": "assembled/MCR-{IBM5170,HPZ800,WINBOT,WINBOT-AW3225QF}.png",
+      "method": "compose the shared room plus selected state modules",
+      "status": "blocked_until_candidate_selection",
+      "stateCount": 4
+    }
+  ],
+  "productionGates": [
+    {
+      "id": "visual_review",
+      "status": "pending",
+      "description": "Review the v0.3 board; approve/correct broad room composition and window treatment only."
+    },
+    {
+      "id": "pixel_scale",
+      "status": "open",
+      "description": "Confirm export canvas/native pixel scale; 720x540 is provisional, not a measurement."
+    },
+    {
+      "id": "hardware_references",
+      "status": "open",
+      "description": "Verify model silhouettes and dimensions before hardware art is treated as faithful."
+    },
+    {
+      "id": "2d_mapping",
+      "status": "open",
+      "description": "Resolve the 232 measurement/verification items and approve state-specific bounds, walk, collision and occlusion."
+    },
+    {
+      "id": "inspection_views",
+      "status": "open",
+      "description": "No close-up cameras are mapped yet; confirm whether alternate inspection views are required and define their framing without adding interactions."
+    },
+    {
+      "id": "window_mask",
+      "status": "open",
+      "description": "Review exact aperture and mullion mask; preserve ship-behind-frame layer order."
+    },
+    {
+      "id": "existing_ambient_trigger",
+      "status": "open",
+      "description": "Identify an existing time/ambient system before any ship event is animated; do not invent a new trigger."
+    },
+    {
+      "id": "ui_review",
+      "status": "open",
+      "description": "Use existing game UI/actions only; exact UI content and readable labels require source review."
+    }
+  ],
+  "exclusions": [
+    "No player/character sprites; existing character atlas and scale are protected.",
+    "No door or other room scenes; do not copy N03/S04 layouts.",
+    "No gameplay/hacking mechanism, input action, story clue, normal stock change or mission text.",
+    "No final collision, exact device mounting, runtime binding or animation claim from concept art."
+  ],
+  "generationProgress": {
+    "generatedPromptIds": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17",
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24"
+    ],
+    "remainingPromptIds": [],
+    "generatedCandidateImageCount": 24,
+    "remainingCandidateImageCount": 0,
+    "perTurnImageGenerationLimit": 10,
+    "limitReachedThisTurn": false,
+    "contactSheet": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/BATCH_A_PROGRESS_CONTACT_SHEET.png",
+    "alphaQc": {
+      "cutoutsExpectedSoFar": 22,
+      "outputsWithUsableAlpha": 14,
+      "outputsAlphaQcFailed": 8,
+      "status": "mixed: P11-P24 (14 externally delivered candidates) have real transparency; P03-P10 remain alpha-QC failures",
+      "note": "AI_1 and AI_2 each supplied seven candidate PNGs with real transparency. Contact-sheet review found isolated candidate silhouettes; all remain unapproved, and hardware identity, dimensions, fit, geometry and runtime are still open."
+    },
+    "batchStatus": [
+      {
+        "id": "A_shared_environment",
+        "generatedPromptIds": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08"
+        ],
+        "status": "Generated; P01-P02 are opaque bases; P03-P08 remain alpha/composition QC failures."
+      },
+      {
+        "id": "B_monitor_housings",
+        "generatedPromptIds": [
+          "P09",
+          "P10",
+          "P11"
+        ],
+        "status": "P11 received from AI_2 with real alpha and visually screened; P09-P10 alpha/composition issues remain."
+      },
+      {
+        "id": "C_state_hardware_candidates",
+        "generatedPromptIds": [
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19"
+        ],
+        "status": "All eight state hardware candidates are present; model identity, dimensions, choices and fit remain unverified."
+      },
+      {
+        "id": "D_viewport_event",
+        "generatedPromptIds": [
+          "P20"
+        ],
+        "status": "P20 received as a separate transparent ship-sprite candidate; scale, mask, path, trigger, timing and runtime remain open."
+      },
+      {
+        "id": "E_inspection_views",
+        "generatedPromptIds": [
+          "P21",
+          "P22",
+          "P23",
+          "P24"
+        ],
+        "status": "All four alternate-view candidates are present; P21 is the console service view, P22-P24 are computer views; no inspection camera or new interaction is approved."
+      },
+      {
+        "id": "F_vector_masks_and_assembly",
+        "generatedPromptIds": [],
+        "status": "blocked until candidate review and measurements"
+      }
+    ],
+    "qaNotes": [
+      "P01 is an architecture candidate; verify its dark aperture and corridor-like read against the selected room composition.",
+      "P02 is intentionally quiet but lacks clearly readable sparse stars; add a vector star layer or replace after review.",
+      "P03 has baked checkerboard and unwanted lettering; do not use as a composite layer until corrected.",
+      "P04 contains a full room/background instead of a clean console cutout; do not assume separable alpha.",
+      "P05 has a checkerboard baked into the pixels. P06-P10 are opaque despite transparency requests; these are not production cutouts.",
+      "P12/P13/P14/P17/P22/P23/P24 were imported byte-for-byte from the AI_1 Drive ZIP. Contact-sheet screening shows isolated candidate silhouettes and no conspicuous generated text; full hardware/model/geometry verification remains open.",
+      "AI_2 intake: P11/P15/P16/P18/P19/P20/P21 were imported from the Drive folder tree with real alpha and screened on EXTERNAL_INTAKE_CONTACT_SHEET.png. P20 has a small orange hull marking to review; all seven remain unapproved candidates.",
+      "AI_2 Drive drop also contains four extra files at the already-populated P12/P13/P14/P17 paths. They were not imported and did not overwrite the AI_1 versions; see sourcePackages for Drive IDs and sizes.",
+      "AI_2 identifies the seven current Drive objects as its corrected set. A recursive recheck/download of all 11 listed IDs confirms the seven expected files are byte-identical to the registered candidates (MD5, SHA-256, size and image properties match), so no candidate refresh was needed. The current files have soft alpha; exact RGB (0,128,0) occurs only at alpha 0, with zero exact-key-green pixels at alpha > 0; hidden transparent RGB could still bleed if resampled. The four extra P12/P13/P14/P17 files match their prior separate staged hashes, have hard binary alpha, and remain unimported; no AI_1 output was overwritten."
+    ],
+    "lastAttempt": {
+      "attemptedPromptIds": [
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20"
+      ],
+      "successfullyGeneratedPromptIds": [],
+      "outcomes": {
+        "blocked_by_image_generation_limit": [
+          "P11",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P17",
+          "P18",
+          "P19",
+          "P20"
+        ],
+        "blocked_by_missing_reference_path": [
+          "P12"
+        ],
+        "not_attempted": [
+          "P21",
+          "P22",
+          "P23",
+          "P24"
+        ]
+      },
+      "note": "No new candidate files resulted from this attempt. P12 used a mistyped style-reference path; on retry use /home/user/Beacon9/BEACON9_OPERATOR_ROOM_ART_REFS/{N03_720.png,S04_720.png,T02_ENKEL_720.png}. The other nine calls were rejected because the image-generation limit had already been reached.",
+      "resolutionNote": "The earlier local P11-P20 attempt produced no files; the P12 reference-path error was later resolved by importing P12 from the external AI_1 ZIP. P13/P14/P17 were also supplied externally. The cap-blocked calls remain historical failures, not outputs."
+    },
+    "limitReachedInPriorGenerationAttempt": true,
+    "externalIntakeContactSheet": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/EXTERNAL_INTAKE_CONTACT_SHEET.png",
+    "sourcePackages": [
+      {
+        "name": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip",
+        "driveFileId": "1wkGWC8G5EyEHM1ZGNg8aSa8bhfsI_7uV",
+        "driveFolderId": "1gaewB1-SUb93yjOX3RMVa-sAIni_aru4",
+        "sizeBytes": 16468344,
+        "sha256": "e3a267bccbf7f2046acf5edb6a8f80130d97ae9fac09dabd1f0adc0228d542ee",
+        "contentsPromptIds": [
+          "P12",
+          "P13",
+          "P14",
+          "P17",
+          "P22",
+          "P23",
+          "P24"
+        ],
+        "zipIntegrity": "CRC-verified; exactly seven expected PNG paths; no extra members",
+        "importMethod": "byte-preserving extraction; existing files were not overwritten"
+      },
+      {
+        "name": "AI_2_direct_folder_drop",
+        "deliveryType": "Google Drive folder tree; no ZIP uploaded",
+        "driveFolderId": "1gaewB1-SUb93yjOX3RMVa-sAIni_aru4",
+        "driveFolderUrl": "https://drive.google.com/drive/folders/1gaewB1-SUb93yjOX3RMVa-sAIni_aru4",
+        "driveLayout": "shared/ and states/ were direct children of the intake folder; no BEACON9_OPERATOR_ROOM_ART_BULK_V01/ wrapper was present",
+        "contentsPromptIds": [
+          "P11",
+          "P15",
+          "P16",
+          "P18",
+          "P19",
+          "P20",
+          "P21"
+        ],
+        "receivedFiles": [
+          {
+            "promptId": "P11",
+            "driveFileId": "1vc_3i1QFUjTMAezbNY8tLhlspETs4tkq",
+            "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+            "sourcePath": "shared/monitor_comms_bezel.png",
+            "webViewLink": "https://drive.google.com/file/d/1vc_3i1QFUjTMAezbNY8tLhlspETs4tkq/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/monitor_comms_bezel.png",
+            "dimensions": "384x284",
+            "sizeBytes": 65761,
+            "sha256": "a3e1c5149a451d7c2ae2ed98ee47ec179ab91130f008261f9db1536dd9e19c06"
+          },
+          {
+            "promptId": "P15",
+            "driveFileId": "1bRecQNBrlcAYfM6rTgY2gIV-qoupJllb",
+            "sourceFolderId": "1HKqJMPqdOOYB63HrgH8bSwaP9_RTVgSl",
+            "sourcePath": "states/hp_z800/monitor_zr22w_candidate.png",
+            "webViewLink": "https://drive.google.com/file/d/1bRecQNBrlcAYfM6rTgY2gIV-qoupJllb/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_zr22w_candidate.png",
+            "dimensions": "384x385",
+            "sizeBytes": 60446,
+            "sha256": "44dd478d25da5696a3752a91088e9f2763ca27d386afd4ca65ebf022ffa0ad2e"
+          },
+          {
+            "promptId": "P16",
+            "driveFileId": "1hRiW2cXOPYBm7wGvPMmuhtu6Xf25T-ag",
+            "sourceFolderId": "1HKqJMPqdOOYB63HrgH8bSwaP9_RTVgSl",
+            "sourcePath": "states/hp_z800/monitor_lp2475w_alternative.png",
+            "webViewLink": "https://drive.google.com/file/d/1hRiW2cXOPYBm7wGvPMmuhtu6Xf25T-ag/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_lp2475w_alternative.png",
+            "dimensions": "384x414",
+            "sizeBytes": 71880,
+            "sha256": "3c95cb120f3fedbbabdb77b7e30b01d37bab25b95587fa3ba506a53285bcecaf"
+          },
+          {
+            "promptId": "P18",
+            "driveFileId": "1i2IOc6o5OXMIkzoA-xkERhFKcBKgK3Tb",
+            "sourceFolderId": "1BUDzH4Xjl1Bg_pc4dmS84lWG2fOfpaU8",
+            "sourcePath": "states/winbot/monitor_aw3423dw_candidate.png",
+            "webViewLink": "https://drive.google.com/file/d/1i2IOc6o5OXMIkzoA-xkERhFKcBKgK3Tb/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/monitor_aw3423dw_candidate.png",
+            "dimensions": "384x334",
+            "sizeBytes": 66578,
+            "sha256": "bbf1e881312834f1fdd08b6df054d65aaabfaa48605b5e5facab92503bcb2c01"
+          },
+          {
+            "promptId": "P19",
+            "driveFileId": "1ceSRjI9HJgUZIZT2QqL6Hxj8hoedrSTl",
+            "sourceFolderId": "1VLJcnnYTIV25n8dgNGp27UGnJGJiA_Nq",
+            "sourcePath": "states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+            "webViewLink": "https://drive.google.com/file/d/1ceSRjI9HJgUZIZT2QqL6Hxj8hoedrSTl/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+            "dimensions": "384x302",
+            "sizeBytes": 58817,
+            "sha256": "e3ceaeb678dffaa37b68353046a8574405f0c7a5efd8df682de4f3b8fd0ce6c3"
+          },
+          {
+            "promptId": "P20",
+            "driveFileId": "15qKrC13BVSGBmY_mtr4fAyX5E77Cj6jd",
+            "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+            "sourcePath": "shared/window_docking_ship_sprite_candidate.png",
+            "webViewLink": "https://drive.google.com/file/d/15qKrC13BVSGBmY_mtr4fAyX5E77Cj6jd/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/window_docking_ship_sprite_candidate.png",
+            "dimensions": "224x139",
+            "sizeBytes": 23100,
+            "sha256": "0cf7b43c7ade2104d18105ab9521f10eb16efa2f4cb088bc8dc497ca60247824"
+          },
+          {
+            "promptId": "P21",
+            "driveFileId": "1yf3L5gNXJwQmCF9CR9-8_x_FOSD_jSta",
+            "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+            "sourcePath": "shared/console_service_inspection_candidate.png",
+            "webViewLink": "https://drive.google.com/file/d/1yf3L5gNXJwQmCF9CR9-8_x_FOSD_jSta/view?usp=drivesdk",
+            "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/console_service_inspection_candidate.png",
+            "dimensions": "512x244",
+            "sizeBytes": 105104,
+            "sha256": "7daebb001b941ce15894050120fedc5933325c4f945df6f0bf45869da96104eb"
+          }
+        ],
+        "additionalFilesNotImported": [
+          {
+            "sourcePath": "states/ibm5170/computer_unit_candidate.png",
+            "driveFileId": "1_3fY1sjjKJ6fJXqnhCwYvhCONiAZcDeC",
+            "webViewLink": "https://drive.google.com/file/d/1_3fY1sjjKJ6fJXqnhCwYvhCONiAZcDeC/view?usp=drivesdk",
+            "sizeBytes": 47635,
+            "existingPromptId": "P12",
+            "action": "downloaded for metadata/alpha audit only; not imported; overlaps an AI_1-populated output path; no overwrite performed",
+            "dimensions": "384x177",
+            "sha256": "cea39084742bb384f2800936fd9f046aae085a349bcc9a395070a27b18ed446d",
+            "channels": "sRGBA",
+            "fullyOpaque": false,
+            "alphaLevels": [
+              0,
+              255
+            ],
+            "partialAlphaPixels": 0,
+            "exactGreenRgbPixels": 0,
+            "alphaStatus": "real transparency with hard binary edge (alpha 0/255 only)"
+          },
+          {
+            "sourcePath": "states/ibm5170/monitor_5151_candidate.png",
+            "driveFileId": "1EtQHJp7VpvGRO-_cYK62DfqpyQyyS3BE",
+            "webViewLink": "https://drive.google.com/file/d/1EtQHJp7VpvGRO-_cYK62DfqpyQyyS3BE/view?usp=drivesdk",
+            "sizeBytes": 94610,
+            "existingPromptId": "P13",
+            "action": "downloaded for metadata/alpha audit only; not imported; overlaps an AI_1-populated output path; no overwrite performed",
+            "dimensions": "384x406",
+            "sha256": "7692fd367bbf78e16181ba170350e82f6f66288299bf87921d6783d27317575a",
+            "channels": "sRGBA",
+            "fullyOpaque": false,
+            "alphaLevels": [
+              0,
+              255
+            ],
+            "partialAlphaPixels": 0,
+            "exactGreenRgbPixels": 0,
+            "alphaStatus": "real transparency with hard binary edge (alpha 0/255 only)"
+          },
+          {
+            "sourcePath": "states/hp_z800/computer_unit_candidate.png",
+            "driveFileId": "1XSMTQEry0TJSux11Y9d-RpvRiHIcJzbd",
+            "webViewLink": "https://drive.google.com/file/d/1XSMTQEry0TJSux11Y9d-RpvRiHIcJzbd/view?usp=drivesdk",
+            "sizeBytes": 137232,
+            "existingPromptId": "P14",
+            "action": "downloaded for metadata/alpha audit only; not imported; overlaps an AI_1-populated output path; no overwrite performed",
+            "dimensions": "384x569",
+            "sha256": "5b8cdc5ded7958e701400d996980b1746ce7c39729777a275238c1b9e56c50a7",
+            "channels": "sRGBA",
+            "fullyOpaque": false,
+            "alphaLevels": [
+              0,
+              255
+            ],
+            "partialAlphaPixels": 0,
+            "exactGreenRgbPixels": 0,
+            "alphaStatus": "real transparency with hard binary edge (alpha 0/255 only)"
+          },
+          {
+            "sourcePath": "states/winbot/computer_unit_candidate.png",
+            "driveFileId": "12p9B3j2elGWnpLa1sPldu6-K0iFObueY",
+            "webViewLink": "https://drive.google.com/file/d/12p9B3j2elGWnpLa1sPldu6-K0iFObueY/view?usp=drivesdk",
+            "sizeBytes": 137767,
+            "existingPromptId": "P17",
+            "action": "downloaded for metadata/alpha audit only; not imported; overlaps an AI_1-populated output path; no overwrite performed",
+            "dimensions": "384x504",
+            "sha256": "7cf92e968c73b26517902c76f66355de8c9ecb77d5cccdc4e94ca3ab263794a0",
+            "channels": "sRGBA",
+            "fullyOpaque": false,
+            "alphaLevels": [
+              0,
+              255
+            ],
+            "partialAlphaPixels": 0,
+            "exactGreenRgbPixels": 0,
+            "alphaStatus": "real transparency with hard binary edge (alpha 0/255 only)"
+          }
+        ],
+        "integrity": "All seven expected source files decoded as PNGs; all have sRGBA channels and real transparency; size and SHA-256 recorded; exact outputs were copied byte-for-byte with no overwrite. The four unrequested files map to already-populated AI_1 paths and were left in Drive.",
+        "importMethod": "Google Drive download_file followed by byte-preserving copy into the exact manifest paths; no archive was used.",
+        "reportedCorrectionAudit": {
+          "reportedBy": "AI_2",
+          "claim": "AI_2 identifies the seven current Drive objects as the corrected set for the reported green edge fringe; the four additional files have binary alpha.",
+          "driveCorrectionAvailable": true,
+          "workspaceAssetsReplaced": false,
+          "verification": {
+            "recheckedAt": "2026-12-19",
+            "method": "Using the supplied root tree, re-listed shared/ and states/ and then all four nested states folders; downloaded all 11 current file IDs. For the seven expected assets, matched Drive listed MD5, downloaded MD5/SHA-256 and byte-compared each download with its exact manifest output path. For the four overlapping files, matched current Drive MD5/SHA-256/size against the prior separate staging audit and verified the AI_1 output paths still match their manifest hashes. Decoded PNG metadata and counted alpha/key-green pixels with ImageMagick. Candidate output files were not written.",
+            "expectedSeven": {
+              "P11": {
+                "driveFileId": "1vc_3i1QFUjTMAezbNY8tLhlspETs4tkq",
+                "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+                "sourcePath": "shared/monitor_comms_bezel.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/monitor_comms_bezel.png",
+                "listedDriveMd5": "5a52eb0105448831c8ebf871592b9ab0",
+                "downloadedMd5": "5a52eb0105448831c8ebf871592b9ab0",
+                "workspaceCandidateMd5": "5a52eb0105448831c8ebf871592b9ab0",
+                "downloadedSha256": "a3e1c5149a451d7c2ae2ed98ee47ec179ab91130f008261f9db1536dd9e19c06",
+                "workspaceCandidateSha256": "a3e1c5149a451d7c2ae2ed98ee47ec179ab91130f008261f9db1536dd9e19c06",
+                "byteIdenticalToOutput": true,
+                "bytes": 65761,
+                "dimensions": "384x284",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 15673,
+                  "alpha1to254": 4091,
+                  "alpha255": 89292
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 15673,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P15": {
+                "driveFileId": "1bRecQNBrlcAYfM6rTgY2gIV-qoupJllb",
+                "sourceFolderId": "1HKqJMPqdOOYB63HrgH8bSwaP9_RTVgSl",
+                "sourcePath": "states/hp_z800/monitor_zr22w_candidate.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_zr22w_candidate.png",
+                "listedDriveMd5": "dd8af28f592b3cf9985fe759f9259c3a",
+                "downloadedMd5": "dd8af28f592b3cf9985fe759f9259c3a",
+                "workspaceCandidateMd5": "dd8af28f592b3cf9985fe759f9259c3a",
+                "downloadedSha256": "44dd478d25da5696a3752a91088e9f2763ca27d386afd4ca65ebf022ffa0ad2e",
+                "workspaceCandidateSha256": "44dd478d25da5696a3752a91088e9f2763ca27d386afd4ca65ebf022ffa0ad2e",
+                "byteIdenticalToOutput": true,
+                "bytes": 60446,
+                "dimensions": "384x385",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 31103,
+                  "alpha1to254": 5982,
+                  "alpha255": 110755
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 31103,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P16": {
+                "driveFileId": "1hRiW2cXOPYBm7wGvPMmuhtu6Xf25T-ag",
+                "sourceFolderId": "1HKqJMPqdOOYB63HrgH8bSwaP9_RTVgSl",
+                "sourcePath": "states/hp_z800/monitor_lp2475w_alternative.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/monitor_lp2475w_alternative.png",
+                "listedDriveMd5": "c016a69f190eb903903aa62fdd904d1e",
+                "downloadedMd5": "c016a69f190eb903903aa62fdd904d1e",
+                "workspaceCandidateMd5": "c016a69f190eb903903aa62fdd904d1e",
+                "downloadedSha256": "3c95cb120f3fedbbabdb77b7e30b01d37bab25b95587fa3ba506a53285bcecaf",
+                "workspaceCandidateSha256": "3c95cb120f3fedbbabdb77b7e30b01d37bab25b95587fa3ba506a53285bcecaf",
+                "byteIdenticalToOutput": true,
+                "bytes": 71880,
+                "dimensions": "384x414",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 28008,
+                  "alpha1to254": 6204,
+                  "alpha255": 124764
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 28008,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P18": {
+                "driveFileId": "1i2IOc6o5OXMIkzoA-xkERhFKcBKgK3Tb",
+                "sourceFolderId": "1BUDzH4Xjl1Bg_pc4dmS84lWG2fOfpaU8",
+                "sourcePath": "states/winbot/monitor_aw3423dw_candidate.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/monitor_aw3423dw_candidate.png",
+                "listedDriveMd5": "11111f941570f0d9adfa805a2bb1f368",
+                "downloadedMd5": "11111f941570f0d9adfa805a2bb1f368",
+                "workspaceCandidateMd5": "11111f941570f0d9adfa805a2bb1f368",
+                "downloadedSha256": "bbf1e881312834f1fdd08b6df054d65aaabfaa48605b5e5facab92503bcb2c01",
+                "workspaceCandidateSha256": "bbf1e881312834f1fdd08b6df054d65aaabfaa48605b5e5facab92503bcb2c01",
+                "byteIdenticalToOutput": true,
+                "bytes": 66578,
+                "dimensions": "384x334",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 26295,
+                  "alpha1to254": 5327,
+                  "alpha255": 96634
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 26295,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P19": {
+                "driveFileId": "1ceSRjI9HJgUZIZT2QqL6Hxj8hoedrSTl",
+                "sourceFolderId": "1VLJcnnYTIV25n8dgNGp27UGnJGJiA_Nq",
+                "sourcePath": "states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png",
+                "listedDriveMd5": "323ca736610684288abe2a9b6f8d537a",
+                "downloadedMd5": "323ca736610684288abe2a9b6f8d537a",
+                "workspaceCandidateMd5": "323ca736610684288abe2a9b6f8d537a",
+                "downloadedSha256": "e3ceaeb678dffaa37b68353046a8574405f0c7a5efd8df682de4f3b8fd0ce6c3",
+                "workspaceCandidateSha256": "e3ceaeb678dffaa37b68353046a8574405f0c7a5efd8df682de4f3b8fd0ce6c3",
+                "byteIdenticalToOutput": true,
+                "bytes": 58817,
+                "dimensions": "384x302",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 33598,
+                  "alpha1to254": 5455,
+                  "alpha255": 76915
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 33598,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P20": {
+                "driveFileId": "15qKrC13BVSGBmY_mtr4fAyX5E77Cj6jd",
+                "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+                "sourcePath": "shared/window_docking_ship_sprite_candidate.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/window_docking_ship_sprite_candidate.png",
+                "listedDriveMd5": "f81c86d9c01f335f203fe485c654ab75",
+                "downloadedMd5": "f81c86d9c01f335f203fe485c654ab75",
+                "workspaceCandidateMd5": "f81c86d9c01f335f203fe485c654ab75",
+                "downloadedSha256": "0cf7b43c7ade2104d18105ab9521f10eb16efa2f4cb088bc8dc497ca60247824",
+                "workspaceCandidateSha256": "0cf7b43c7ade2104d18105ab9521f10eb16efa2f4cb088bc8dc497ca60247824",
+                "byteIdenticalToOutput": true,
+                "bytes": 23100,
+                "dimensions": "224x139",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 11901,
+                  "alpha1to254": 2400,
+                  "alpha255": 16835
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 11901,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              },
+              "P21": {
+                "driveFileId": "1yf3L5gNXJwQmCF9CR9-8_x_FOSD_jSta",
+                "sourceFolderId": "1ziPRHejXoYY46fn_pIPkhvugLJWETAd9",
+                "sourcePath": "shared/console_service_inspection_candidate.png",
+                "outputPath": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/shared/console_service_inspection_candidate.png",
+                "listedDriveMd5": "8cf2a91de8ed6a4048b5a3cf65fa4836",
+                "downloadedMd5": "8cf2a91de8ed6a4048b5a3cf65fa4836",
+                "workspaceCandidateMd5": "8cf2a91de8ed6a4048b5a3cf65fa4836",
+                "downloadedSha256": "7daebb001b941ce15894050120fedc5933325c4f945df6f0bf45869da96104eb",
+                "workspaceCandidateSha256": "7daebb001b941ce15894050120fedc5933325c4f945df6f0bf45869da96104eb",
+                "byteIdenticalToOutput": true,
+                "bytes": 105104,
+                "dimensions": "512x244",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 33025,
+                  "alpha1to254": 5031,
+                  "alpha255": 86872
+                },
+                "exactGreenRgbPixelCountsByAlpha": {
+                  "alpha0": 33025,
+                  "alpha1to254": 0,
+                  "alpha255": 0
+                }
+              }
+            },
+            "additionalFour": {
+              "P12": {
+                "driveFileId": "1_3fY1sjjKJ6fJXqnhCwYvhCONiAZcDeC",
+                "sourcePath": "states/ibm5170/computer_unit_candidate.png",
+                "stagedPath": "google_drive/ai2_extras/ibm5170_computer_unit_candidate.png",
+                "listedDriveMd5": "f86e32558ee9fccdbc97e56a980d4c23",
+                "downloadedMd5": "f86e32558ee9fccdbc97e56a980d4c23",
+                "downloadedSha256": "cea39084742bb384f2800936fd9f046aae085a349bcc9a395070a27b18ed446d",
+                "previouslyRecordedSha256": "cea39084742bb384f2800936fd9f046aae085a349bcc9a395070a27b18ed446d",
+                "matchesPreviouslyRecordedBytes": true,
+                "bytes": 47635,
+                "dimensions": "384x177",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 17315,
+                  "alpha1to254": 0,
+                  "alpha255": 50653
+                },
+                "action": "kept separate; not imported into the overlapping AI_1 candidate path",
+                "overlappingAi1OutputPath": "states/ibm5170/computer_unit_candidate.png",
+                "overlappingAi1OutputSha256": "9e73ecdc1e8d0b378db82dde8c3c25c807df14c1e3761d1a1a4de60880743a15",
+                "overlappingAi1OutputMatchesManifest": true
+              },
+              "P13": {
+                "driveFileId": "1EtQHJp7VpvGRO-_cYK62DfqpyQyyS3BE",
+                "sourcePath": "states/ibm5170/monitor_5151_candidate.png",
+                "stagedPath": "google_drive/ai2_extras/ibm5170_monitor_5151_candidate.png",
+                "listedDriveMd5": "2fed147752ad4c4c1b0b7202dbe07dd2",
+                "downloadedMd5": "2fed147752ad4c4c1b0b7202dbe07dd2",
+                "downloadedSha256": "7692fd367bbf78e16181ba170350e82f6f66288299bf87921d6783d27317575a",
+                "previouslyRecordedSha256": "7692fd367bbf78e16181ba170350e82f6f66288299bf87921d6783d27317575a",
+                "matchesPreviouslyRecordedBytes": true,
+                "bytes": 94610,
+                "dimensions": "384x406",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 32366,
+                  "alpha1to254": 0,
+                  "alpha255": 123538
+                },
+                "action": "kept separate; not imported into the overlapping AI_1 candidate path",
+                "overlappingAi1OutputPath": "states/ibm5170/monitor_5151_candidate.png",
+                "overlappingAi1OutputSha256": "8fb477d4724dba47daf87d3edb40a5edc49939825adf908618215e0fd8eedfc4",
+                "overlappingAi1OutputMatchesManifest": true
+              },
+              "P14": {
+                "driveFileId": "1XSMTQEry0TJSux11Y9d-RpvRiHIcJzbd",
+                "sourcePath": "states/hp_z800/computer_unit_candidate.png",
+                "stagedPath": "google_drive/ai2_extras/hp_z800_computer_unit_candidate.png",
+                "listedDriveMd5": "fc0c7d2a5e56fc09148376e605137a69",
+                "downloadedMd5": "fc0c7d2a5e56fc09148376e605137a69",
+                "downloadedSha256": "5b8cdc5ded7958e701400d996980b1746ce7c39729777a275238c1b9e56c50a7",
+                "previouslyRecordedSha256": "5b8cdc5ded7958e701400d996980b1746ce7c39729777a275238c1b9e56c50a7",
+                "matchesPreviouslyRecordedBytes": true,
+                "bytes": 137232,
+                "dimensions": "384x569",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 31501,
+                  "alpha1to254": 0,
+                  "alpha255": 186995
+                },
+                "action": "kept separate; not imported into the overlapping AI_1 candidate path",
+                "overlappingAi1OutputPath": "states/hp_z800/computer_unit_candidate.png",
+                "overlappingAi1OutputSha256": "1f6b0971b4a9dcb7ad45bd9c301979dcf3668ca14ac643dc824cc670861bd6c6",
+                "overlappingAi1OutputMatchesManifest": true
+              },
+              "P17": {
+                "driveFileId": "12p9B3j2elGWnpLa1sPldu6-K0iFObueY",
+                "sourcePath": "states/winbot/computer_unit_candidate.png",
+                "stagedPath": "google_drive/ai2_extras/winbot_computer_unit_candidate.png",
+                "listedDriveMd5": "b8abadef1ebe4261d923da213897f464",
+                "downloadedMd5": "b8abadef1ebe4261d923da213897f464",
+                "downloadedSha256": "7cf92e968c73b26517902c76f66355de8c9ecb77d5cccdc4e94ca3ab263794a0",
+                "previouslyRecordedSha256": "7cf92e968c73b26517902c76f66355de8c9ecb77d5cccdc4e94ca3ab263794a0",
+                "matchesPreviouslyRecordedBytes": true,
+                "bytes": 137767,
+                "dimensions": "384x504",
+                "channels": "sRGBA",
+                "alphaPixelCounts": {
+                  "alpha0": 57666,
+                  "alpha1to254": 0,
+                  "alpha255": 135870
+                },
+                "action": "kept separate; not imported into the overlapping AI_1 candidate path",
+                "overlappingAi1OutputPath": "states/winbot/computer_unit_candidate.png",
+                "overlappingAi1OutputSha256": "0c6e2b91b8c9185fb574341cce112427b9fc21921dcf6946c34cb52400119d76",
+                "overlappingAi1OutputMatchesManifest": true
+              }
+            },
+            "interpretation": "AI_2 identifies the current Drive objects as the corrected files. Their downloaded bytes are already present at the official candidate paths, so there are no new/different bytes to refresh and no output file was replaced. No separate pre-correction byte baseline was retained, so this proves the current Drive/workspace equality rather than a before/after pixel delta. All seven are soft-alpha. Exact RGB (0,128,0) occurs only under fully transparent pixels (alpha 0), with zero exact-key-green pixels at nonzero alpha; the hidden transparent RGB could still bleed during resampling.",
+            "fourAdditionalFiles": "All four current Drive files match their prior staged SHA-256 values, have real alpha with only 0/255 (no partial-alpha pixels), and remain separate/unimported at AI_1-populated paths.",
+            "contactSheet": "Not regenerated; official candidate bytes are unchanged, so the existing intake contact sheet remains in sync."
+          },
+          "requestedNextStep": "No replacement is needed for the current Drive objects. If a different correction is intended beyond these byte-identical files, provide a distinct/versioned set at the same seven exact paths and compare hashes/pixels before any replacement.",
+          "alphaTreatmentRecommendation": "Keep the seven official AI_2 candidates soft-alpha. Do not harden or pixel-edit them. If one of the four unimported alternates is later selected, soften that file separately to match.",
+          "correctionBytesAlreadyPresentInWorkspace": true,
+          "newBytesRelativeToWorkspace": false,
+          "driveCorrectionAvailableMeaning": "The current Drive objects identified by AI_2 as the corrected set are present; their bytes already match the registered workspace candidates, so no distinct/new content was available to refresh."
+        }
+      }
+    ],
+    "visualScreenedPromptIds": [
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17",
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P22",
+      "P23",
+      "P24"
+    ]
+  },
+  "externalAiHandoff": {
+    "file": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_HANDOFF_V0_1.md",
+    "status": "AI_1_and_AI_2_delivered_imported_candidate_review_pending",
+    "outputRoot": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/",
+    "groups": [
+      {
+        "id": "AI_1_hardware_and_matching_inspection_views",
+        "promptIds": [
+          "P12",
+          "P13",
+          "P14",
+          "P17",
+          "P22",
+          "P23",
+          "P24"
+        ],
+        "count": 7,
+        "status": "delivered_imported_alpha_pass_visual_screened_unapproved",
+        "dependencyNote": "Generate P12/P14/P17 first, then use each as the subject reference for P22/P23/P24 respectively.",
+        "deliveryPackage": {
+          "name": "BEACON9_OPERATOR_ROOM_ART_BULK_EXTERNAL_AI_1.zip",
+          "driveFileId": "1wkGWC8G5EyEHM1ZGNg8aSa8bhfsI_7uV",
+          "sizeBytes": 16468344,
+          "sha256": "e3a267bccbf7f2046acf5edb6a8f80130d97ae9fac09dabd1f0adc0228d542ee"
+        }
+      },
+      {
+        "id": "AI_2_displays_ship_and_console_inspection",
+        "promptIds": [
+          "P11",
+          "P15",
+          "P16",
+          "P18",
+          "P19",
+          "P20",
+          "P21"
+        ],
+        "count": 7,
+        "status": "delivered_imported_alpha_pass_visual_screened_unapproved",
+        "dependencyNote": "P21 may use the existing P04 candidate only as a rough object reference; ignore its baked-in room/floor background.",
+        "deliverySource": {
+          "type": "Google Drive nested-folder drop (no ZIP)",
+          "folderId": "1gaewB1-SUb93yjOX3RMVa-sAIni_aru4",
+          "folderUrl": "https://drive.google.com/drive/folders/1gaewB1-SUb93yjOX3RMVa-sAIni_aru4",
+          "contentsPromptIds": [
+            "P11",
+            "P15",
+            "P16",
+            "P18",
+            "P19",
+            "P20",
+            "P21"
+          ],
+          "additionalFilesNotImported": [
+            "states/ibm5170/computer_unit_candidate.png",
+            "states/ibm5170/monitor_5151_candidate.png",
+            "states/hp_z800/computer_unit_candidate.png",
+            "states/winbot/computer_unit_candidate.png"
+          ],
+          "note": "Drive contained the four additional paths at AI_1-populated destinations; those bytes were not copied over the existing candidates."
+        },
+        "correctionStatus": "reported_by_AI_2_current_Drive_bytes_match_registered_candidates_no_refresh_required",
+        "alphaTreatmentRecommendation": "Keep the seven assigned assets soft-alpha; if one of the four extra alternatives is adopted, soften it separately to match."
+      }
+    ],
+    "importNote": "Both AI groups are received and present at their exact candidate paths; all remain unapproved. The current AI_2 Drive objects identified as corrected were recursively re-listed and downloaded: all seven expected files are byte-identical to the registered outputs, so no refresh/replacement was needed and the contact sheet remains current. Pixel audit finds exact RGB (0,128,0) only under alpha-zero pixels, with none at nonzero alpha; hidden transparent RGB may bleed under resampling. Four AI_2 extras at AI_1-populated P12/P13/P14/P17 paths match their prior staged hashes, retain binary alpha, and remain unimported with no AI_1 overwrite. Production, hardware, fit, geometry and runtime gates remain open.",
+    "intakeScript": "tools/operator-room-art/audit_candidate_intake.py"
+  }
+}
