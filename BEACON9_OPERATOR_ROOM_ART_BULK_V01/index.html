@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10181b">
+  <title>BEACON 9 — Operator Room Prototype</title>
+  <link rel="stylesheet" href="prototype.css">
+  <script src="prototype.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Beacon 9 Operator Room prototype home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><span class="brand-kicker">BEACON 9 <i>/</i> ORISON RELAY</span><strong>OPERATOR ROOM</strong></span>
+      </a>
+      <div class="topbar-status">
+        <span class="prototype-badge"><span class="pulse-dot"></span> INTERACTIVE PROTOTYPE</span>
+        <span class="connection-badge"><span class="connection-dot"></span> NOT CONNECTED TO GAME</span>
+      </div>
+    </header>
+
+    <main id="top" class="page-content">
+      <section class="intro-row" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">ROOM SYSTEMS <span>·</span> LOCAL SIMULATION</p>
+          <h1 id="page-title">A room to <em>operate from.</em></h1>
+          <p class="intro-description">Choose a hardware state, inspect the candidate equipment, and try the visual controls. Every control below is simulated; none is connected to BEACON 9 gameplay.</p>
+        </div>
+        <div class="build-stamp" aria-label="Preview build information">
+          <div><span>LAYOUT</span><strong>720 × 540</strong><small>RELATIVE / UNMEASURED</small></div>
+          <div><span>BUILD</span><strong>04 <i>STATES</i></strong><small>ART CANDIDATES</small></div>
+        </div>
+      </section>
+
+      <nav class="state-tabs" id="stateTabs" aria-label="Choose room hardware state">
+        <button class="state-tab is-active" type="button" data-state="ibm" aria-pressed="true"><span class="tab-index">01</span><span><strong>IBM 5170</strong><small>IBM 5151 CRT</small></span></button>
+        <button class="state-tab" type="button" data-state="hp" aria-pressed="false"><span class="tab-index">02</span><span><strong>HP Z800</strong><small>ZR22w / LP2475w</small></span></button>
+        <button class="state-tab" type="button" data-state="winbot" aria-pressed="false"><span class="tab-index">03</span><span><strong>WINBOT</strong><small>AW3423DW candidate</small></span></button>
+        <button class="state-tab" type="button" data-state="aw3225" aria-pressed="false"><span class="tab-index">04</span><span><strong>WINBOT · AW3225QF</strong><small>Optional display state</small></span></button>
+      </nav>
+
+      <div class="workspace-grid">
+        <section class="room-column" aria-labelledby="scene-title">
+          <div class="section-bar">
+            <div>
+              <p class="eyebrow">CURRENT VIEW</p>
+              <h2 id="scene-title">MCR-IBM5170 <span class="view-separator">/</span> Command deck</h2>
+            </div>
+            <div class="section-bar-right"><span class="live-label"><span class="live-dot"></span> SIMULATED</span><span class="view-number">VIEW 01</span></div>
+          </div>
+
+          <div class="scene-frame">
+            <div class="scene-stage" id="sceneStage" data-state="ibm" aria-label="Provisional interactive view of the Beacon 9 operator room">
+              <img class="room-background" src="shared/room_architecture_bg.png" alt="Candidate pixel-art room shell with a reinforced viewport">
+              <div class="space-window" aria-hidden="true">
+                <img src="shared/window_space_base.png" alt="">
+                <div class="space-stars"></div>
+                <img class="docking-ship" id="dockingShip" src="shared/window_docking_ship_sprite_candidate.png" alt="">
+                <div class="window-glass" aria-hidden="true"></div>
+              </div>
+              <!-- Repaint the source-art bezel above window content; the aperture cutout preserves its stepped top lip and lower clamps. -->
+              <svg class="window-frame-overlay" viewBox="300 180 620 430" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <mask id="window-frame-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="896">
+                    <rect x="0" y="0" width="1200" height="896" fill="#fff"></rect>
+                    <path d="M 516 250 H 735 V 255 H 872 L 888 272 L 894 280 V 325 L 890 330 L 887 335 V 450 L 892 455 L 894 460 V 500 L 866 530 L 731 535 L 727 548 H 523 L 519 535 L 380 530 L 357 505 V 460 L 359 455 L 362 450 V 335 L 359 330 L 355 325 V 280 L 376 255 H 516 Z" fill="#000"></path>
+                  </mask>
+                </defs>
+                <image href="shared/room_architecture_bg.png" x="0" y="0" width="1200" height="896" preserveAspectRatio="none" mask="url(#window-frame-cutout)"></image>
+              </svg>
+              <div class="stage-vignette" aria-hidden="true"></div>
+              <div class="lamp-glow" id="lampGlow" aria-hidden="true"></div>
+
+              <div class="scene-stamp"><span>DECK 03</span><i></i><span>ORBITAL OPERATIONS</span></div>
+              <div class="scene-candidate-tag"><span class="tag-square"></span><span id="sceneHardwareLabel">IBM PC/AT 5170</span><small>CANDIDATE SET</small></div>
+              <div class="scene-event-toast" id="sceneEventToast" role="status" aria-live="polite" aria-hidden="true">
+                <span class="event-toast-icon" id="eventToastIcon" aria-hidden="true">!</span>
+                <span class="event-toast-copy"><small id="eventToastKicker">SIMULATED EVENT / DEMO</small><strong id="eventToastTitle">DOCKING TRAFFIC</strong><span id="eventToastDetail">External traffic crossing viewport.</span></span>
+                <button type="button" id="dismissEvent" aria-label="Dismiss simulated event">×</button>
+              </div>
+
+              <div class="desk-shadow" aria-hidden="true"></div>
+              <div class="desk-top" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="desk-front" aria-hidden="true"><span class="desk-front-line"></span><span class="desk-console-light"></span></div>
+
+              <div class="hardware-anchor computer-anchor" id="computerAnchor">
+                <img class="hardware-image" id="computerImage" src="states/ibm5170/computer_unit_candidate.png" alt="IBM computer candidate">
+                <button class="hardware-hotspot" id="computerHotspot" type="button" aria-label="Inspect computer candidate"><span>COMPUTER</span></button>
+              </div>
+              <div class="hardware-anchor primary-monitor-anchor" id="primaryMonitorAnchor">
+                <div class="front-monitor" id="frontMonitor" aria-label="Frontal simulated primary display">
+                  <div class="front-monitor-body">
+                    <div class="front-screen-glass" id="frontScreenGlass">
+                      <div class="screen-ui-header"><span id="frontScreenCode">ROOM BUS / 01</span><span class="screen-sim-tag"><i></i> SIM</span></div>
+                      <div class="screen-ui-main">
+                        <div class="screen-radar" aria-hidden="true"><span></span><i></i><b></b></div>
+                        <div class="screen-copy"><small id="frontScreenEyebrow">LOCAL DEMO</small><strong id="frontScreenTitle">ROOM OVERVIEW</strong><span id="frontScreenSummary">No live telemetry connected.</span></div>
+                      </div>
+                      <div class="screen-ui-footer"><span id="frontScreenFooter">CANDIDATE DISPLAY · MOCK DATA</span><span class="screen-signal"><i></i><i></i><i></i></span></div>
+                    </div>
+                    <div class="front-monitor-chin"><span>BEACON 9 <i>·</i> DISPLAY PROXY</span><span class="monitor-power-led"></span></div>
+                  </div>
+                  <div class="front-monitor-neck"></div><div class="front-monitor-foot"></div>
+                </div>
+                <button class="hardware-hotspot" id="primaryMonitorHotspot" type="button" aria-label="Open simulated primary display"><span>PRIMARY DISPLAY · FRONTAL PROXY</span></button>
+              </div>
+              <div class="hardware-anchor comms-anchor" id="commsAnchor">
+                <img class="hardware-image" src="shared/monitor_comms_bezel.png" alt="Communications display candidate">
+                <span class="comms-ripple" aria-hidden="true"></span>
+                <button class="hardware-hotspot" id="commsHotspot" type="button" aria-label="Open simulated communications display"><span>COMMS</span></button>
+              </div>
+
+              <div class="scene-power-wash" aria-hidden="true"></div>
+              <div class="scene-bottom-note"><span id="sceneModeLabel">ROOM BUS / LOCAL DEMO</span><span>CLICK A DISPLAY TO INSPECT</span></div>
+            </div>
+          </div>
+          <div class="scene-caption-row"><span><b>PROVISIONAL COMPOSITION</b> · placement and scale are not measured</span><span><span class="caption-key"></span> interactive hotspot</span></div>
+        </section>
+
+        <aside class="operator-panel" aria-label="Prototype controls and simulated systems">
+          <div class="panel-heading">
+            <div><p class="eyebrow">DEMO CONSOLE</p><h2>Room systems</h2></div>
+            <span class="local-chip">LOCAL ONLY</span>
+          </div>
+
+          <section class="hardware-card" aria-labelledby="hardware-heading">
+            <div class="card-heading"><div><span class="card-step">01 / DEVICE</span><h3 id="hardware-heading">Candidate hardware</h3></div><span class="candidate-status">UNVERIFIED</span></div>
+            <div class="computer-summary"><span class="hardware-glyph" aria-hidden="true">▰</span><span><small>COMPUTER UNIT</small><strong id="computerName">IBM PC/AT 5170</strong></span><span class="summary-state">CANDIDATE</span></div>
+            <div class="monitor-candidate-summary"><img id="monitorThumbnail" src="states/ibm5170/monitor_5151_candidate.png" alt=""><span><small>ART CANDIDATE</small><strong id="monitorCandidateName">IBM 5151</strong></span></div>
+            <label class="select-label" for="monitorSelect">CHOOSE MONITOR CANDIDATE</label>
+            <select id="monitorSelect" class="monitor-select" aria-label="Choose monitor candidate"></select>
+            <p class="hardware-note" id="hardwareNote">Candidate art only. Model details, dimensions and fit are not verified.</p>
+          </section>
+
+          <section class="systems-card" aria-labelledby="systems-heading">
+            <div class="card-heading"><div><span class="card-step">02 / INTERACTION</span><h3 id="systems-heading">Simulated systems</h3></div><span class="sim-count">03 CHANNELS</span></div>
+            <div class="mode-grid" role="group" aria-label="Choose simulated display mode">
+              <button class="mode-button is-active" type="button" data-mode="overview" aria-pressed="true"><span class="mode-icon overview-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>OVERVIEW</span></button>
+              <button class="mode-button" type="button" data-mode="comms" aria-pressed="false"><span class="mode-icon comms-icon" aria-hidden="true">⌁</span><span>COMMS</span></button>
+              <button class="mode-button" type="button" data-mode="route" aria-pressed="false"><span class="mode-icon route-icon" aria-hidden="true">⌖</span><span>ROUTE</span></button>
+              <button class="mode-button" type="button" data-mode="support" aria-pressed="false"><span class="mode-icon support-icon" aria-hidden="true">◌</span><span>HABITAT</span></button>
+            </div>
+            <div class="terminal-readout" id="terminalReadout" aria-live="polite"></div>
+          </section>
+
+          <section class="event-lab" aria-labelledby="event-lab-heading">
+            <div class="card-heading"><div><span class="card-step">03 / MAKE IT VISIBLE</span><h3 id="event-lab-heading">Trigger a demo event</h3></div><span class="sim-count">VISUAL CUE</span></div>
+            <div class="event-trigger-grid">
+              <button class="event-trigger" type="button" data-event="traffic"><span class="event-trigger-icon traffic-icon" aria-hidden="true">↗</span><span><strong>Traffic pass</strong><small>Shuttle outside glass</small></span></button>
+              <button class="event-trigger" type="button" data-event="comms"><span class="event-trigger-icon comms-trigger-icon" aria-hidden="true">⌁</span><span><strong>Comms ping</strong><small>Pulse + screen alert</small></span></button>
+              <button class="event-trigger" type="button" data-event="power"><span class="event-trigger-icon power-trigger-icon" aria-hidden="true">ϟ</span><span><strong>Power dip</strong><small>Brief visual flicker</small></span></button>
+            </div>
+            <p class="event-help">These cues alter only this preview. Click the scene banner to dismiss an event.</p>
+          </section>
+
+          <section class="switches-card" aria-labelledby="switches-heading">
+            <div class="card-heading"><div><span class="card-step">04 / VISUAL ONLY</span><h3 id="switches-heading">Room controls</h3></div><span class="no-save">NO SAVE</span></div>
+            <div class="switch-row"><span class="switch-icon power-icon" aria-hidden="true">⏻</span><span class="switch-copy"><strong>Console power</strong><small>Local display simulation</small></span><button class="toggle is-on" id="powerToggle" type="button" aria-pressed="true" aria-label="Toggle console power"><span></span></button></div>
+            <div class="switch-row"><span class="switch-icon window-icon" aria-hidden="true">◉</span><span class="switch-copy"><strong>Window event</strong><small>Show distant shuttle outside glass</small></span><button class="toggle" id="shipToggle" type="button" aria-pressed="false" aria-label="Toggle simulated window event"><span></span></button></div>
+            <div class="switch-row"><span class="switch-icon lamp-icon" aria-hidden="true">✳</span><span class="switch-copy"><strong>Task light</strong><small>Warm visual accent</small></span><button class="toggle is-on" id="lampToggle" type="button" aria-pressed="true" aria-label="Toggle simulated task light"><span></span></button></div>
+          </section>
+
+          <section class="event-card" aria-labelledby="event-heading">
+            <div class="event-title"><h3 id="event-heading">Local event log</h3><button id="resetButton" type="button" class="reset-button">RESET</button></div>
+            <ol class="event-list" id="eventList" aria-live="polite"><li><time>NOW</time><span>Simulation ready. No game connection.</span></li></ol>
+          </section>
+
+          <div class="disclaimer"><span class="disclaimer-mark">i</span><p><strong>Prototype boundary</strong><br>Controls change this page only. System values are mock data; no game state, hardware, network, or runtime is connected.</p></div>
+        </aside>
+      </div>
+    </main>
+    <footer class="footer"><span>BEACON 9 <i>·</i> OPERATOR ROOM</span><span>INTERACTIVE PREVIEW <i>·</i> ART CANDIDATES ONLY</span><span>NO PRODUCTION APPROVAL</span></footer>
+  </div>
+</body>
+</html>
