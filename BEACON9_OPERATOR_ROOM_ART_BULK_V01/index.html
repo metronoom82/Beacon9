@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10181b">
   <title>BEACON 9 — Operator Room Prototype</title>
-  <link rel="stylesheet" href="prototype.css">
-  <script src="prototype.js" defer></script>
+  <link rel="stylesheet" href="prototype.css?v=face-device-map-v28">
+  <script src="prototype.js?v=face-device-map-v28" defer></script>
 </head>
 <body>
   <div class="app-shell">
@@ -35,7 +35,7 @@
       </section>
 
       <nav class="state-tabs" id="stateTabs" aria-label="Choose room hardware state">
-        <button class="state-tab is-active" type="button" data-state="ibm" aria-pressed="true"><span class="tab-index">01</span><span><strong>IBM 5170</strong><small>IBM 5151 CRT</small></span></button>
+        <button class="state-tab is-active" type="button" data-state="ibm" aria-pressed="true"><span class="tab-index">01</span><span><strong>IBM 5170</strong><small>5151 CRT · Hercules adapter</small></span></button>
         <button class="state-tab" type="button" data-state="hp" aria-pressed="false"><span class="tab-index">02</span><span><strong>HP Z800</strong><small>ZR22w / LP2475w</small></span></button>
         <button class="state-tab" type="button" data-state="winbot" aria-pressed="false"><span class="tab-index">03</span><span><strong>WINBOT</strong><small>AW3423DW candidate</small></span></button>
         <button class="state-tab" type="button" data-state="aw3225" aria-pressed="false"><span class="tab-index">04</span><span><strong>WINBOT · AW3225QF</strong><small>Optional display state</small></span></button>
@@ -74,7 +74,7 @@
               <div class="lamp-glow" id="lampGlow" aria-hidden="true"></div>
 
               <div class="scene-stamp"><span>DECK 03</span><i></i><span>ORBITAL OPERATIONS</span></div>
-              <div class="scene-candidate-tag"><span class="tag-square"></span><span id="sceneHardwareLabel">IBM PC/AT 5170</span><small>CANDIDATE SET</small></div>
+              <div class="scene-candidate-tag"><span class="tag-square"></span><span id="sceneHardwareLabel">IBM PC/AT 5170</span><small id="sceneComputerViewLabel">FRONT VIEW</small></div>
               <div class="scene-event-toast" id="sceneEventToast" role="status" aria-live="polite" aria-hidden="true">
                 <span class="event-toast-icon" id="eventToastIcon" aria-hidden="true">!</span>
                 <span class="event-toast-copy"><small id="eventToastKicker">SIMULATED EVENT / DEMO</small><strong id="eventToastTitle">DOCKING TRAFFIC</strong><span id="eventToastDetail">External traffic crossing viewport.</span></span>
@@ -82,29 +82,43 @@
               </div>
 
               <div class="desk-shadow" aria-hidden="true"></div>
+              <div class="desk-return desk-return-left" aria-hidden="true"></div>
+              <div class="desk-return desk-return-right" aria-hidden="true"></div>
               <div class="desk-top" aria-hidden="true"><span></span><span></span><span></span></div>
               <div class="desk-front" aria-hidden="true"><span class="desk-front-line"></span><span class="desk-console-light"></span></div>
 
               <div class="hardware-anchor computer-anchor" id="computerAnchor">
-                <img class="hardware-image" id="computerImage" src="states/ibm5170/computer_unit_candidate.png" alt="IBM computer candidate">
-                <button class="hardware-hotspot" id="computerHotspot" type="button" aria-label="Inspect computer candidate"><span>COMPUTER</span></button>
+                <div class="computer-image-window">
+                  <img class="hardware-image" id="computerImage" src="states/ibm5170/computer_unit_front_candidate.png?v=ibm-front-v3" alt="IBM PC/AT 5170 straight-on front-view candidate">
+                </div>
+                <button class="hardware-hotspot" id="computerHotspot" type="button" aria-label="Inspect computer candidate in front view"><span>COMPUTER · FRONT VIEW</span></button>
               </div>
               <div class="hardware-anchor primary-monitor-anchor" id="primaryMonitorAnchor">
-                <div class="front-monitor" id="frontMonitor" aria-label="Frontal simulated primary display">
+                <div class="front-monitor" id="frontMonitor" aria-label="Front-facing IBM 5151 monochrome CRT proxy; Hercules HGC output is simulated">
+                  <img class="aw3225-front-monitor-art" src="states/winbot_aw3225qf/monitor_aw3225qf_front_candidate.png" alt="" aria-hidden="true">
                   <div class="front-monitor-body">
-                    <div class="front-screen-glass" id="frontScreenGlass">
-                      <div class="screen-ui-header"><span id="frontScreenCode">ROOM BUS / 01</span><span class="screen-sim-tag"><i></i> SIM</span></div>
-                      <div class="screen-ui-main">
-                        <div class="screen-radar" aria-hidden="true"><span></span><i></i><b></b></div>
-                        <div class="screen-copy"><small id="frontScreenEyebrow">LOCAL DEMO</small><strong id="frontScreenTitle">ROOM OVERVIEW</strong><span id="frontScreenSummary">No live telemetry connected.</span></div>
+                    <div class="front-monitor-face">
+                      <div class="crt-recess">
+                        <div class="front-screen-glass" id="frontScreenGlass">
+                          <div class="screen-ui-header"><span id="frontScreenCode">HGC / MONO</span><span class="screen-sim-tag"><i></i> SIM</span></div>
+                          <div class="screen-ui-main">
+                            <div class="screen-radar" aria-hidden="true"><span></span><i></i><b></b></div>
+                            <div class="screen-copy"><small id="frontScreenEyebrow">LOCAL DEMO</small><strong id="frontScreenTitle">ROOM OVERVIEW</strong><span id="frontScreenSummary">No live telemetry connected.</span></div>
+                          </div>
+                          <div class="screen-ui-footer"><span id="frontScreenFooter">CANDIDATE DISPLAY · MOCK DATA</span><span class="screen-signal"><i></i><i></i><i></i></span></div>
+                        </div>
                       </div>
-                      <div class="screen-ui-footer"><span id="frontScreenFooter">CANDIDATE DISPLAY · MOCK DATA</span><span class="screen-signal"><i></i><i></i><i></i></span></div>
+                      <div class="front-monitor-controls" aria-hidden="true">
+                        <div class="monitor-brand-badge"><strong>IBM</strong><small>PC DISPLAY</small></div>
+                        <span class="monitor-control-knob"></span>
+                        <span class="monitor-control-knob monitor-control-brightness"></span>
+                      </div>
                     </div>
-                    <div class="front-monitor-chin"><span>BEACON 9 <i>·</i> DISPLAY PROXY</span><span class="monitor-power-led"></span></div>
+                    <div class="front-monitor-chin"><span id="frontMonitorChinLabel">IBM 5151</span><span class="monitor-power-led"></span></div>
                   </div>
                   <div class="front-monitor-neck"></div><div class="front-monitor-foot"></div>
                 </div>
-                <button class="hardware-hotspot" id="primaryMonitorHotspot" type="button" aria-label="Open simulated primary display"><span>PRIMARY DISPLAY · FRONTAL PROXY</span></button>
+                <button class="hardware-hotspot" id="primaryMonitorHotspot" type="button" aria-label="Open IBM 5151 monochrome CRT candidate display"><span id="primaryMonitorHotspotText">PRIMARY DISPLAY · IBM 5151 CRT</span></button>
               </div>
               <div class="hardware-anchor comms-anchor" id="commsAnchor">
                 <img class="hardware-image" src="shared/monitor_comms_bezel.png" alt="Communications display candidate">
@@ -113,7 +127,7 @@
               </div>
 
               <div class="scene-power-wash" aria-hidden="true"></div>
-              <div class="scene-bottom-note"><span id="sceneModeLabel">ROOM BUS / LOCAL DEMO</span><span>CLICK A DISPLAY TO INSPECT</span></div>
+              <div class="scene-bottom-note"><span id="sceneModeLabel">PRIMARY / OVERVIEW · MOCK</span><span>CLICK A DISPLAY TO INSPECT</span></div>
             </div>
           </div>
           <div class="scene-caption-row"><span><b>PROVISIONAL COMPOSITION</b> · placement and scale are not measured</span><span><span class="caption-key"></span> interactive hotspot</span></div>
@@ -128,19 +142,39 @@
           <section class="hardware-card" aria-labelledby="hardware-heading">
             <div class="card-heading"><div><span class="card-step">01 / DEVICE</span><h3 id="hardware-heading">Candidate hardware</h3></div><span class="candidate-status">UNVERIFIED</span></div>
             <div class="computer-summary"><span class="hardware-glyph" aria-hidden="true">▰</span><span><small>COMPUTER UNIT</small><strong id="computerName">IBM PC/AT 5170</strong></span><span class="summary-state">CANDIDATE</span></div>
-            <div class="monitor-candidate-summary"><img id="monitorThumbnail" src="states/ibm5170/monitor_5151_candidate.png" alt=""><span><small>ART CANDIDATE</small><strong id="monitorCandidateName">IBM 5151</strong></span></div>
+            <div class="computer-view-inspector" id="computerViewInspector">
+              <div class="computer-view-heading"><strong>INSPECTION VIEW</strong><span id="computerViewLabel">FRONT VIEW · CANDIDATE</span></div>
+              <div class="computer-view-stage"><img id="computerViewImage" src="states/ibm5170/computer_unit_front_candidate.png" alt="IBM PC/AT 5170 front-view candidate"></div>
+              <div class="computer-view-controls" role="group" aria-label="Choose separate inspection view; main scene stays front-facing">
+                <button class="computer-view-button" type="button" data-computer-view="threeQuarter" aria-label="Show three-quarter computer view" aria-pressed="false">¾ VIEW</button>
+                <button class="computer-view-button is-active" type="button" data-computer-view="front" aria-label="Show front view of computer" aria-pressed="true">FRONT</button>
+                <button class="computer-view-button" type="button" data-computer-view="serviceRear" aria-label="Show service or rear computer candidate view" aria-pressed="false">SERVICE / REAR</button>
+              </div>
+              <p class="computer-view-note" id="computerViewNote">Alternate candidate views are for this inspector only; the main-scene computer stays front-facing.</p>
+            </div>
+            <div class="monitor-candidate-summary"><img id="monitorThumbnail" src="states/ibm5170/monitor_5151_candidate.png?v=ibm-5151-hercules-v1" alt=""><span><small id="monitorCandidateView">ART CANDIDATE · P13 · ¾ VIEW</small><strong id="monitorCandidateName">IBM 5151 · MONO CRT</strong></span></div>
             <label class="select-label" for="monitorSelect">CHOOSE MONITOR CANDIDATE</label>
             <select id="monitorSelect" class="monitor-select" aria-label="Choose monitor candidate"></select>
-            <p class="hardware-note" id="hardwareNote">Candidate art only. Model details, dimensions and fit are not verified.</p>
+            <p class="hardware-note" id="hardwareNote">P13 is the angled ¾-view IBM 5151 monochrome CRT candidate. The main-scene monitor is a front-facing 2D proxy sized and placed to the v0.3 relative center-screen proposal; HGC / MONO content is a local mock. Hercules is the graphics adapter, not a separate monitor. Map alignment, model fidelity, fit and mount remain unverified.</p>
           </section>
 
           <section class="systems-card" aria-labelledby="systems-heading">
-            <div class="card-heading"><div><span class="card-step">02 / INTERACTION</span><h3 id="systems-heading">Simulated systems</h3></div><span class="sim-count">03 CHANNELS</span></div>
-            <div class="mode-grid" role="group" aria-label="Choose simulated display mode">
-              <button class="mode-button is-active" type="button" data-mode="overview" aria-pressed="true"><span class="mode-icon overview-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>OVERVIEW</span></button>
+            <div class="card-heading"><div><span class="card-step">02 / DISPLAY FACES</span><h3 id="systems-heading">UI face → device map</h3></div><span class="sim-count">1 + 3 DEVICES</span></div>
+            <div class="mode-grid" role="group" aria-label="Choose a simulated UI face and its assigned display device">
+              <button class="mode-button is-active" type="button" data-mode="overview" aria-pressed="true"><span class="mode-icon overview-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>PRIMARY</span></button>
               <button class="mode-button" type="button" data-mode="comms" aria-pressed="false"><span class="mode-icon comms-icon" aria-hidden="true">⌁</span><span>COMMS</span></button>
               <button class="mode-button" type="button" data-mode="route" aria-pressed="false"><span class="mode-icon route-icon" aria-hidden="true">⌖</span><span>ROUTE</span></button>
-              <button class="mode-button" type="button" data-mode="support" aria-pressed="false"><span class="mode-icon support-icon" aria-hidden="true">◌</span><span>HABITAT</span></button>
+              <button class="mode-button" type="button" data-mode="support" aria-pressed="false"><span class="mode-icon support-icon" aria-hidden="true">◌</span><span>LIFE SUPPORT</span></button>
+            </div>
+            <div class="face-map-note">
+              <div class="face-map-heading"><strong>FACE → DEVICE</strong><span>1 PRIMARY + 3 FIXED</span></div>
+              <ul class="face-map-list">
+                <li><span>PRIMARY CONNECTION</span><b>Primary monitor · state-specific</b></li>
+                <li><span>LIFE-SUPPORT</span><b>Separate fixed display</b></li>
+                <li><span>ROUTE / TRADE-OFF</span><b>Separate fixed display</b></li>
+                <li><span>COMMS / RECEIPT</span><b>Separate fixed display</b></li>
+              </ul>
+              <p>P09–P11 remain unselected display candidates. Four UI faces map to one primary monitor plus three separate fixed-function displays—not four extra screens. This map approves no housing, placement or physical fit.</p>
             </div>
             <div class="terminal-readout" id="terminalReadout" aria-live="polite"></div>
           </section>
@@ -171,6 +205,19 @@
         </aside>
       </div>
     </main>
+    <dialog class="computer-inspection-dialog" id="computerInspectionDialog" aria-labelledby="computerInspectionTitle">
+      <div class="computer-inspection-header">
+        <div><span class="card-step">HARDWARE / SEPARATE VIEW</span><h2 id="computerInspectionTitle">IBM PC/AT 5170 · FRONT VIEW</h2></div>
+        <button class="computer-inspection-close" id="closeComputerInspection" type="button" aria-label="Close computer inspection">×</button>
+      </div>
+      <div class="computer-inspection-stage"><img id="computerInspectionImage" src="states/ibm5170/computer_unit_front_candidate.png" alt="IBM PC/AT 5170 front-view candidate"></div>
+      <div class="computer-inspection-details"><span id="computerInspectionViewLabel">FRONT VIEW · CANDIDATE</span><p id="computerInspectionNote">Front-view candidate shown at provisional in-room bounds; dimensions and physical placement are not approved.</p></div>
+      <div class="computer-view-controls computer-inspection-controls" role="group" aria-label="Choose computer inspection view">
+        <button class="computer-view-button" type="button" data-computer-view="threeQuarter" aria-label="Show three-quarter computer view" aria-pressed="false">¾ VIEW</button>
+        <button class="computer-view-button is-active" type="button" data-computer-view="front" aria-label="Show front view of computer" aria-pressed="true">FRONT</button>
+        <button class="computer-view-button" type="button" data-computer-view="serviceRear" aria-label="Show service or rear computer candidate view" aria-pressed="false">SERVICE / REAR</button>
+      </div>
+    </dialog>
     <footer class="footer"><span>BEACON 9 <i>·</i> OPERATOR ROOM</span><span>INTERACTIVE PREVIEW <i>·</i> ART CANDIDATES ONLY</span><span>NO PRODUCTION APPROVAL</span></footer>
   </div>
 </body>
