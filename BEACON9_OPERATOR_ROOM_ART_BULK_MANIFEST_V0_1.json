@@ -14,7 +14,11 @@
     "assembledStatePreviewCount": 4,
     "generatedCandidateImageCount": 24,
     "remainingCandidateImageCount": 0,
-    "alphaQualifiedCandidateCount": 14
+    "alphaQualifiedCandidateCount": 14,
+    "supplementalFrontViewCandidateCount": 4,
+    "supplementalFrontViewCutoutReviewPendingCount": 4,
+    "supplementalMonitorFrontViewCandidateCount": 1,
+    "supplementalMonitorFrontViewCutoutReviewPendingCount": 1
   },
   "outputRoot": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/",
   "sourceMapping": {
@@ -84,7 +88,7 @@
       "Earth or mountain horizon",
       "airport/control-tower or glass-atrium reading",
       "busy nebula, permanent ship, bright engine trails or neon",
-      "extra monitors, duplicate controls, keyboard, clutter or plants",
+      "unmapped extra physical screens beyond one primary monitor plus the three confirmed fixed function displays; duplicate control banks, keyboard, clutter or plants",
       "characters/player art",
       "readable generated text, labels, numbers, logos or watermarks",
       "photorealistic, glossy 3D or vector/blockout finish",
@@ -1046,7 +1050,7 @@
     {
       "id": "inspection_views",
       "status": "open",
-      "description": "No close-up cameras are mapped yet; confirm whether alternate inspection views are required and define their framing without adding interactions."
+      "description": "The prototype now switches between the existing three-quarter and service/rear candidates and the three supplemental front-view candidates. This local illustrative view switcher does not approve a camera, zoom, geometry, physical fit, or new interaction; inspection framing and model fidelity remain open."
     },
     {
       "id": "window_mask",
@@ -1787,5 +1791,520 @@
     ],
     "importNote": "Both AI groups are received and present at their exact candidate paths; all remain unapproved. The current AI_2 Drive objects identified as corrected were recursively re-listed and downloaded: all seven expected files are byte-identical to the registered outputs, so no refresh/replacement was needed and the contact sheet remains current. Pixel audit finds exact RGB (0,128,0) only under alpha-zero pixels, with none at nonzero alpha; hidden transparent RGB may bleed under resampling. Four AI_2 extras at AI_1-populated P12/P13/P14/P17 paths match their prior staged hashes, retain binary alpha, and remain unimported with no AI_1 overwrite. Production, hardware, fit, geometry and runtime gates remain open.",
     "intakeScript": "tools/operator-room-art/audit_candidate_intake.py"
+  },
+  "supplementalCandidates": {
+    "description": "Three supplemental computer front views and one AW3225QF front-view monitor candidate generated as follow-ups outside prompts P01-P24. These do not change the original prompt-count or generated-Pxx ledger.",
+    "assets": [
+      {
+        "id": "computer_ibm5170_front",
+        "kind": "hardware_candidate",
+        "scope": "supplemental_alternate_2d_front_inspection_view",
+        "view": "straight-on front view; separate from three-quarter and service/rear candidates",
+        "output": "states/ibm5170/computer_unit_front_candidate.png",
+        "relatedViews": {
+          "threeQuarter": "states/ibm5170/computer_unit_candidate.png",
+          "serviceRear": "states/ibm5170/computer_unit_inspection_candidate.png"
+        },
+        "status": "supplemental_candidate_cutout_processed_visual_screened_unapproved",
+        "processing": {
+          "backgroundRemoval": "Edge-seeded flood-fill of near-white background at 14% ImageMagick color fuzz; applied only to this added front-view image.",
+          "preservation": "Existing three-quarter and service/rear candidate files were not modified.",
+          "qaNote": "Transparent background is present and the image was visually screened. Edge/halo cleanup, exact model fidelity, front-panel details, dimensions, fit, lighting and inspection framing remain unverified."
+        },
+        "blockers": [
+          "model-specific fidelity and front-panel details require verified references",
+          "background-removal edge quality and possible halo require review",
+          "dimensions, fit, and inspection framing remain open"
+        ],
+        "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/ibm5170/computer_unit_front_candidate.png",
+        "imageMetadata": {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024,
+          "channels": "sRGBA",
+          "alphaChannel": true,
+          "fullyOpaque": false,
+          "transparentPixelPercent": 67.36,
+          "alphaBoundingBox": "872x401+76+316",
+          "bytes": 984309,
+          "sha256": "9b05f5fb1e46fee3ed4a43be9185c337abeb54bf3b02b3e8f95b20bf3190aa23"
+        },
+        "states": [
+          "MCR-IBM5170"
+        ]
+      },
+      {
+        "id": "computer_hp_z800_front",
+        "kind": "hardware_candidate",
+        "scope": "supplemental_alternate_2d_front_inspection_view",
+        "view": "straight-on front view; separate from three-quarter and service/rear candidates",
+        "output": "states/hp_z800/computer_unit_front_candidate.png",
+        "relatedViews": {
+          "threeQuarter": "states/hp_z800/computer_unit_candidate.png",
+          "serviceRear": "states/hp_z800/computer_unit_inspection_candidate.png"
+        },
+        "status": "supplemental_candidate_cutout_processed_visual_screened_unapproved",
+        "processing": {
+          "backgroundRemoval": "Edge-seeded flood-fill of near-white background at 14% ImageMagick color fuzz; applied only to this added front-view image.",
+          "preservation": "Existing three-quarter and service/rear candidate files were not modified.",
+          "qaNote": "Transparent background is present and the image was visually screened. Edge/halo cleanup, exact model fidelity, front-panel details, dimensions, fit, lighting and inspection framing remain unverified."
+        },
+        "blockers": [
+          "model-specific fidelity and front-panel details require verified references",
+          "background-removal edge quality and possible halo require review",
+          "dimensions, fit, and inspection framing remain open"
+        ],
+        "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/hp_z800/computer_unit_front_candidate.png",
+        "imageMetadata": {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024,
+          "channels": "sRGBA",
+          "alphaChannel": true,
+          "fullyOpaque": false,
+          "transparentPixelPercent": 68.6,
+          "alphaBoundingBox": "414x840+305+100",
+          "bytes": 1004427,
+          "sha256": "7567685921ac3710b7f8075e6d7a276bf920d43d5df4996f594d53e71943eb62"
+        },
+        "states": [
+          "MCR-HPZ800"
+        ]
+      },
+      {
+        "id": "computer_winbot_front",
+        "kind": "hardware_candidate",
+        "scope": "supplemental_alternate_2d_front_inspection_view",
+        "view": "straight-on front view; separate from three-quarter and service/rear candidates",
+        "output": "states/winbot/computer_unit_front_candidate.png",
+        "relatedViews": {
+          "threeQuarter": "states/winbot/computer_unit_candidate.png",
+          "serviceRear": "states/winbot/computer_unit_inspection_candidate.png"
+        },
+        "status": "supplemental_candidate_cutout_processed_visual_screened_unapproved",
+        "processing": {
+          "backgroundRemoval": "Edge-seeded flood-fill of near-white background at 14% ImageMagick color fuzz; applied only to this added front-view image.",
+          "preservation": "Existing three-quarter and service/rear candidate files were not modified.",
+          "qaNote": "Transparent background is present and the image was visually screened. Edge/halo cleanup, exact model fidelity, front-panel details, dimensions, fit, lighting and inspection framing remain unverified."
+        },
+        "blockers": [
+          "model-specific fidelity and front-panel details require verified references",
+          "background-removal edge quality and possible halo require review",
+          "dimensions, fit, and inspection framing remain open"
+        ],
+        "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot/computer_unit_front_candidate.png",
+        "imageMetadata": {
+          "format": "PNG",
+          "width": 1024,
+          "height": 1024,
+          "channels": "sRGBA",
+          "alphaChannel": true,
+          "fullyOpaque": false,
+          "transparentPixelPercent": 66.9,
+          "alphaBoundingBox": "613x704+206+185",
+          "bytes": 1136710,
+          "sha256": "bda7e90f50b55b465c54b863672eb278e1c3245f41b86a0efc46a4e5502ee8f1"
+        },
+        "states": [
+          "MCR-WINBOT",
+          "MCR-WINBOT-AW3225QF"
+        ]
+      },
+      {
+        "id": "monitor_aw3225qf_front",
+        "kind": "hardware_candidate",
+        "scope": "supplemental_alternate_2d_front_inspection_view",
+        "view": "straight-on front view paired with the P19 optional three-quarter candidate",
+        "output": "states/winbot_aw3225qf/monitor_aw3225qf_front_candidate.png",
+        "relatedViews": {
+          "threeQuarter": "states/winbot_aw3225qf/monitor_aw3225qf_optional_candidate.png"
+        },
+        "status": "supplemental_candidate_generated_cutout_processed_visual_screened_unapproved",
+        "processing": {
+          "backgroundRemoval": "Edge-seeded flood-fill of the generated checkerboard background at 24% ImageMagick color fuzz; cropped to the alpha bounds with 12 px transparent padding.",
+          "preservation": "Original P19 three-quarter monitor candidate remains unchanged.",
+          "qaNote": "Illustrative front-view art matches the existing pixel-art candidate style. Exact AW3225QF model details, logo, dimensions, mounting, placement and fit remain unverified; cutout edge/halo review remains open."
+        },
+        "blockers": [
+          "exact AW3225QF front-panel fidelity and branding require verified references/manual vector",
+          "cutout edge quality and possible halo require review",
+          "dimensions, mounting, placement and fit remain unverified"
+        ],
+        "generatedFile": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/winbot_aw3225qf/monitor_aw3225qf_front_candidate.png",
+        "imageMetadata": {
+          "format": "PNG",
+          "width": 966,
+          "height": 726,
+          "channels": "sRGBA",
+          "alphaChannel": true,
+          "fullyOpaque": false,
+          "transparentPixelPercent": 21.92,
+          "alphaBoundingBox": "942x702+12+12",
+          "bytes": 471666,
+          "sha256": "17d1f364a7e05fe36758633384831920f41709ca45f95daae4e649f84f764cae"
+        },
+        "states": [
+          "MCR-WINBOT-AW3225QF"
+        ]
+      }
+    ],
+    "prototype": {
+      "file": "BEACON9_OPERATOR_ROOM_ART_BULK_V01/index.html",
+      "viewOptions": [
+        "three-quarter",
+        "front",
+        "service/rear"
+      ],
+      "statesCovered": [
+        "MCR-IBM5170",
+        "MCR-HPZ800",
+        "MCR-WINBOT",
+        "MCR-WINBOT-AW3225QF"
+      ],
+      "status": "front-only local scene view across hardware states; ¾ and service/rear computer views remain switchable in the separate inspector only; candidate art is provisional and no physical fit, camera, repair interaction or production approval is implied",
+      "defaultInspectorView": "front",
+      "interaction": "Clicking the computer hotspot opens a separate inspection dialog; side-panel and modal inspection choices stay synchronized while the main-scene computer remains front-facing.",
+      "mainSceneBehavior": "The in-room computer image is locked to its front candidate in every hardware state. IBM's computer front candidate is CSS-cropped to hide its visible top plane; its source image is unchanged. P13's angled IBM 5151 monochrome CRT remains the ¾-view review thumbnail, while the main scene uses a front-facing 2D monitor proxy in the v0.3 relative center-screen zone with local HGC/MONO mock content. Hercules is the graphics adapter, not a separate monitor. The optional AW3225QF state uses the supplemental straight-on front-view monitor candidate in the main scene with the local mock UI layered over its blank panel; the original P19 three-quarter image remains unchanged. The map is qualitative and unmeasured; monitor fit, exact model fidelity and final physical placement are not approved.",
+      "winbotPlacementBasis": "In the qualitative v0.3 720x540 blockout, the WINBOT bay center is x=610 (84.72% stage width). The 1024x1024 front candidate's alpha bounds are 613x704+206+185 (center x=50.05%; lower edge y=889). At the 1440px desktop viewport (1034x772 stage), the visible alpha bounds are 208x238.84px at x=74.68%–94.80%, center 84.74%; the CSS right-return insert center is 84.71%, matching the blockout bay. The alpha base lands at 75.268% stage Y, 0.25px above the desk-top leading lip at 75.30%. This is relative scene alignment, not physical measurement; the blockout, mounting and fit remain provisional.",
+      "winbotPhysicalFit": {
+        "status": "open_actual_bay_mount_service_clearance_and_scene_calibration",
+        "audit": "BEACON9_OPERATOR_ROOM_WINBOT_FIT_AUDIT_V0_1.md",
+        "manufacturerCase": {
+          "model": "InWin WINBOT",
+          "productDimensionsMmHWD": [
+            700,
+            685,
+            648
+          ],
+          "netWeightKg": 22.46,
+          "packageDimensionsMmHWD": [
+            920,
+            720,
+            720
+          ],
+          "source": "https://www.in-win.com/en/gaming-chassis/winbot",
+          "note": "Manufacturer envelope; no separate project stand/mount, contact-footprint, opening/rotation clearance or service-route dimension is specified."
+        },
+        "candidateDisplaysOnly": {
+          "finalChoice": "undecided",
+          "AW3423DW": {
+            "factoryStandDimensionsMmWDSweepH": [
+              815.25,
+              305.71,
+              415.57,
+              525.57
+            ],
+            "standFootprintMmWD": [
+              430.72,
+              305.71
+            ],
+            "weightWithStandKg": 10.37,
+            "source": "https://www.dell.com/en-uk/shop/alienware-34-curved-qd-oled-gaming-monitor-aw3423dw/apd/210-bdsz/"
+          },
+          "AW3225QF_optional": {
+            "factoryStandDimensionsMmWDSweepH": [
+              715.56,
+              305.72,
+              472.77,
+              582.77
+            ],
+            "standFootprintMmWD": [
+              430.72,
+              305.72
+            ],
+            "weightWithStandKg": 9.35,
+            "source": "https://www.dell.com/en-gb/shop/monitors/apd/alienware-32-4k-qd-oled-gaming-monitor-aw3225qf/aw3225qf_monitor/-"
+          }
+        },
+        "deskPrototype": {
+          "topMmWDThickness": [
+            2850,
+            1280,
+            75
+          ],
+          "centerHeightMm": 780,
+          "source": "restored game/scripts/workplace.gd, operator()",
+          "status": "old prototype primitive, not a measured or approved dimension for the current 2D room"
+        },
+        "caseOnlyDeskEnvelopeCheck": {
+          "caseFootprintMmWD": [
+            685,
+            648
+          ],
+          "deskTopMmWD": [
+            2850,
+            1280
+          ],
+          "remainingSpanMmWD": [
+            2165,
+            632
+          ],
+          "status": "rough static tabletop comparison only; not service-bay fit or clearance approval"
+        },
+        "fitResult": "Manufacturer case dimensions are now known, but no physical pass/fail is possible: the 2D bay is unmeasured, the prototype desk is not the current room, and mount/base, motion envelope, monitor selection, clearances and removal path remain unverified.",
+        "requiredForApproval": [
+          "Measured usable service-bay opening and depth",
+          "Confirmed installed WINBOT base/feet, support and mounting footprint/load capacity",
+          "Opening/rotation swept clearance, ventilation and cable clearance",
+          "Measured service/removal route and access to rear handle/controls",
+          "Final monitor and selected stand/VESA mount envelope",
+          "Approved scale transform between physical workplek and relative 2D scene"
+        ]
+      },
+      "cacheBustVersion": "ibm-front-v27",
+      "allHardwareFitPlan": {
+        "status": "open_no_measured_installation_clearances_or_physical_pass_fail",
+        "document": "BEACON9_OPERATOR_ROOM_ALL_HARDWARE_FIT_PLAN_V0_1.md",
+        "fitAudit": "BEACON9_OPERATOR_ROOM_WINBOT_FIT_AUDIT_V0_1.md",
+        "decision": "Only the current computer is physically present in O-01. When upgraded, the replaced unit leaves the operator room; it may be stored elsewhere or removed. Its destination is outside this fit scope.",
+        "measurementClasses": {
+          "P": "manufacturer_or_historical_product_specification",
+          "S": "project_source_or_legacy_prototype_geometry_not_site_survey",
+          "R": "relative_2D_blockout_units_without_physical_transform",
+          "M": "measured_installed_site_data_none_found"
+        },
+        "roomSourceGeometry": {
+          "v072OperatorNominal": {
+            "nominalPlanDimensionsM": [
+              5.2,
+              6.0
+            ],
+            "nominalHeightM": 2.94,
+            "source": "plattegrond-v0.7.2.png",
+            "class": "S_project_source_not_site_measurement",
+            "note": "The plan labels these as nominal current-source dimensions, not a separate approved dimension drawing; no net clear dimensions or furnishings are included; plan axis order is not defined as width-depth."
+          },
+          "legacyPrototypeOperator": {
+            "nominalPlanDimensionsM": [
+              10.0,
+              10.0
+            ],
+            "wallHeightSourceM": 3.2,
+            "source": ".cache/beacon9-closeup-work/restored/beacon9-project-control/game/scripts/game.gd room(Vector3.ZERO, Vector2(10,10), ...) ",
+            "class": "S_legacy_prototype_not_site_measurement",
+            "note": "Conflicts with v0.7.2 nominal source geometry; neither source has a calibrated transform to the v0.3 2D blockout."
+          },
+          "nominalOpeningParametersM": {
+            "workModuleDoorWidth": 1.5,
+            "dockEvaPressureDoorWidth": 1.6,
+            "doorHeight": 2.15,
+            "source": "plattegrond-v0.7.2.png",
+            "class": "S_source_parameters_not_net_clear_opening",
+            "note": "Frames, net clear opening, room furnishings, turns and removal path are unmeasured."
+          }
+        },
+        "legacyWorksurface": {
+          "topDimensionsMmWidthDepthThickness": [
+            2850,
+            1280,
+            75
+          ],
+          "centerHeightMm": 780,
+          "source": "restored workplace.gd operator()",
+          "class": "S_legacy_prototype_not_current_installed_measurement"
+        },
+        "computerLayout": {
+          "blockoutBasis": "One complete computer per state. IBM PC/AT uses the central shelf proxy; HP Z800 and WINBOT have separate alternative proxies in the same right service-return zone, with a larger static envelope for WINBOT.",
+          "centralIBMStaticCaseEnvelopeMmWidthHeightDepth": [
+            540,
+            162,
+            439
+          ],
+          "centralIBMCaseLoadBasisKg": 19.5,
+          "rightReturnHPWINBOTStaticCaseEnvelopeMmWidthHeightDepth": [
+            685,
+            700,
+            648
+          ],
+          "rightReturnCaseLoadBasisKg": 29,
+          "winbotNetWeightKg": 22.46,
+          "caveat": "Static envelopes exclude feet/contact footprint, support, mounting, ventilation, cabling, operating/service movement and removal clearance.",
+          "physicalOccupancy": "One active computer in O-01 at a time; IBM uses central shelf, HP and WINBOT are alternative occupants of the right service-return zone. Replaced units are not stored in O-01."
+        },
+        "primaryDisplayCandidateEnvelope": {
+          "maximumOverallWidthMm": 815.25,
+          "maximumAdjustedHeightMm": 582.77,
+          "maximumPublishedDepthMm": 350,
+          "maximumCandidateWeightKg": 10.37,
+          "caveat": "Combines different monitor candidates; no final model or stand/mount is selected. IBM/HP base footprints and clearances remain incomplete."
+        },
+        "keyboardReference": {
+          "modelClass": "IBM AT/370 Enhanced 84-key keyboard reference",
+          "dimensionsMmWidthHeightDepth": [
+            467,
+            38,
+            211
+          ],
+          "weightKg": 2.72,
+          "source": "http://www.typewritten.org/Articles/IBM/g520-5087-1.pdf",
+          "class": "P_product_reference_exact_5170_keyboard_sku_unconfirmed"
+        },
+        "legacyOperatorItems": {
+          "relayMonitorBusMmWidthHeightDepth": [
+            650,
+            360,
+            220
+          ],
+          "relayMonitorBusPorts": 12,
+          "radioWorksurfaceMmWidthThicknessDepth": [
+            1500,
+            80,
+            1150
+          ],
+          "genericCrtBodyMmWidthHeightDepth": [
+            890,
+            710,
+            640
+          ],
+          "genericKeyboardMmWidthHeightDepth": [
+            1020,
+            65,
+            360
+          ],
+          "class": "S_legacy_prototype_primitives_not_model_accurate_or_installed_measurements",
+          "mappingStatus": "User-confirmed resolution: OP-03 relay/monitor-bus is a distinct physical device, not the control rail or comms/receipt display; its 650x360x220 mm value remains legacy prototype geometry only. User-confirmed resolution: OP-08 radio/traffic function is covered by the current comms/control arrangement, with no separate current O-01 table/workstation. Do not infer physical placement or fit from the old prototypes."
+        },
+        "blockoutZones": {
+          "canvas": [
+            720,
+            540
+          ],
+          "units": "relative_2D_unmeasured",
+          "fixedDisplays": {
+            "lifeSupport": [
+              56,
+              68
+            ],
+            "route": [
+              50,
+              43
+            ],
+            "communications": [
+              50,
+              43
+            ]
+          },
+          "controlRail": [
+            292,
+            26
+          ],
+          "class": "R_not_product_dimensions_or_mount_footprints",
+          "fixedDisplayPhysicalDeviceCount": 3,
+          "fixedDisplaysAreDistinctPhysicalDevices": true,
+          "primaryComputerMonitorIsSeparatePhysicalDevice": true,
+          "physicalDisplayCountPerComputerState": 4,
+          "fixedDisplayRoles": [
+            "lifeSupport",
+            "routeTradeoff",
+            "communicationsReceipt"
+          ],
+          "fixedDisplayHardwareStatus": "three separate physical devices confirmed; models, dimensions, masses and mounts unselected; blockout sizes remain relative only"
+        },
+        "unmeasuredSiteRequirements": [
+          "Finished room clear dimensions and actual door clear opening/route",
+          "Central shelf and WINBOT-bay clear opening, support footprint and load rating",
+          "WINBOT model/revision, contact points, opening/rotation sweep, ventilation and cable clearances",
+          "Monitor stand/base footprints or selected VESA mounts and movement envelopes",
+          "Exact keyboard model and physical dimensions",
+          "OP-03 actual model, footprint, mass, support/mount, port access and cable clearances",
+          "Physical model, dimensions, mass, mount, intended position/height and service access for each of the three confirmed fixed displays",
+          "Control-rail and console physical dimensions, operator reach and relation to the separate OP-03 device",
+          "Installation/removal route including turns, access and safe handling space",
+          "Approved transform from physical measurements to the 720x540 relative blockout",
+          "Exact operator chair/task-light models and full movement/reach envelopes if retained in the physical O-01 scope"
+        ],
+        "decisionStatus": "resolved_by_user_one_active_main_computer_per_state",
+        "siteSurveyStatus": "not_measured_yet_user_confirmed",
+        "siteSurveyNote": "The user confirms that physical room, bay and support-surface measurements are not available yet. Keep the fit proposal provisional and do not adjust scene geometry.",
+        "fitPlanAsOfDate": "2026-12-21",
+        "hardwareInventory": "BEACON9_OPERATOR_ROOM_HARDWARE_INVENTORY_V0_1.csv",
+        "siteMeasurementSheet": "BEACON9_OPERATOR_ROOM_SITE_MEASUREMENT_SHEET_V0_1.md",
+        "operatorEquipmentDecisions": {
+          "op03RelayMonitorBus": {
+            "decisionStatus": "resolved_by_user_as_separate_physical_device",
+            "portCount": 12,
+            "distinctFromControlRail": true,
+            "distinctFromCommsReceiptDisplay": true,
+            "legacyPrototypeEnvelopeMmWidthHeightDepth": [
+              650,
+              360,
+              220
+            ],
+            "legacyEnvelopeClass": "S_project_prototype_geometry_not_current_product_or_site_measurement",
+            "currentModelFootprintMassMountAndPlacement": "unknown_or_unmeasured",
+            "independentlyRepresentedInCurrentBlockout": false,
+            "fitStatus": "open; measure the actual device, support/contact surface, load and all-port/cable access before placement",
+            "representedInCurrentArtBatch": false
+          },
+          "op08RadioTrafficWorkstation": {
+            "decisionStatus": "resolved_by_user_function_covered_by_current_comms_control_arrangement",
+            "additionalCurrentO01TableOrWorkstation": false,
+            "legacyPrototypeWorksurfaceMmWidthThicknessDepth": [
+              1500,
+              80,
+              1150
+            ],
+            "legacyWorksurfaceClass": "S_project_prototype_geometry_only",
+            "fitStatus": "no separate radio/traffic worktop in current O-01 inventory; retain old desk only as historical source context"
+          },
+          "threeFixedDisplays": {
+            "decisionStatus": "resolved_by_user_as_three_distinct_physical_devices",
+            "roles": [
+              "life-support",
+              "route/trade-off",
+              "comms/receipt"
+            ],
+            "separateFromPrimaryComputerMonitor": true,
+            "relativeBlockoutZonesOnly": true,
+            "modelsDimensionsMassesAndMounts": "unselected_and_unmeasured",
+            "physicalPlacement": "unknown_pending_actual_models_and_site_measurement",
+            "physicalDeviceCount": 3,
+            "primaryComputerMonitorAdditionalPerState": true
+          }
+        },
+        "operatorDecisionStatus": "resolved_by_user_for_OP03_OP08_and_three_separate_fixed_displays",
+        "physicalFitStatus": "not_approved_no_site_measurements_or_physical_scale_bridge",
+        "sourceValidation": {
+          "driveWorkspaceInventory": {
+            "name": "WERKRUIMTE_INVENTARIS_U1_v0.1.csv",
+            "driveId": "1dL99TR9tsXfbBwUXfO6mEJZrJQhB2j4Y",
+            "sizeBytes": 17951,
+            "readStatus": "success_not_truncated",
+            "sourceClass": "file_and_provenance_index_not_physical_measurement",
+            "validatedRestoredPrototypeSources": [
+              {
+                "path": ".cache/beacon9-closeup-work/restored/beacon9-project-control/game/scripts/workplace.gd",
+                "bytes": 18487,
+                "sha256": "faea69bfcbd05082a0337883e65bc0b7a7f63f8d3f99dbc62b6e0da59d28b3d2",
+                "sourceArchiveDriveId": "11xjF9MJcyKGqn6eC4cLEDoV-mvJOxGw1"
+              },
+              {
+                "path": ".cache/beacon9-closeup-work/restored/beacon9-project-control/game/scripts/game.gd",
+                "bytes": 57977,
+                "sha256": "a363452171e4b2edb3874ff2f4dbd46853aec6b16febf14852a6fc295778546f",
+                "sourceArchiveDriveId": "11xjF9MJcyKGqn6eC4cLEDoV-mvJOxGw1"
+              }
+            ],
+            "validationResult": "local byte counts and SHA-256 values match the index; provenance is confirmed for old prototype sources only, not for installed room or product measurements"
+          }
+        },
+        "artPromptConstraintInterpretation": {
+          "physicalDisplaysPerComputerState": "one primary computer monitor plus three separate fixed function displays; no unassigned fifth screen",
+          "uiFaceCountIsNotPhysicalDeviceCount": "Life-support, route/trade-off, comms/receipt and primary-connection are four UI faces corresponding to the three fixed displays plus one primary monitor.",
+          "op03Representation": "OP-03 is a separate physical relay-bus device, but no model or placement is selected; it is not separately represented in the current 2D blockout or art batch. P06 is the existing control rail and is not OP-03.",
+          "legacyOp03EnvelopeUse": "Do not generate or place OP-03 art or geometry from its 650x360x220 mm legacy prototype envelope alone."
+        },
+        "bulkAudit": "BEACON9_OPERATOR_ROOM_BULK_AUDIT_V0_1.md",
+        "siteMeasurementCapture": "BEACON9_OPERATOR_ROOM_SITE_MEASUREMENT_CAPTURE_V0_1.csv",
+        "equipmentSelectionMatrix": "BEACON9_OPERATOR_ROOM_EQUIPMENT_SELECTION_MATRIX_V0_1.csv",
+        "conditionalFitCalculation": "BEACON9_OPERATOR_ROOM_CONDITIONAL_FIT_CALCULATION_V0_1.csv",
+        "measurementCaptureStatus": "47_measurement_ids_all_site_values_blank",
+        "equipmentSelectionStatus": "18_rows_no_new_model_or_mount_selected",
+        "conditionalFitCalculationStatus": "18_rows_all_physical_results_not_evaluable_including_static_keyboard_tray_comparison",
+        "sceneGeometryChange": "none_blockout_hash_preserved",
+        "sourcePlanRasterMeasurements": "BEACON9_OPERATOR_ROOM_SOURCE_PLAN_RASTER_MEASUREMENTS_V0_1.csv",
+        "sourcePlanRasterMeasurementStatus": "nominal_source_png_scale_bar_and_outline_cross_check_only_not_site_measurement"
+      }
+    }
   }
 }

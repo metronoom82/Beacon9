@@ -1,7 +1,7 @@
 # BEACON 9 — Operator Room
 ## Bulk art-preparation pack v0.1
 
-**Status: all 24/24 image candidates are present; review and production gates remain open.** AI #1's seven candidates were imported from its Drive ZIP; AI #2's seven expected candidates were imported from the Drive intake folder tree. All 14 external PNGs passed real-alpha checks and remain unapproved visual candidates. AI #2's drop included four extra files at already-populated AI #1 paths; they were not imported or used to overwrite existing assets. This pack makes the selected room direction, full asset inventory, per-asset prompt set, output naming and review gates explicit. No production-ready art has been accepted, and no game, mapping, measurements, collision, gameplay, device choices or runtime were changed.
+**Status: all 24/24 original P01–P24 image candidates are present; review and production gates remain open.** AI #1's seven candidates were imported from its Drive ZIP; AI #2's seven expected candidates were imported from the Drive intake folder tree. All 14 external PNGs passed real-alpha checks and remain unapproved visual candidates. AI #2's drop included four extra files at already-populated AI #1 paths; they were not imported or used to overwrite existing assets. Three additional user-requested front-view candidates for IBM 5170, HP Z800 and WINBOT are registered separately as supplemental candidates; they do not change the 24-prompt count, and their cutout-edge review is still open. This pack makes the selected room direction, full asset inventory, per-asset prompt set, output naming and review gates explicit. No production-ready art has been accepted, and no game, mapping, measurements, collision, gameplay, device choices or runtime were changed.
 
 ## 1. Stable references and what each one means
 
@@ -17,7 +17,7 @@
 - A **large, reinforced, pressure-rated, multi-pane viewport** integrated into the bulkhead; it must read as spacecraft structure, not a tower, airport/control tower or glass atrium.
 - Default space is quiet, dark and sparse, with only a few distant stars. **No ship is baked into the empty-space base.** The rare docking ship is a separate sprite/layer.
 - Existing BEACON 9 style: hand-painted pixel art with readable pixel clusters and controlled dithering; tactile worn steel; muted blue-gray and aged ivory/beige; restrained mustard; cool ceiling fluorescence, modest warm task light and localized subdued green CRT phosphor. Keep perspective, contact shadows and wear coherent across every asset.
-- Keep the work surfaces calm. No extra screens, control banks, plants, clutter, characters, new gameplay objects, mission clues or invented mechanics.
+- Keep the work surfaces calm. The confirmed hardware count is one primary computer monitor plus three distinct fixed function displays (life-support, route/trade-off and comms/receipt); prohibit only **unmapped extra screens** beyond those four. No extra control banks, plants, clutter, characters, new gameplay objects, mission clues or invented mechanics.
 - No AI-generated readable UI text, labels, numbers or logos. Render exact text and screen UI separately from verified game strings/vector assets. Leave any AW3225QF logo zone blank for a later, deliberate vector treatment.
 
 ## 3. Batch-generation contract
@@ -31,13 +31,13 @@
 
 ## 4. Inventory and state coverage
 
-The machine-readable inventory and prompt IDs are in `BEACON9_OPERATOR_ROOM_ART_BULK_MANIFEST_V0_1.json`; the copy-ready prompts are in `BEACON9_OPERATOR_ROOM_ART_BULK_PROMPTS_V0_1.md`.
+The machine-readable inventory and prompt IDs are in `BEACON9_OPERATOR_ROOM_ART_BULK_MANIFEST_V0_1.json`; the copy-ready prompts are in `BEACON9_OPERATOR_ROOM_ART_BULK_PROMPTS_V0_1.md`. P09–P11 are candidate housings for the three fixed function displays; the primary computer monitor is a separate state-specific device. OP-03 is confirmed as a separate physical relay-bus device but is not represented as an asset in the current blockout/art batch: its actual model, appearance and placement remain open. P06 is the existing control rail, not OP-03. Do not invent an OP-03 silhouette or add a screen/console location from its legacy 650×360×220 mm prototype envelope.
 
 | Batch | Contents | Output approach |
 |---|---|---|
 | A — Shared environment | room shell, empty-space base, reinforced viewport frame, U-console, chair, fixed control rail and restrained props | Shared modules; no ship and no state-specific computer baked into the shell. |
 | B — Equipment candidates | IBM PC/AT 5170 + IBM 5151 candidate; HP Z800 + ZR22w candidate and LP2475w alternate; InWin WINBOT + AW3423DW candidate; optional white AW3225QF monitor | Separate object cutouts; hardware accuracy remains open until source references and fit are reviewed. |
-| C — Screen faces | life-support, route, primary-connection and communications panels | Hand-authored/vector UI from existing BEACON 9 semantics; not AI-generated pseudo-text. |
+| C — Screen faces | Three fixed-device faces (life-support, route/trade-off, comms/receipt) plus the primary-connection face for the primary computer monitor | Four UI layers correspond to one primary monitor plus three distinct fixed displays; this does not imply any additional physical screens. Hand-authored/vector UI only. |
 | D — Window event | one distant docking-craft sprite | Separate transparent cutout; no timing, path, trigger or runtime behaviour decided here. |
 | E — Inspection candidates | console service-side view plus IBM/HP/WINBOT alternate computer views | Alternate 2D views of the same mapped objects; no cutaway, invented connector or new repair interaction. Hardware fidelity remains blocked by source references. |
 | F — Derived production pieces | aperture/mullion mask, console/chair/device occlusion masks, vector screen faces, layer composites and four state preview renders | Trace/derive from reviewed art, existing game UI and measured geometry; do not image-generate masks or infer them from the concept PNG. |
@@ -53,7 +53,9 @@ Shared room geometry is intended to be reused; only the state-specific unit and 
 
 ## 5. Bulk prompts and acceptance checks
 
-Each `Pxx` prompt in the prompt file is one standalone output. The image-generation set is **24 separate candidates**, including four alternate service/inspection views, plus four vector screen-face designs and derived masks/composites. All 24 image candidates are now present. P01/P02 are intentionally opaque bases; P03–P10 still fail cutout-alpha QA; the 14 externally supplied P11–P24 assets have real alpha but remain review-only. No production-ready image has been accepted.
+Each `Pxx` prompt in the prompt file is one standalone output. The original image-generation set is **24 separate candidates**, including four alternate service/inspection views, plus four vector screen-face designs and derived masks/composites. All 24 P01–P24 candidates are present. P01/P02 are intentionally opaque bases; P03–P10 still fail cutout-alpha QA; the 14 externally supplied P11–P24 assets have real alpha but remain review-only. No production-ready image has been accepted.
+
+The user's later front-view request added three separate candidate images in `BEACON9_OPERATOR_ROOM_ART_BULK_V01/states/{ibm5170,hp_z800,winbot}/computer_unit_front_candidate.png`. They are supplemental candidates, not P25–P27, and do not alter the original prompt ledger. The main room scene is now locked to each computer's front candidate; the ¾ and service/rear views are available only in the separate inspection panel/dialog. The computer hotspot opens that dialog. The room shell/composition stays three-quarter; the candidate computer artwork remains within provisional bounds. For the IBM front view, the main-scene computer image is CSS-cropped to hide its visible top plane; the source candidate file is unchanged. P13's angled IBM 5151 monochrome CRT image remains a ¾-view review thumbnail, while the main scene uses a front-facing 2D monitor proxy in the v0.3 relative center-screen zone. The proxy shows a local HGC/MONO mock, not a live signal. Hercules is identified as the graphics adapter, not a separate monitor. The v0.3 map is qualitative and unmeasured; monitor size, visual alignment, model fidelity, fit and mount remain unverified. The front-view image files have a near-white edge-flood-fill cutout, but edge/halo QC and model fidelity remain open. The optional AW3225QF uses the same WINBOT unit and front-view art.
 
 For every image candidate, review:
 
