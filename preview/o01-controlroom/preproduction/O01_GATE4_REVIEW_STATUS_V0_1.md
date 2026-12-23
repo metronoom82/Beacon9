@@ -21,6 +21,8 @@ The missing close-out evidence is an approved as-built/CAD or authorised field s
 
 Evidence records: `BEACON9_OPERATOR_ROOM_SOURCE_PLAN_RASTER_MEASUREMENTS_V0_2.csv`, `BEACON9_OPERATOR_ROOM_SITE_MEASUREMENT_CAPTURE_V0_1.csv`, `BEACON9_OPERATOR_ROOM_CONDITIONAL_FIT_CALCULATION_V0_1.csv`, `BEACON9_OPERATOR_ROOM_SITE_MEASUREMENT_SHEET_V0_1.md` and `BEACON9_OPERATOR_ROOM_O01_DIGITAL_REMEASUREMENT_V0_2.md`.
 
+As a Gate 4 follow-up, targeted Google Drive filename searches for survey/site measurement/meetstaat and as-built/CAD/bouwtekening/locatie returned zero results. Broader full-text queries returned noisy, incomplete matches and were not treated as measurement evidence. This narrows the search but does not prove that no survey exists elsewhere in Drive.
+
 ## 3. Runtime art and occlusion review
 
 **Result: visually inspected; final art and occlusion remain `NOT_APPROVED`.** The actual WebGL screenshots are local QA captures from a fresh browser context, using the labelled QA entry:
@@ -40,6 +42,14 @@ Findings:
 
 No display footprint, mask, console geometry, or physical placement was automatically shifted to hide these issues. Any art correction must be reviewed across all four states and should remain separate from physical-fit approval.
 
+### Separate external candidate-art pack
+
+The external art-preparation pack was also checked for Gate 4. The read-only intake audit reports **24/24 registered candidate PNGs**, no missing registered files, and no unregistered arrivals. `validate_art_pack.py` passes structural checks for 24 unique prompts/outputs, four mapped states and hash-verified references. This is asset-pack validation only—not visual, hardware, geometry, runtime or production approval.
+
+The manifest records **14 alpha-qualified candidates** (P11–P24); P01/P02 are opaque base-image candidates, while P03–P10 are flagged for alpha/composition QC failures. It separately leaves four supplemental front-view cutouts and one monitor front-view cutout pending review. P20's small orange hull marking is an explicit open visual note. The two reviewed contact sheets are `BEACON9_OPERATOR_ROOM_ART_BULK_V01/BATCH_A_PROGRESS_CONTACT_SHEET.png` and `BEACON9_OPERATOR_ROOM_ART_BULK_V01/EXTERNAL_INTAKE_CONTACT_SHEET.png`; they show isolated hardware/display candidates and unapproved room/prop compositions, not an assembled final room.
+
+`BEACON9_OPERATOR_ROOM_ART_BULK_MANIFEST_V0_1.json` still reports `finalProductionArtReady=false` and `runtimeReady=false`. I also opened the separate `BEACON9_OPERATOR_ROOM_ART_BULK_V01/index.html` preview in headless Chromium, switched IBM, HP, WINBOT and optional-AW3225QF views, and saw no page/console/request errors. That page is explicitly a simulated, game-disconnected art prototype—not the Gate-3 Godot runtime. Its central display and comms candidate are shown as image layers; the life-support/route faces are not independently represented as scene layers for occlusion validation. None of these assets is integrated into the Gate-3 Godot Web build. Exact SKU fidelity, display selection/mount, scale, cutouts, room composition and occlusion remain unresolved; no candidate has been promoted or approved as final art.
+
 ## 4. Native performance and platform
 
 **Result: not certified and not benchmarked on a target machine.** The 49/49 browser walkthrough used headless Chromium with software WebGL/SwiftShader. The sandbox has no `DISPLAY` and no Xvfb executable, and no native target hardware/OS acceptance profile is defined. Headless logic tests and browser FPS are not native-rendering or Windows performance proof. A meaningful benchmark requires a named target, build configuration, workload and acceptance threshold on that target.
@@ -47,5 +57,6 @@ No display footprint, mask, console geometry, or physical placement was automati
 ## 5. Gate 4 disposition
 
 - Gate 3 remains **PASS in the disposable copy only**: headless runtime 106/106 and WebGL keyboard/mouse walkthrough 49/49; T-02 browser regression 25/25. Reports: `integration/t02-o01-runtime-check/O01_GATE3_TEST_REPORT.json`, `integration/t02-o01-runtime-check/O01_WEB_RUNTIME_REPORT.json` and `integration/t02-o01-runtime-check/t02-2d-proef/herstart_t02/nieuw_ontwerp/RUNTIME_CHECKS.json`.
-- The protected source copy and its saves remain untouched. Do not promote the O-01 runtime or alter production topology/save bases until the review evidence above is supplied and reviewed.
-- Gate 4 can close only after: (a) physical survey/SKU/support/clearance review, (b) accepted art and explicit occlusion treatment, (c) an approved player-access decision if any route is proposed, and (d) target-platform performance tests where required. Until then: QA-only access, `NOT_EVALUATED` physical fit, unapproved blockout art, and no native performance claim.
+- Gate 4 has now been **reviewed as far as the available evidence permits**: targeted Drive filename searches found no named survey; candidate-art intake and structural validation pass, but the pack and all candidates remain explicitly unapproved. This is a review result, **not** a Gate 4 pass.
+- **Current decision: NO-GO for production promotion.** The protected source copy and its saves remain untouched. Do not promote O-01 code or candidate art or alter production topology/save bases while the physical and art evidence is unresolved.
+- Gate 4 can close only after: (a) an approved physical survey and selected-SKU/support/clearance review, (b) accepted final art and explicit occlusion treatment across all four states, (c) an approved player-access decision if any route is proposed, and (d) target-platform performance tests where required. Until then: QA-only access, `NOT_EVALUATED` physical fit, unapproved candidate/blockout art, and no native-performance claim.
