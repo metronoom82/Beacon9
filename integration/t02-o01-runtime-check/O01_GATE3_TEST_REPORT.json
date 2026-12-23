@@ -1,0 +1,638 @@
+{
+  "checks": [
+    {
+      "detail": "BEACON9-O01-RUNTIME-QA-20261219-7D48A4",
+      "name": "unique_Godot_user_namespace",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "painted_tscn_remains_default_main_scene",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "one_existing_RelayModel_instance",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "variant_loaded_MCR-IBM5170",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_spawn_circle_fits_MCR-IBM5170",
+      "passed": true
+    },
+    {
+      "detail": [
+        430.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_primary",
+      "passed": true
+    },
+    {
+      "detail": [
+        140.0,
+        300.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_life-support",
+      "passed": true
+    },
+    {
+      "detail": [
+        275.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_route-screen",
+      "passed": true
+    },
+    {
+      "detail": [
+        490.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_comms",
+      "passed": true
+    },
+    {
+      "detail": [
+        355.0,
+        280.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_control-rail",
+      "passed": true
+    },
+    {
+      "detail": [
+        440.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-IBM5170_computer-bay",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "variant_loaded_MCR-HPZ800",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_spawn_circle_fits_MCR-HPZ800",
+      "passed": true
+    },
+    {
+      "detail": [
+        430.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_primary",
+      "passed": true
+    },
+    {
+      "detail": [
+        140.0,
+        300.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_life-support",
+      "passed": true
+    },
+    {
+      "detail": [
+        275.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_route-screen",
+      "passed": true
+    },
+    {
+      "detail": [
+        490.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_comms",
+      "passed": true
+    },
+    {
+      "detail": [
+        355.0,
+        280.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_control-rail",
+      "passed": true
+    },
+    {
+      "detail": [
+        550.0,
+        370.0
+      ],
+      "name": "approach_fits_MCR-HPZ800_computer-bay",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "variant_loaded_MCR-WINBOT",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_spawn_circle_fits_MCR-WINBOT",
+      "passed": true
+    },
+    {
+      "detail": [
+        430.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_primary",
+      "passed": true
+    },
+    {
+      "detail": [
+        140.0,
+        300.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_life-support",
+      "passed": true
+    },
+    {
+      "detail": [
+        275.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_route-screen",
+      "passed": true
+    },
+    {
+      "detail": [
+        490.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_comms",
+      "passed": true
+    },
+    {
+      "detail": [
+        355.0,
+        280.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_control-rail",
+      "passed": true
+    },
+    {
+      "detail": [
+        550.0,
+        370.0
+      ],
+      "name": "approach_fits_MCR-WINBOT_computer-bay",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "variant_loaded_MCR-WINBOT-AW3225QF",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_spawn_circle_fits_MCR-WINBOT-AW3225QF",
+      "passed": true
+    },
+    {
+      "detail": [
+        430.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_primary",
+      "passed": true
+    },
+    {
+      "detail": [
+        140.0,
+        300.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_life-support",
+      "passed": true
+    },
+    {
+      "detail": [
+        275.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_route-screen",
+      "passed": true
+    },
+    {
+      "detail": [
+        490.0,
+        270.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_comms",
+      "passed": true
+    },
+    {
+      "detail": [
+        355.0,
+        280.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_control-rail",
+      "passed": true
+    },
+    {
+      "detail": [
+        550.0,
+        370.0
+      ],
+      "name": "approach_fits_MCR-WINBOT-AW3225QF_computer-bay",
+      "passed": true
+    },
+    {
+      "detail": 24,
+      "name": "all_24_runtime_anchors_checked",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "desk_collision_rejects_interior",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "room_bounds_reject_outside",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "IBM_bay_collision_rejects_interior",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_direct_entry_is_O01",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_has_no_door_or_passage",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_spawn_flag_is_not_player_entry",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "UI_reach_guard_blocks_remote_computer_panel",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "IBM_bay_approach_physically_accessible",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "computer_bay_panel_opened_by_nearby_E_target",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "power_on_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "only_one_active_local_computer",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "replacement_blocked_while_powered",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "local_self_test_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "self_test_invariant",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "power_down_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "power_down_clears_diagnostic",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "forward_replacement_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "IBM_to_HP_is_one_forward_step",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "HP_bay_approach_physically_accessible",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "HP_forward_step_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "HP_to_WINBOT_is_one_forward_step",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "no_fourth_computer_or_skip_button",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "optional_display_button_present_at_WINBOT",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "optional_display_action_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "AW3225QF_is_display_variant_not_fourth_unit",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "display_change_resets_diagnostic",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "standard_display_restore_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "standard_display_does_not_change_index_or_power",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "WINBOT_power_on_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "WINBOT_self_test_button_present",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "WINBOT_diagnostic_invariant",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "primary_monitor_requires_local_reach",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "primary_monitor_exposes_global_relay_values_read_only",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "life_support_panel_uses_EVA_and_relay_sources",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "route_panel_uses_local_demo_only",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "control_rail_mutates_only_local_proposal",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "comms_actions_are_local_drafts",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_placeholders_do_not_mutate_RelayModel",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_context_cannot_enable_patch",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_player_circle_fits_before_save",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "schema3_O01_save_succeeds",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "new_save_writes_schema3",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_position_not_duplicated_in_legacy_XYZ",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_room_record_is_saved",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "schema3_room_view_is_O01",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "schema3_O01_load_restores_room_position_and_state",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": 120.0,
+        "saved": 120.0
+      },
+      "name": "schema3_load_restores_tokens",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": {
+          "A": {
+            "destination": "",
+            "source": ""
+          },
+          "B": {
+            "destination": "",
+            "source": ""
+          }
+        },
+        "saved": {
+          "A": {
+            "destination": "",
+            "source": ""
+          },
+          "B": {
+            "destination": "",
+            "source": ""
+          }
+        }
+      },
+      "name": "schema3_load_restores_routes",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "schema3_load_restores_jobs",
+      "passed": true
+    },
+    {
+      "detail": {
+        "actual": 0.0,
+        "saved": 0
+      },
+      "name": "schema3_load_restores_receipt_count",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "QA_exit_returns_to_T02_without_new_route",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "schema3_non_O01_save_retains_O01_room_record",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "O01_state_persists_outside_current_view",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema1_fixture_write",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema1_load_defaults_O01_in_memory",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema1_load_does_not_rewrite_save",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema2_fixture_write",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema2_load_defaults_O01_in_memory",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "legacy_schema2_load_does_not_rewrite_generations",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "geometry_fixture_valid_generation_write",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "invalid_but_policy_valid_O01_generation_written_for_fixture",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "policy_accepts_bounded_position_before_geometry_layer",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "store_requires_geometry_callback_for_O01",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "invalid_newest_O01_generation_falls_back",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "no_valid_generation_does_not_mutate_model",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "invalid_generation_file_is_not_rewritten",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "geometry_invalid_save_is_rejected",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "rejected_save_creates_no_generation",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "F2_terminal_bypass_disabled_in_O01",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "room_context_keeps_S04_patch_interlock_closed",
+      "passed": true
+    }
+  ],
+  "count": 106,
+  "failed_count": 0,
+  "passed": true,
+  "passed_count": 106,
+  "scope": "Disposable Godot 4.8 headless integration fixtures with unique custom user directory and unique temporary save bases. White-box calls/position fixtures are not player-input or physical-fit approval."
+}

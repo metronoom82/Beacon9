@@ -1,0 +1,1088 @@
+{
+  "schema": 2,
+  "source": "uploads/Pixel-Art Space Worker Sprite Sheet.png",
+  "source_sha256": "85709174a6d00c79601876178684db510cdc4e563e6b5520469c80b046036043",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "atlas": "worker_atlas.png",
+  "atlas_size": [
+    1440,
+    1024
+  ],
+  "cell": [
+    160,
+    256
+  ],
+  "ground_anchor": [
+    80,
+    240
+  ],
+  "render_scale_multiplier": 0.5,
+  "rows": [
+    "south",
+    "north",
+    "west",
+    "east"
+  ],
+  "idle_column": 0,
+  "walk_columns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fps": 8,
+  "processing": "Original measured RGBA source crops copied byte-for-byte, no reduction, interpolation, recoloring, alpha edits or invented pixels. Half runtime scale preserves approved screen size. Runtime nearest-neighbor depth scaling still resamples the source.",
+  "frames": [
+    {
+      "id": "south_idle",
+      "direction": "south",
+      "column": 0,
+      "row": 0,
+      "source_rect": [
+        77,
+        22,
+        91,
+        224
+      ],
+      "atlas_rect": [
+        0,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": null,
+      "source_rgba_sha256": "0b7336e2fd868cb8229e79eb35ae7d068785485dda143983d53033271e66e5bd",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_1",
+      "direction": "south",
+      "column": 1,
+      "row": 0,
+      "source_rect": [
+        267,
+        22,
+        93,
+        224
+      ],
+      "atlas_rect": [
+        160,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "4fb4f747039b462d93ea4ae0444a33025eb118cd849b812311bfb589c7c5ab2d",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_2",
+      "direction": "south",
+      "column": 2,
+      "row": 0,
+      "source_rect": [
+        438,
+        21,
+        94,
+        225
+      ],
+      "atlas_rect": [
+        320,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        15
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "0d5b32da56bac37f641e0f88dac9a9f837b75a590607b00222909259b7712005",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_3",
+      "direction": "south",
+      "column": 3,
+      "row": 0,
+      "source_rect": [
+        599,
+        21,
+        94,
+        225
+      ],
+      "atlas_rect": [
+        480,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        15
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "542558c7a3787240c83a0695876c591ae52fa3b8f72664518882abd07d6c1425",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_4",
+      "direction": "south",
+      "column": 4,
+      "row": 0,
+      "source_rect": [
+        757,
+        21,
+        95,
+        225
+      ],
+      "atlas_rect": [
+        640,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        15
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "0d96972b74d43a3ec401aa8da2907f871e8630616a84d43dfbf86499e51ef82c",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_5",
+      "direction": "south",
+      "column": 5,
+      "row": 0,
+      "source_rect": [
+        919,
+        22,
+        94,
+        224
+      ],
+      "atlas_rect": [
+        800,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "178266b5ed96b7abdd43417a8e65c388f7a4d6dddff178aa17c4304149e7c41f",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_6",
+      "direction": "south",
+      "column": 6,
+      "row": 0,
+      "source_rect": [
+        1073,
+        22,
+        97,
+        224
+      ],
+      "atlas_rect": [
+        960,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "3d897d33c7abc0a25e7c576b97b3f534490cc7728a6a1a9a6535f1484206decf",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_7",
+      "direction": "south",
+      "column": 7,
+      "row": 0,
+      "source_rect": [
+        1226,
+        22,
+        96,
+        224
+      ],
+      "atlas_rect": [
+        1120,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "358104d3b30fa25b8fa713c9825e4398713da19b6b7d7b4342f9b527affd1b51",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "south_walk_8",
+      "direction": "south",
+      "column": 8,
+      "row": 0,
+      "source_rect": [
+        1376,
+        22,
+        94,
+        224
+      ],
+      "atlas_rect": [
+        1280,
+        0,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "135d2638980067428308b7c8dffc7e72b41ba8959333eb932796d887c352e5b3",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_idle",
+      "direction": "north",
+      "column": 0,
+      "row": 1,
+      "source_rect": [
+        77,
+        269,
+        90,
+        230
+      ],
+      "atlas_rect": [
+        0,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": null,
+      "source_rgba_sha256": "b35d7983f514d1e8e1e7225e4d69a4573cb132a9673956b101a1bbe938232224",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_1",
+      "direction": "north",
+      "column": 1,
+      "row": 1,
+      "source_rect": [
+        267,
+        272,
+        92,
+        227
+      ],
+      "atlas_rect": [
+        160,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        13
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "4dcece91667860182332dfdc3800ec9f042cfb792ec353890d9c660d80f7ff4d",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_2",
+      "direction": "north",
+      "column": 2,
+      "row": 1,
+      "source_rect": [
+        439,
+        272,
+        92,
+        229
+      ],
+      "atlas_rect": [
+        320,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        11
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "5389c2daa44b5c807accbf698a304721989326b4b3ba5529d80b046072670041",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_3",
+      "direction": "north",
+      "column": 3,
+      "row": 1,
+      "source_rect": [
+        600,
+        272,
+        92,
+        230
+      ],
+      "atlas_rect": [
+        480,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "2a04e26376f3c8d104690d1ec1455a83dd4ee224fa22fe83491588bd426d44b9",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_4",
+      "direction": "north",
+      "column": 4,
+      "row": 1,
+      "source_rect": [
+        759,
+        272,
+        94,
+        230
+      ],
+      "atlas_rect": [
+        640,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "82a2335548193e3219d2557d7c6eb07b0404f287bf07894e88d715a466c12cb2",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_5",
+      "direction": "north",
+      "column": 5,
+      "row": 1,
+      "source_rect": [
+        919,
+        272,
+        94,
+        230
+      ],
+      "atlas_rect": [
+        800,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "50a04ad44bf9990211c505676339eeef681e5204327bb0b88dfa9db85c3cb4ca",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_6",
+      "direction": "north",
+      "column": 6,
+      "row": 1,
+      "source_rect": [
+        1076,
+        272,
+        93,
+        230
+      ],
+      "atlas_rect": [
+        960,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "e71a0a210cf0554dc27bdc20b5b89a25ff3d2c23dd839fb3f0aaa8e9753973b7",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_7",
+      "direction": "north",
+      "column": 7,
+      "row": 1,
+      "source_rect": [
+        1227,
+        272,
+        93,
+        230
+      ],
+      "atlas_rect": [
+        1120,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "1cd804db62376b9fcbe18555c5ba9ef7e4b0228e11be2cfa25f7122130eb6984",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "north_walk_8",
+      "direction": "north",
+      "column": 8,
+      "row": 1,
+      "source_rect": [
+        1377,
+        272,
+        93,
+        230
+      ],
+      "atlas_rect": [
+        1280,
+        256,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        10
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "d4bd293a6c9c67d4c7c514f62a4adc516fdda5cf6b974901ffc8fd27b85f389f",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_idle",
+      "direction": "west",
+      "column": 0,
+      "row": 2,
+      "source_rect": [
+        90,
+        522,
+        56,
+        227
+      ],
+      "atlas_rect": [
+        0,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        50,
+        13
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": null,
+      "source_rgba_sha256": "2e35c45766a96a441a303d7358d67931d67e2c9b017edd3ee281e41aeb669e8e",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_1",
+      "direction": "west",
+      "column": 1,
+      "row": 2,
+      "source_rect": [
+        268,
+        524,
+        94,
+        224
+      ],
+      "atlas_rect": [
+        160,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "d150a828c4b646d9d47e71152f9a15680f8d3a65f4cd8957fc8e77052b88c5d9",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_2",
+      "direction": "west",
+      "column": 2,
+      "row": 2,
+      "source_rect": [
+        441,
+        527,
+        104,
+        217
+      ],
+      "atlas_rect": [
+        320,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        23
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "50aea4becb78021e598cf6c3fb032f35fe9d9b657f2e42e69517f15105a55c7b",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_3",
+      "direction": "west",
+      "column": 3,
+      "row": 2,
+      "source_rect": [
+        600,
+        526,
+        111,
+        219
+      ],
+      "atlas_rect": [
+        480,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        21
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "2b0fc3b2ee432a64751b40ec7d8f61b92f048ffdfc00b82a048fb8c7850bfc5e",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_4",
+      "direction": "west",
+      "column": 4,
+      "row": 2,
+      "source_rect": [
+        768,
+        527,
+        77,
+        218
+      ],
+      "atlas_rect": [
+        640,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        40,
+        22
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "f661aaeae100d1fc4f26860439a24d3d1740057924d6ad8316804fc2cb5f8b67",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_5",
+      "direction": "west",
+      "column": 5,
+      "row": 2,
+      "source_rect": [
+        929,
+        528,
+        99,
+        217
+      ],
+      "atlas_rect": [
+        800,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        40,
+        23
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "c80d9caa8c4a56e53d643b127cc53f455983f94cafd1f58f978c7004cd0b3927",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_6",
+      "direction": "west",
+      "column": 6,
+      "row": 2,
+      "source_rect": [
+        1075,
+        527,
+        104,
+        218
+      ],
+      "atlas_rect": [
+        960,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        22
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "09c17fcef62bd1e7b3a1e20caabe93dc5f5a54fb49257abf880313b4f4b2aa0e",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_7",
+      "direction": "west",
+      "column": 7,
+      "row": 2,
+      "source_rect": [
+        1225,
+        527,
+        100,
+        221
+      ],
+      "atlas_rect": [
+        1120,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        19
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "4a846487b21c8e2dc43694e3ab210d3d1f0e227cb1756b6bee3c8e710e5f67a6",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "west_walk_8",
+      "direction": "west",
+      "column": 8,
+      "row": 2,
+      "source_rect": [
+        1377,
+        527,
+        102,
+        219
+      ],
+      "atlas_rect": [
+        1280,
+        512,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        21
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "422613b7bd636ca9fd9b4a8e1713e93de4424d379de9b86ad592cf18c8198f56",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_idle",
+      "direction": "east",
+      "column": 0,
+      "row": 3,
+      "source_rect": [
+        91,
+        768,
+        51,
+        227
+      ],
+      "atlas_rect": [
+        0,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        54,
+        13
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": null,
+      "source_rgba_sha256": "1f4fde52abb3981fa1c2acab5976ecd53cc14a2ffe410e59022638c7dc3306a0",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_1",
+      "direction": "east",
+      "column": 1,
+      "row": 3,
+      "source_rect": [
+        260,
+        769,
+        82,
+        225
+      ],
+      "atlas_rect": [
+        160,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        15
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "c4e66f5b0e1f75dd847402da831e1d43c270857325a52b61fc6be771cc8aaafe",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_2",
+      "direction": "east",
+      "column": 2,
+      "row": 3,
+      "source_rect": [
+        426,
+        769,
+        91,
+        225
+      ],
+      "atlas_rect": [
+        320,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        15
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "716377096b3cc146d1c063606998ad862ac87d14e52b5311ee7de12283e24595",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_3",
+      "direction": "east",
+      "column": 3,
+      "row": 3,
+      "source_rect": [
+        588,
+        770,
+        87,
+        224
+      ],
+      "atlas_rect": [
+        480,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        16
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "38ec31e2f04a01f9d3554a06574b09c0b2b1ebd99dfe7d1fec40a6dfdbe763ea",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_4",
+      "direction": "east",
+      "column": 4,
+      "row": 3,
+      "source_rect": [
+        748,
+        771,
+        89,
+        223
+      ],
+      "atlas_rect": [
+        640,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        36,
+        17
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "b297c0bf215298e68a4a2edd4e45deaf645b843990b27cf2378432707f319287",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_5",
+      "direction": "east",
+      "column": 5,
+      "row": 3,
+      "source_rect": [
+        912,
+        772,
+        90,
+        223
+      ],
+      "atlas_rect": [
+        800,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        38,
+        17
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "62c761693861be7476b80f642dad2851b63be9a6b07923a8b4f2df5473787330",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_6",
+      "direction": "east",
+      "column": 6,
+      "row": 3,
+      "source_rect": [
+        1065,
+        772,
+        97,
+        222
+      ],
+      "atlas_rect": [
+        960,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        18
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "0e2de0aae2db316354e55955dd9c1fc53e276b26052bfb0f17bee6e1ea3ec451",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_7",
+      "direction": "east",
+      "column": 7,
+      "row": 3,
+      "source_rect": [
+        1213,
+        772,
+        94,
+        222
+      ],
+      "atlas_rect": [
+        1120,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        34,
+        18
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "f412e00cdd12ebcf7045ddaca0afe7b0490479af09c93d351a9088d5fec60b60",
+      "exact_source_rgba_copy": true
+    },
+    {
+      "id": "east_walk_8",
+      "direction": "east",
+      "column": 8,
+      "row": 3,
+      "source_rect": [
+        1364,
+        772,
+        104,
+        222
+      ],
+      "atlas_rect": [
+        1280,
+        768,
+        160,
+        256
+      ],
+      "paste_offset": [
+        32,
+        18
+      ],
+      "ground_anchor": [
+        80,
+        240
+      ],
+      "duration_ms": 125,
+      "source_rgba_sha256": "cfe5a29eef8cda2920aa0c6752bdec0da874e645888d0c2f3881ade48162d2ff",
+      "exact_source_rgba_copy": true
+    }
+  ]
+}

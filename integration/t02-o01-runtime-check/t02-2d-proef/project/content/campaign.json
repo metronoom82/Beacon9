@@ -1,0 +1,414 @@
+{
+  "bundle_id": "beacon9.orison.campaign",
+  "contacts": {
+    "earthdesk": {
+      "greeting": "Contractvrijgave, toelating en transport. Geen aanvullende vertrekheffing.",
+      "name": "Aarddesk",
+      "trust": 0.0
+    },
+    "kestrel": {
+      "greeting": "Zelfde bestemming. Controleer beide eindpunten, dan zijn we klaar.",
+      "name": "Renn / KESTREL",
+      "trust": 0.0
+    },
+    "ledger": {
+      "greeting": "Ik betaal voor wat een bestand aantoont. Niet voor het verhaal over dat bestand.",
+      "name": "Ledger",
+      "trust": 0.0
+    },
+    "mira": {
+      "greeting": "Ik zeg niet dat jouw lampje liegt. Ik zeg dat ze aan de andere kant nog steeds wachten.",
+      "name": "Sana / MIRA",
+      "trust": 0.0
+    },
+    "relay17": {
+      "greeting": "Ontvangen door mij is niet ontvangen door hen. Twee gebeurtenissen; in hun overzicht staat maar één woord.",
+      "name": "Em / RELAY 17",
+      "trust": 0.0
+    },
+    "s12": {
+      "greeting": "Behuizing geel, test groen. Wil je iets dat werkt, of iets dat jong oogt op de factuur?",
+      "name": "Ivo / S-12",
+      "trust": 0.0
+    },
+    "vera": {
+      "greeting": "De werkplek is operationeel geregistreerd. Ongemak is geen onderdeelnummer.",
+      "name": "Vera / ORISON",
+      "trust": 0.0
+    }
+  },
+  "conversations": {
+    "earthdesk": {
+      "landing": {
+        "requires": [],
+        "text": "De standaardcapsule is betrouwbaar. Hitteschild en life support aan laten. Richtingsfout klein houden, parachute onder drie kilometer. Uw toelating hoeft u tijdens de landing niet opnieuw te verdienen."
+      }
+    },
+    "kestrel": {
+      "privaat": {
+        "requires": [],
+        "text": "Dat je een pakket vervoert betekent niet dat jij er een sleutel bij krijgt. Vraag het. Als we elkaar kennen en de taak het rechtvaardigt, beslis ik over mijn eigen sleutel."
+      },
+      "sponsor": {
+        "requires": [],
+        "text": "Bij genoeg goed werk kan ik een geldige sponsortoelating regelen. Vijf afgerekende opdrachten vertrouwen, geen geheime hack. negotiate admission."
+      }
+    },
+    "ledger": {
+      "exclusief": {
+        "requires": [
+          "evidence_copy"
+        ],
+        "text": "Je kunt het verkopen. Je kunt het rapporteren. Als je beide doet, verkoop je geen exclusiviteit. Die handelingen verdwijnen niet uit het verleden als je een gesprekszin verandert."
+      },
+      "herkomst": {
+        "requires": [],
+        "text": "Een ontvangstregel zonder bron is een screenshot. Een bron zonder context is een gerucht. Ik wil herkomst en wat het wel en niet bewijst."
+      }
+    },
+    "mira": {
+      "bewijs": {
+        "requires": [
+          "receipt_discrepancy"
+        ],
+        "text": "Mijn overzicht zegt geleverd. Hun console heeft niets bevestigd. Je hoeft mijn privébericht niet open te breken om die twee dingen naast elkaar te zetten."
+      },
+      "verkoop": {
+        "requires": [
+          "evidence_sold"
+        ],
+        "text": "Je mocht zelf weten wat je deed. Dat betekent niet dat ik geen mening mag hebben over wie nu een kopie van ons dossier bezit."
+      },
+      "waarom": {
+        "requires": [],
+        "text": "Het ging om een persoonlijke bevestiging. Niet militair, niet wereldschokkend. Maar als zij denken dat ik niets stuurde, verandert dat voor mij wel iets."
+      }
+    },
+    "relay17": {
+      "bijlage_zes": {
+        "requires": [
+          "receipt_discrepancy"
+        ],
+        "text": "De contractbijlage noemt beide statussen. Daarmee kun je uitleggen wat er niet klopt, ook zonder één versleutelde payload te lezen. Vergelijk het overzicht met de echte ontvangst."
+      },
+      "gevolgen": {
+        "requires": [
+          "receipt_stages"
+        ],
+        "text": "Publiceren bezorgt dat oude bericht niet alsnog. Herstel de concrete verbinding als je die ontvanger wilt bereiken. Rapporteer de statusketen als je de administratie wilt veranderen. Dat zijn twee klussen."
+      },
+      "oud_net": {
+        "requires": [],
+        "text": "Vroeger betekende ontvangen hier vooral: ik heb het in mijn opslag en zal het later nog eens proberen. Het protocol is niet het probleem. Het overzicht dat de afdelingen eroverheen hebben gelegd wel."
+      }
+    },
+    "s12": {
+      "bevoorrading": {
+        "requires": [],
+        "text": "Lichten aan, geleiding binnen marge, naderen. Contact, klemmen, druk gelijk, luik. Verkeerde volgorde blokkeert de machine, niet jouw hele contract."
+      },
+      "ruil": {
+        "requires": [],
+        "text": "Een betrouwbare operator, een afgehandelde levering en een losse servermodule zijn mij een transportplek waard. Vertrouwen vier. negotiate transport. Installeer die module dan niet eerst in je rack."
+      }
+    },
+    "vera": {
+      "ontvangst": {
+        "requires": [
+          "receipt_discrepancy"
+        ],
+        "text": "Een statusregel is een samenvatting. Als die samenvatting ruimer is dan het onderliggende bewijs, hebt u een corrigeerbare afwijking. Het juridische probleem is wie op welke formulering heeft vertrouwd."
+      },
+      "schikking": {
+        "requires": [
+          "evidence_reported"
+        ],
+        "text": "Uw rapport is inhoudelijk ontvangen. Zes correct afgehandelde eindontvangsten plus het rapport vormen voldoende basis voor een contractuele schikking. negotiate release. Geen verplichting: afkopen blijft bestaan."
+      },
+      "voorwaarden": {
+        "requires": [],
+        "text": "Drie documenten. U mag ze kopen, of aantoonbaar een geldige alternatieve overeenkomst sluiten. Wij mogen er niet achteraf een vierde verplichte factuur aan vastmaken."
+      }
+    }
+  },
+  "endings": {
+    "atmospheric_loss": "TERUGKEER VERLOREN\nDe capsule kon de hitte niet verdragen. De opgeslagen configuratie en jouw vluchtgegevens verklaren het verlies; er was geen willekeurige storing.",
+    "braking_loss": "IMPACT / REMPROCEDURE ONVOLDOENDE\nDe capsule raakte het oppervlak met onveilige snelheid. De instrumenten en vluchtlog bewaren de oorzaak.",
+    "descent_system_loss": "DALING / ONVOLDOENDE REMMING\nZonder werkende parachute en zonder tijdige vervangende remwerking bleef de daalsnelheid onveilig.",
+    "earth_arrival": "AARDE / AANKOMST BEVESTIGD\nDe capsule staat stil. Voor het eerst is het geluid buiten geen pomp. Je contract is afgehandeld. Wat je met de ontvangstbewijzen deed, blijft deel van het netwerk dat je achterlaat.",
+    "life_support_loss": "CAPSULE / LIFE SUPPORT VERLOREN\nDe uitgeschakelde capsulekring kon de terugreis niet ondersteunen."
+  },
+  "events": [
+    {
+      "effects": [
+        {
+          "id": "receipt_discrepancy",
+          "type": "fact"
+        }
+      ],
+      "id": "receipt_document",
+      "requires": [],
+      "trigger": {
+        "kind": "read_file",
+        "target": "/registry/receipt-R17-884.txt"
+      }
+    },
+    {
+      "effects": [
+        {
+          "id": "receipt_stages",
+          "type": "fact"
+        }
+      ],
+      "id": "receipt_explanation",
+      "requires": [
+        "receipt_discrepancy"
+      ],
+      "trigger": {
+        "kind": "talk",
+        "target": "relay17"
+      }
+    },
+    {
+      "effects": [
+        {
+          "id": "receipt_discrepancy",
+          "type": "fact"
+        }
+      ],
+      "id": "mira_confirmation",
+      "requires": [],
+      "trigger": {
+        "kind": "delivered",
+        "target": "mira_missing"
+      }
+    },
+    {
+      "effects": [
+        {
+          "id": "receipt_stages",
+          "type": "fact"
+        }
+      ],
+      "id": "relay17_comparison",
+      "requires": [],
+      "trigger": {
+        "kind": "delivered",
+        "target": "relay17_exchange"
+      }
+    },
+    {
+      "effects": [
+        {
+          "id": "receipt_stages",
+          "type": "fact"
+        }
+      ],
+      "id": "receipt_topic",
+      "requires": [
+        "receipt_discrepancy"
+      ],
+      "trigger": {
+        "kind": "talk",
+        "target": "relay17.bijlage_zes"
+      }
+    }
+  ],
+  "files": {
+    "/contracts/operator.txt": "ORISON arbeidscontract\nTokens worden verdiend met afgerekend werk. Normaal werk dekt normaal onderhoud. Geen offline doorlopende kosten.\nContractvrijgave, aardetoelating en transport zijn de drie vertrekvoorwaarden. Opslagbevestiging is uitsluitend eindbezorging als het opslagpunt de overeengekomen bestemming is.\n",
+    "/home/operator/welkom.txt": "ORISON / BEACON 9\nU beheert een communicatie- en datarelay. Geen dagen, beurten of slaapplicht. Tijd loopt alleen terwijl de game actief is.\n\nFysiek: WASD, rechtermuis slepen om te kijken, E bedienen. Escape pauze. F2 achter de centrale computer; F8 opstaan.\nStart: system start. Lees help en cat /manual/relay.txt.\nUw doel: contractvrijgave + aardetoelating + transport. Legaal werk maakt alle drie betaalbaar.\nElke regel echte bedieningslogica, geen externe shell.\n",
+    "/manual/relay.txt": "RELAY / NORMAAL WERK\n1 system start\n2 jobs toont aanvragen. accept ID neemt een opdracht aan.\n3 Open de SERVERruimte, verbind SOURCE met lijn A of B, daarna DEST met dezelfde lijn. Routes blijven fysiek zitten voor volgende opdrachten.\n4 jobs toont dat de verzending loopt. De echte bestemming moet bevestigen.\n5 claim ID rekent een afgeronde opdracht eenmalig af.\n\nEen lijn draagt één job tegelijk. Modules kunnen afzonderlijk herstarten: vm reboot relay. Geen tijdslimiet op normale aanvragen.\nDe rackcomputer gebruikt hetzelfde OS als de centrale. patch status leest echte bedrading. Fysiek wijzigen bij de patchbay.\n",
+    "/manual/return.txt": "TERUGKEER / DRIE VOORWAARDEN\nreturn status\nbuy release (360 tokens)\nbuy admission (260 tokens)\nbuy transport (420 tokens)\n\nAlternatieven: werk en contacten kunnen bijdragen, bewijs verkopen levert geld maar vervangt geen geldige toelating.\nVoor vertrek: bij DOCK capsule inspecteren en starten.\nEen normale capsule is veilig. Wijzigingen gebeuren bewust op de capsuleconsole: capsule heatshield on|off / life on|off / chute on|off / booster on|off.\nZonder gepruts: houd tijdens afdalen met A/D de richtingsfout klein. Ontplooi parachute met E zodra hoogte onder 3 km is. Bij lage hoogte remt de booster bij Space. Gebruik de instrumenten, niet geluk.\n",
+    "/manual/technical.txt": "TECHNISCHE CONTROLE\nstatus / vm status / files / cat PAD / jobs / contacts / talk NAAM / notebook\nconfig toont belasting, koelgrens en toegangscontext.\nset clock GETAL: 0.5..3.0. Meer snelheid, meer warmte en stroomkosten.\nset cooling GETAL: 0..1. Vrije instelling, geen veiligheidsmagie.\nmodules geven FAULT bij te hoge warmte. Slijtage kan echte schade worden. Eerst afkoelen, clock verlagen, onderdelen vervangen en gericht rebooten.\n\nrepair relay of repair cooling bij de betreffende lokale machine, tegen voorraad. buy fuse / buy coolant / buy mre / buy server.\naccess toont je rechten. inspect ID leest open payloads; privéverkeer lezen heeft privacygevolgen. E2E kan alleen met de echte sleutel.\nrequest-key ID vraagt de afzender. Bij goed vertrouwen volgt toestemming. decrypt ID gebruikt alleen een daadwerkelijk verkregen sleutel.\n\nHacks: scan relay17, spoof ledger, exploit relay17, evidence copy, sell evidence, report evidence. Onbevoegde acties zijn gelogd en kunnen contractuele kosten veroorzaken; niet willekeurig gedetecteerd.\n\nOnderhandelen: negotiate release (6 echte eindontvangsten + onderbouwd rapport), negotiate admission (vertrouwen KESTREL 5), negotiate transport (vertrouwen S12 4 + fysieke bevoorrading + 1 servermodule als ruil). Dit zijn alternatieve geldige documenten, geen extra verplichte voorwaarden.\n",
+    "/registry/receipt-R17-884.txt": "ORISON OVERZICHT: GELEVERD\nR17-884 / MIRA naar EARTH\nOnderliggende bevestiging: STORED_RELAY / RELAY17\nEindpuntbevestiging: [ONTBREEKT]\nDeze tekst is bewijs van een statusverschil, niet van de inhoud van een versleutelde payload.\n",
+    "/manual/default-relay.conf": "# ORISON relayprofiel / eenheidloos\nclock=1.0\ncooling=1.0\n",
+    "/manual/files.txt": "ORISON OS / virtuele bestanden\npwd, ls, cd, cat, grep [-i] TEKST [BESTAND], diff A B\necho TEKST > BESTAND / >> toevoegen\ncp BRON DOEL, mv, rm, mkdir, touch\nedit PAD: echte meervoudige teksteditor; Opslaan of Ctrl+S\napply PAD: pas een gevalideerd clock/cooling-profiel toe.\n\nVoorbeeld:\ncp /manual/default-relay.conf relay.conf\nedit relay.conf\napply relay.conf\n\nLezen en filteren:\ncat /registry/receipt-R17-884.txt | grep RELAY\nstatus > systeemmeting.txt\n\nAlleen /home/operator is schrijfbaar. Een kopie is geen onafhankelijke waarneming. Geen hostbestanden, echte shell of internet.\n"
+  },
+  "jobs": [
+    {
+      "body": "Medisch reserveonderdeel bevestigd. Geen bijzondere prioriteit. Ontvangst door EARTH vereist.",
+      "contact": "kestrel",
+      "destination": "EARTH",
+      "duration": 28.0,
+      "encrypted": false,
+      "id": "kestrel_call",
+      "kind": "call",
+      "pay": 42.0,
+      "route": "A",
+      "source": "KESTREL",
+      "title": "KESTREL / zakelijke verbinding",
+      "unlock_after_receipts": 0,
+      "repeatable": true
+    },
+    {
+      "body": "Manifest LS-1 filters en E-1 koppelingen. Opslag op RELAY17 is voor deze opdracht de afgesproken bestemming.",
+      "contact": "s12",
+      "destination": "RELAY17",
+      "duration": 36.0,
+      "encrypted": false,
+      "id": "store_forward",
+      "kind": "data",
+      "pay": 54.0,
+      "route": "B",
+      "source": "S12",
+      "title": "S-12 / manifest doorzetten",
+      "unlock_after_receipts": 0,
+      "repeatable": true
+    },
+    {
+      "body": "E2E: a9:04:ef:18 / PAYLOAD VERSLEUTELD. Relaytoegang is geen decryptiesleutel.",
+      "ciphertext": "d/Lf5pe8PZhqCdQ0KtSehfQsZIlo30bbDfLgaS+QGv1srYGzuEU+DAjokid/g6UsNlCW7T/ZkApMnanrTbr8HP0I8a/n6B+aH0nf8nkUH5d+dbGPBlUelLDFw5oPiMhGGBWG8EPpusWUaouiML77B7XkrnSbHzK5UGsgTY1qR0mo0ljTzJ7jsxZ99hbswG84",
+      "contact": "kestrel",
+      "destination": "EARTH",
+      "duration": 42.0,
+      "encrypted": true,
+      "id": "private_channel",
+      "iv": "097e15ab387c42e182d43407a64ce921",
+      "kind": "data",
+      "pay": 68.0,
+      "plain_hash": "347b1c3a0a66713cb43edfec514eabd76ee7014e70c0041b281db69a386f0e07",
+      "route": "A",
+      "source": "KESTREL",
+      "title": "KESTREL / privépayload",
+      "unlock_after_receipts": 1,
+      "repeatable": true
+    },
+    {
+      "body": "Dit is de echte herzending. Het oude bewijs R17-884 is alleen relay-opslag. Status geleverd in ORISON-overzicht bewijst geen eindontvangst.",
+      "contact": "mira",
+      "destination": "EARTH",
+      "duration": 38.0,
+      "encrypted": false,
+      "id": "mira_missing",
+      "kind": "data",
+      "pay": 62.0,
+      "route": "A",
+      "source": "MIRA",
+      "title": "MIRA / ontbrekende ontvangst",
+      "unlock_after_receipts": 1,
+      "repeatable": false
+    },
+    {
+      "body": "R17-884: STORED_RELAY. EARTH receipt: ontbreekt. Berichttype gewijzigd in bedrijfsmigratie. Contractbijlage 6 maakt onderscheid.",
+      "contact": "relay17",
+      "destination": "EARTH",
+      "duration": 50.0,
+      "encrypted": false,
+      "id": "relay17_exchange",
+      "kind": "data",
+      "pay": 85.0,
+      "route": "B",
+      "source": "RELAY17",
+      "title": "RELAY 17 / registervergelijking",
+      "unlock_after_receipts": 2,
+      "repeatable": false
+    },
+    {
+      "body": "Gereserveerd kanaal. Beide partijen kennen het tarief. Eén job per kanaal; geen verplichte diensttijd.",
+      "contact": "mira",
+      "destination": "RELAY17",
+      "duration": 46.0,
+      "encrypted": false,
+      "id": "priority_window",
+      "kind": "call",
+      "pay": 76.0,
+      "route": "B",
+      "source": "MIRA",
+      "title": "MIRA / gereserveerde capaciteit",
+      "unlock_after_receipts": 2,
+      "repeatable": true
+    },
+    {
+      "body": "Originele statusstadia uit de claim. Geen uitspraak over schuld zonder context.",
+      "contact": "vera",
+      "destination": "EARTH",
+      "duration": 56.0,
+      "encrypted": false,
+      "id": "liability_records",
+      "kind": "data",
+      "pay": 88.0,
+      "route": "B",
+      "source": "RELAY17",
+      "title": "Vera / bronstukken schadeclaim",
+      "unlock_after_receipts": 3,
+      "repeatable": false
+    },
+    {
+      "body": "Geteste gereviseerde voorraad. Oud is niet automatisch defect.",
+      "contact": "s12",
+      "destination": "EARTH",
+      "duration": 50.0,
+      "encrypted": false,
+      "id": "s12_catalog",
+      "kind": "data",
+      "pay": 74.0,
+      "route": "B",
+      "source": "S12",
+      "title": "S-12 / onderdelenlijsten",
+      "unlock_after_receipts": 2,
+      "repeatable": true
+    },
+    {
+      "body": "Publiek serienummerregister. Dit bestand mag worden ingezien.",
+      "contact": "kestrel",
+      "destination": "RELAY17",
+      "duration": 45.0,
+      "encrypted": false,
+      "id": "kestrel_certificate",
+      "kind": "data",
+      "pay": 72.0,
+      "route": "A",
+      "source": "KESTREL",
+      "title": "KESTREL / certificaatverzoek",
+      "unlock_after_receipts": 2,
+      "repeatable": true
+    },
+    {
+      "body": "De ontvanger is nu bereikbaar. Eén gewone bevestiging is soms belangrijker dan het hele rapport.",
+      "contact": "mira",
+      "destination": "EARTH",
+      "duration": 48.0,
+      "encrypted": false,
+      "id": "mira_reply",
+      "kind": "data",
+      "pay": 79.0,
+      "route": "A",
+      "source": "MIRA",
+      "title": "MIRA / antwoordverbinding",
+      "unlock_after_receipts": 3,
+      "repeatable": false
+    },
+    {
+      "body": "Archiefstukken bewaren zonder te beweren dat de uiteindelijke geadresseerden ooit alles ontvingen.",
+      "contact": "relay17",
+      "destination": "EARTH",
+      "duration": 62.0,
+      "encrypted": false,
+      "id": "relay_backup",
+      "kind": "data",
+      "pay": 94.0,
+      "route": "B",
+      "source": "RELAY17",
+      "title": "RELAY17 / archiefkopie",
+      "unlock_after_receipts": 4,
+      "repeatable": true
+    },
+    {
+      "body": "Openbare checklist voor geldige aankomst. Drie vertrekvoorwaarden, geen vierde heffing.",
+      "contact": "earthdesk",
+      "destination": "RELAY17",
+      "duration": 52.0,
+      "encrypted": false,
+      "id": "earth_clearance",
+      "kind": "data",
+      "pay": 80.0,
+      "route": "A",
+      "source": "EARTH",
+      "title": "Aarddesk / openbare procedure",
+      "unlock_after_receipts": 4,
+      "repeatable": true
+    }
+  ],
+  "schema": 1.0,
+  "version": "0.20.0"
+}

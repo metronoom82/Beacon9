@@ -1,0 +1,45 @@
+{
+  "unchanged_copies": [
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/relay_model.gd",
+      "copy": "t02-2d-proef/project/scripts/relay_model.gd",
+      "sha256": "99c3b71d026830cc087007e86e6d887acb381286762df466ffe536caa7676ca4"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/virtual_shell.gd",
+      "copy": "t02-2d-proef/project/scripts/virtual_shell.gd",
+      "sha256": "d9e56e2603635e8b2d531d62a7c6500babb22cb6ed7bfafdaa75b4e5d1946c31"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/content.gd",
+      "copy": "t02-2d-proef/project/scripts/content.gd",
+      "sha256": "1e63cfc7bb614a1d40780b8e5f25648c940afe77d4e1c8a2ae52281570fbe638"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/content/campaign.json",
+      "copy": "t02-2d-proef/project/content/campaign.json",
+      "sha256": "6397b7f6496f8a1229bd8f65d5ac6512532bfd7afd125a9bdb396cf4e1f8d7ee"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/art/terminal.ttf",
+      "copy": "t02-2d-proef/project/assets/terminal.ttf",
+      "sha256": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/save_store.gd",
+      "copy": "t02-2d-proef/project/scripts/save_store.gd",
+      "sha256": "c9b4c16f2a542a48ab1273ee85a8b1ca1e99101d7dc5591087105156e6431aec"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/session_store.gd",
+      "copy": "t02-2d-proef/project/session_store.gd",
+      "sha256": "5e2a9f9e69ead8d19c5443994d6f38acd0341786ec46fa4d30d5cbdb2b7f7cf0"
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/session_policy.gd",
+      "copy": "t02-2d-proef/project/session_policy.gd",
+      "sha256": "bdad121d600e0780be64d4ee8bc3eaf0206cf7b91d58b1c19759d8447b950e70"
+    }
+  ],
+  "purpose": "Isolated 2D T02 pilot; existing 3D project and saves not modified"
+}

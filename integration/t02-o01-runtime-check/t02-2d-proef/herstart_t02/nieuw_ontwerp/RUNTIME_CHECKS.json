@@ -1,0 +1,361 @@
+{
+  "passed": true,
+  "error": null,
+  "count": 25,
+  "checks": [
+    {
+      "name": "actual_Godot_native720_source36frames",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "new_spawn_from_functional_plan",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_remote_terminal_from_spawn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "left_terminal_calls_existing_technique_context",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "power_off_masks_new_screen_not_old_position",
+      "passed": true,
+      "detail": [
+        16,
+        34,
+        27
+      ]
+    },
+    {
+      "name": "right_cooler_consumes_stock_then_refuses_no_grant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "working_at_cooler_does_not_trigger_door",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real_save_succeeds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "save_reload_preserves_valid_new_position_and_resources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "whole_body_foreground_boundary_solid",
+      "passed": true,
+      "detail": [
+        555.8330078125,
+        523.924011230469
+      ]
+    },
+    {
+      "name": "part_open_door_keeps_physical_gate",
+      "passed": true,
+      "detail": [
+        486.499389648438,
+        521.75732421875
+      ]
+    },
+    {
+      "name": "fully_open_releases_gate_without_animation_bypass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "left_jamb_radius9_stops_body",
+      "passed": true,
+      "detail": [
+        419.075958251953,
+        338.334197998047
+      ]
+    },
+    {
+      "name": "new_frame_pixels_occlude_actor_outside_aperture",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "door_stays_open_with_real_actor_in_passage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real_left_lane_crossing_preserves_lateral_position",
+      "passed": true,
+      "detail": {
+        "arrival_position": [
+          272.095489501953,
+          494
+        ],
+        "door_fraction": 1,
+        "from": "T-02",
+        "lateral_fraction": 0.000542558942522321,
+        "source_position": [
+          419.075958251953,
+          329.667572021484
+        ],
+        "station_door_id": "internal-15",
+        "to": "N-03"
+      }
+    },
+    {
+      "name": "no_room_bounce",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real_return_maps_into_new_T02_aperture",
+      "passed": true,
+      "detail": {
+        "arrival_position": [
+          434.587249755859,
+          353
+        ],
+        "door_fraction": 1,
+        "from": "N-03",
+        "lateral_fraction": 0.111337488347834,
+        "source_position": [
+          291.595397949219,
+          556.833679199219
+        ],
+        "station_door_id": "internal-15",
+        "to": "T-02"
+      }
+    },
+    {
+      "name": "right_jamb_radius9_stops_body",
+      "passed": true,
+      "detail": [
+        558.924011230469,
+        365.999938964844
+      ]
+    },
+    {
+      "name": "original_N03_S04_connection_remains_playable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "R05_still_physically_closed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "S04_door_closes_normally",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "T02_door_closes_after_roundtrip",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "roundtrip_no_resource_or_safety_injection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_script_or_page_errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "last_state": {
+    "capacity": 1,
+    "coolant": 0,
+    "door_fraction": 0,
+    "door_gate_collision_enabled": true,
+    "door_leaf_offset": 0,
+    "door_passable": false,
+    "door_wanted": false,
+    "doors": {
+      "internal-15": {
+        "fraction": 0,
+        "gate_enabled": true,
+        "passable": false
+      }
+    },
+    "eva_safety": {
+      "bus": true,
+      "cover": false,
+      "inner": true,
+      "outer": false,
+      "pressure": 101,
+      "repaired": false,
+      "suit": false,
+      "target": 101,
+      "test": false,
+      "tether": false
+    },
+    "fps": 51,
+    "game_time": 38.8791411111116,
+    "heat": 12,
+    "jobs": {
+      "earth_clearance": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "kestrel_call": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "OFFERED"
+      },
+      "kestrel_certificate": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "liability_records": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "mira_missing": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "mira_reply": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "priority_window": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "private_channel": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "relay17_exchange": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "relay_backup": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "s12_catalog": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "LOCKED"
+      },
+      "store_forward": {
+        "generation": 0,
+        "paid": false,
+        "progress": 0,
+        "state": "OFFERED"
+      }
+    },
+    "json_layout": true,
+    "last_crossing": {
+      "arrival_position": [
+        485.257049560547,
+        353
+      ],
+      "door_fraction": 1,
+      "from": "N-03",
+      "lateral_fraction": 0.473264694213867,
+      "source_position": [
+        355.294586181641,
+        556.666320800781
+      ],
+      "station_door_id": "internal-15",
+      "to": "T-02"
+    },
+    "local_power": true,
+    "local_screen_power": true,
+    "mode": "world",
+    "model_context": "technique",
+    "moving": false,
+    "occlusion_layers": [
+      {
+        "actor_behind": false,
+        "id": "door_n03",
+        "polygon_count": 3,
+        "z": 374
+      },
+      {
+        "actor_behind": false,
+        "id": "cooler_te01",
+        "polygon_count": 4,
+        "z": 441
+      },
+      {
+        "actor_behind": false,
+        "id": "orison_te02",
+        "polygon_count": 5,
+        "z": 420
+      }
+    ],
+    "pilot": "T02 actual Godot 2D",
+    "pos": [
+      485.257049560547,
+      502.499298095703
+    ],
+    "restored": true,
+    "room_id": "T-02",
+    "room_scene": "T02-painted-v2",
+    "routes": {
+      "A": {
+        "destination": "",
+        "source": ""
+      },
+      "B": {
+        "destination": "",
+        "source": ""
+      }
+    },
+    "scene": "T02-painted-v2",
+    "source_frames": 36,
+    "sprite_frame": [
+      0,
+      0
+    ],
+    "stock": {
+      "coolant": 0,
+      "fuse": 2,
+      "mre": 4,
+      "server": 0
+    },
+    "threshold_crossed": true,
+    "tokens": 120,
+    "transitions": 7,
+    "ui_buttons": [],
+    "viewport": [
+      720,
+      540
+    ]
+  },
+  "scope": "Actual Godot WebGL real keyboard/mouse, readonly observation only; isolated fresh browser storage. No teleports, scene-state injection, grants or interlock bypass. Not native performance certification."
+}
