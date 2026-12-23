@@ -1,0 +1,59 @@
+{
+  "format": "beacon9.o01.gate4_headless_rerun",
+  "version": "0.1",
+  "date": "2026-12-23",
+  "status": "PASS_HEADLESS_QA_ONLY",
+  "engine": {
+    "version": "4.8.stable.official.6b1d9928d",
+    "source_archive": "google_drive/godot-4.8-stable-linux-x86_64-voor-moby.zip",
+    "archive_sha256": "82991006a6d19fab1a2a7ccf339eb8d4ab8fcdfaaceb9ffadd02c59f3c16dbf7",
+    "binary_sha256": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a"
+  },
+  "project_scope": {
+    "project": "integration/t02-o01-runtime-check/t02-2d-proef/project/",
+    "kind": "disposable QA copy only",
+    "custom_user_namespace": "BEACON9-O01-RUNTIME-QA-20261219-7D48A4",
+    "custom_user_namespace_note": "Recorded verbatim from fixture output; the embedded 20261219 is the namespace label, not the rerun date.",
+    "real_user_saves_accessed": false,
+    "protected_source_modified": false
+  },
+  "command_template": "Godot --headless --path <QA project> --script res://tests/<script>.gd",
+  "results": [
+    {
+      "script": "res://tests/save_views.gd",
+      "passed": true,
+      "passed_count": 25,
+      "failed_count": 0,
+      "scope": "schema 1/2 compatibility and schema 3 O-01 save-view policy fixtures"
+    },
+    {
+      "script": "res://tests/regressions.gd",
+      "passed": true,
+      "passed_count": 14,
+      "failed_count": 0,
+      "scope": "T-02 Godot headless unit regressions"
+    },
+    {
+      "script": "res://tests/o01_runtime.gd",
+      "passed": true,
+      "passed_count": 106,
+      "failed_count": 0,
+      "scope": "O-01 additive runtime, room-state, interaction and geometry-aware save/load fixtures"
+    }
+  ],
+  "aggregate": {
+    "passed": true,
+    "passed_count": 145,
+    "failed_count": 0
+  },
+  "limitations": [
+    "Headless fixtures are not an interactive native GUI check or native target-performance benchmark.",
+    "This rerun does not establish physical fit, final-art approval, player access, or production-source promotion.",
+    "Browser/WebGL walks were previously completed and are recorded separately; this rerun executed Godot headless scripts only."
+  ],
+  "evidence": {
+    "o01_runtime_report": "integration/t02-o01-runtime-check/O01_GATE3_TEST_REPORT.json",
+    "web_runtime_report": "integration/t02-o01-runtime-check/O01_WEB_RUNTIME_REPORT.json",
+    "t02_revision3_browser_report": "integration/t02-o01-runtime-check/t02-2d-proef/herstart_t02/nieuw_ontwerp/RUNTIME_CHECKS.json"
+  }
+}
