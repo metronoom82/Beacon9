@@ -1,0 +1,10 @@
+{
+  "scope": "Isolated actual Godot 2D T02/N03/S04 technical pilot plus QA-only O-01 direct scene blockout; original game/export/saves protected",
+  "project": "/home/user/Beacon9/integration/t02-o01-runtime-check/t02-2d-proef/project",
+  "pack_bytes": 5488884,
+  "pack_sha256": "635dd92578ab934e6a100b98dfd54904b021e1b4f44ae81ec693cc92b304338b",
+  "runtime_reused_read_only": "/home/user/Beacon9/integration/t02-o01-runtime-check/build/beacon9-machine-controls/browserpreview",
+  "native_target_performance": "not certified",
+  "o01": "Procedural relative-unit blockout / QA-only direct menu entry / no physical door or room route / physical scale and fit NOT_EVALUATED / art not approved",
+  "art": "Painted T02 / N03 / S04 via original internal-15 and internal-25; plan-first S04 assembly; original server actions and pixel-exact source character crops; remaining original exits closed; O-01 remains an unapproved relative-unit QA blockout"
+}

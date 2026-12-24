@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>MeasureFirst · Mapping Workbench</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brandmark">M<span>F</span></span><div><strong>MeasureFirst</strong><small>MAPPING WORKBENCH</small></div></div>
+    <div class="project-switch"><label for="project">PROJECT</label><select id="project" aria-label="Project kiezen"></select></div>
+    <div class="live"><i id="live-dot"></i><span id="live-label">Verbinden…</span><div id="avatars" title="Aanwezige kijkers"></div></div>
+    <div class="top-actions"><span id="auth-state" class="muted">kijker</span><button id="token-btn" class="quiet" title="Editor-token voor schrijfacties">Editor-token</button><button id="name-btn" class="quiet" title="Weergavenaam voor live aanwezigheid">Jij</button><button id="help-btn" class="quiet">Uitleg</button></div>
+  </header>
+
+  <main class="shell">
+    <aside class="left-panel panel">
+      <div class="panel-heading"><span>SCÈNE</span><span id="revision" class="mono muted">r0</span></div>
+      <div id="scene-tabs" class="scene-tabs"></div>
+      <div class="scene-title"><h1 id="scene-name">Laden…</h1><p id="scene-subtitle"></p></div>
+      <nav class="tool-nav" aria-label="Werklagen">
+        <button data-tool="select" class="active"><span>↖</span>Selecteren <kbd>V</kbd></button>
+        <button data-tool="polygon"><span>⬡</span>Polygoon <kbd>P</kbd></button>
+        <button data-tool="rect"><span>▭</span>Rechthoek <kbd>R</kbd></button>
+        <button data-tool="point"><span>⌖</span>Meetpunt <kbd>M</kbd></button>
+        <button data-tool="segment"><span>╱</span>Segment <kbd>L</kbd></button>
+        <button data-tool="route"><span>⌁</span>Route <kbd>T</kbd></button>
+        <button data-tool="pan"><span>✥</span>Verschuiven <kbd>H</kbd></button>
+      </nav>
+      <div class="panel-heading layers-heading"><span>LAKEN / LAGEN</span><button id="toggle-all" class="text-button">alles</button></div>
+      <div class="view-modes"><label><input id="background-toggle" type="checkbox"> referentieart</label><label><input id="reference-toggle" type="checkbox"> bron-/sidecar-overlay</label><label><input id="grid-toggle" type="checkbox" checked> leeg raster</label><label><input id="player-toggle" type="checkbox" checked> speler + radius</label></div>
+      <div id="layers" class="layers"></div>
+      <div class="left-bottom">
+        <div class="panel-heading"><span>OBJECTEN IN SCÈNE</span><span id="object-count" class="count">0</span></div>
+        <div class="object-actions"><button id="new-device" title="Nieuw apparaat">＋ Apparaat</button><button id="new-camera" title="Nieuwe OPEN camera">＋ Camera</button><button id="new-animation" title="Nieuwe OPEN animatie">＋ Animatie</button></div>
+        <input id="object-search" class="search" type="search" placeholder="Zoek object, apparaat, anchor…" aria-label="Objecten zoeken">
+        <div id="objects" class="object-list"></div>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <div class="gatebar" aria-label="Verplichte werkvolgorde">
+        <div class="gate-step active" id="gate-measure"><b>01</b><div><strong>MEET & MAP</strong><small id="measure-summary">open punten</small></div></div>
+        <span class="gate-arrow">→</span>
+        <div class="gate-step" id="gate-validate"><b>02</b><div><strong>VALIDEER</strong><small id="validate-summary">nog niet</small></div></div>
+        <span class="gate-arrow">→</span>
+        <div class="gate-step" id="gate-approve"><b>03</b><div><strong>KEUR GOED</strong><small id="approve-summary">nog niet</small></div></div>
+        <span class="gate-arrow">→</span>
+        <div class="gate-step locked" id="gate-generate"><b>04</b><div><strong>GENEREER</strong><small>apart / uit</small></div></div>
+        <div class="hash" title="Hash van de huidige ontwerpcontent"><span>CONTENTHASH</span><code id="hash">—</code></div>
+      </div>
+      <div class="canvas-toolbar">
+        <div><button id="undo" title="Lokale wijziging ongedaan maken">↶</button><button id="redo" title="Lokale wijziging opnieuw doen">↷</button><span class="toolbar-sep"></span><button id="zoom-out">−</button><span id="zoom-label" class="mono">100%</span><button id="zoom-in">+</button><button id="zoom-fit">Passend</button></div>
+        <div class="canvas-hint" id="canvas-hint">Selecteer een laag; teken een voorstel. Bronmetadata blijft read-only.</div>
+        <div class="view-actions"><label><input id="snap" type="checkbox" checked> snap <span id="snap-size">4 px</span></label><button id="json-btn">JSON</button><button id="export-btn">Export</button></div>
+      </div>
+      <div id="canvas-wrap" class="canvas-wrap">
+        <canvas id="canvas" width="1440" height="1080" aria-label="Interactieve scène- en meetcanvas"></canvas>
+        <div id="canvas-empty" class="canvas-empty">Project laden…</div>
+        <div class="canvas-legend"><span><i class="legend-walk"></i>loopvlak</span><span><i class="legend-collision"></i>collision</span><span><i class="legend-occlusion"></i>occlusion</span><span><i class="legend-device"></i>apparaat</span><span><i class="legend-animation"></i>animatie</span></div>
+        <div id="cursor-position" class="cursor-position mono">0, 0</div>
+      </div>
+      <div class="statusbar"><span id="status">Gereed</span><span id="source-status"></span><span class="mono">MEASURE FIRST · GEEN RUNTIME APPLY</span></div>
+    </section>
+
+    <aside class="right-panel panel">
+      <div id="right-tabs" class="right-tabs" role="tablist"><button data-tab="inspect" class="active">INSPECTIE</button><button data-tab="measure">METEN <span id="open-count" class="badge">0</span></button><button data-tab="history">HISTORIEK</button></div>
+      <div id="tab-inspect" class="tab-content active"></div>
+      <div id="tab-measure" class="tab-content">
+        <div class="measure-intro"><strong>Niets is automatisch gemeten.</strong><p>Een import of zichtbare polygoon is geen bewijs. Registreer hier je meting, bewijs en bewuste N/A-keuzes.</p></div>
+        <div id="checklist"></div>
+        <div id="device-measure"></div>
+      </div>
+      <div id="tab-history" class="tab-content"><div id="history"></div></div>
+      <div class="right-footer">
+        <div id="validation-box" class="validation-box"><strong>Nog niet gevalideerd</strong><p>De poort controleert content, meetpunten en de exact goedgekeurde hash.</p></div>
+        <button id="measure-btn" class="measure">① Registreer expliciete meting</button>
+        <button id="validate-btn" class="primary">② Valideer huidige concept</button>
+        <button id="approve-btn" class="approve">③ Keur deze revisie goed</button>
+        <button id="generate-btn" class="generate" disabled>④ Generatie apart aangevraagd · geblokkeerd</button>
+        <p class="fine-print">Goedkeuren is geen artopdracht. Deze versie bevat geen artgenerator en wijzigt geen gamebestanden.</p>
+      </div>
+    </aside>
+  </main>
+
+  <dialog id="json-dialog"><div class="dialog-head"><h2>Open projectformaat</h2><button data-close="json-dialog">×</button></div><p class="muted">Bewerkbare concept-JSON. Bron- en workflowvelden zijn server-side beschermd; valideer opnieuw na wijzigingen.</p><textarea id="json-editor" spellcheck="false"></textarea><div class="dialog-actions"><button id="json-save" class="primary">Concept opslaan</button><button data-close="json-dialog">Annuleren</button></div></dialog>
+  <dialog id="help-dialog"><div class="dialog-head"><h2>Meet vóór je genereert</h2><button data-close="help-dialog">×</button></div><div class="help-body"><h3>De vier vaste stappen</h3><ol><li><b>Meet & map.</b> Loopvlak, echte spelersradius, collision, occlusion, routes, interacties, apparaatdetails, camera's en animatie-ankers vastleggen.</li><li><b>Valideer.</b> Controleer de huidige contenthash. Technische validatie is nog geen visuele of gameplaygoedkeuring.</li><li><b>Keur goed.</b> Alleen een expliciete beslissing op exact die revisie opent een latere, aparte artscope.</li><li><b>Genereer.</b> Niet inbegrepen. Geen automatisch art-, runtime- of gameplayapply.</li></ol><h3>Canvas</h3><p><b>V</b> select · <b>P</b> polygoon · <b>R</b> rechthoek · <b>M</b> meetpunt · <b>L</b> segment · <b>T</b> route · <b>H</b> verschuiven. Kies eerst een laag; dubbelklik/Enter sluit polygoon of route. Escape annuleert. Scroll zoomt; spatie+sleep verschuift.</p><h3>Live meekijken</h3><p>Open deze URL in een tweede browser. Aanwezigheid, cursors/selecties en opgeslagen revisies worden via SSE gedeeld. Conflicten worden niet stilletjes samengevoegd. Een kijker zonder editor-token kan niet schrijven.</p><h3>Open en herbruikbaar</h3><p>Exporteer het versioned JSON-project. Adapters importeren spelspecifieke bronnen alleen-lezen. Een onbekende engine vereist een eigen adapter en nieuwe metingen; er is geen universele compatibiliteitsgarantie.</p></div></dialog>
+  <dialog id="measure-dialog"><div class="dialog-head"><h2>Expliciete meetregistratie</h2><button data-close="measure-dialog">×</button></div><p>Dit registreert jouw menselijke meting op de huidige opgeslagen contenthash. Het is geen art-, Godot-, runtime- of playtestgoedkeuring.</p><label>Naam van de meter<input id="measurer-name" autocomplete="name"></label><label>Bewijs / meetmethode / resterende beperkingen<textarea id="measure-note" placeholder="Welke bronnen en methode zijn bekeken? Wat blijft OPEN?"></textarea></label><label class="check"><input id="measure-confirm" type="checkbox"> Ik heb de huidige revisie werkelijk bekeken; open meetpunten zijn zichtbaar en niet op basis van import aangenomen.</label><div class="dialog-actions"><button id="measure-confirm-btn" class="measure">Meting registreren</button><button data-close="measure-dialog">Annuleren</button></div></dialog>
+  <dialog id="approve-dialog"><div class="dialog-head"><h2>Expliciete revisiegoedkeuring</h2><button data-close="approve-dialog">×</button></div><p>Dit bevestigt uitsluitend de gemapte revisie voor een latere, afzonderlijk te definiëren artscope. Het genereert niets en wijzigt de game niet.</p><label>Jouw naam<input id="approver-name" autocomplete="name"></label><label>Toelichting / bewijs<textarea id="approve-note" placeholder="Wat is visueel en functioneel gecontroleerd? Welke limits blijven OPEN?"></textarea></label><label class="check"><input id="approve-confirm" type="checkbox"> Ik heb de huidige revisie en de resterende beperkingen gecontroleerd.</label><div class="dialog-actions"><button id="approve-confirm-btn" class="approve">Goedkeuring registreren</button><button data-close="approve-dialog">Annuleren</button></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

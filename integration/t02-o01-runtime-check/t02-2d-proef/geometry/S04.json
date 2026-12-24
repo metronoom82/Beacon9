@@ -1,0 +1,906 @@
+{
+  "schema": 1,
+  "room_id": "S-04",
+  "basis": "Fixed plan created before art. Exact deterministic composition; alpha masks retained. New source crops/keying are explicit, not guessed runtime positions.",
+  "background_sha256": "26d818fdb288b670bfbe6388210b31489025918e9ba2e00335f79296e843bfbe",
+  "scene_fields": {
+    "walk_boundary": [
+      [
+        20,
+        539
+      ],
+      [
+        122,
+        440
+      ],
+      [
+        192,
+        375
+      ],
+      [
+        478,
+        375
+      ],
+      [
+        548,
+        437
+      ],
+      [
+        604,
+        507
+      ],
+      [
+        700,
+        539
+      ],
+      [
+        457,
+        539
+      ],
+      [
+        457,
+        585
+      ],
+      [
+        263,
+        585
+      ],
+      [
+        263,
+        539
+      ]
+    ]
+  },
+  "objects": {
+    "door_n03": {
+      "station_door_id": "internal-25",
+      "type": "shared_south_work_door",
+      "portal_rect": [
+        263,
+        537,
+        194,
+        26
+      ],
+      "threshold": [
+        360,
+        543
+      ],
+      "width": 194,
+      "leaf_slide": 101,
+      "duration": 0.72,
+      "hold": 1.15,
+      "passable_fraction": 0.995,
+      "sensor_rect": [
+        243,
+        472,
+        234,
+        114
+      ],
+      "barrier_rect": [
+        263,
+        537,
+        194,
+        12
+      ],
+      "visible_polygon": [],
+      "collider_polygon": [
+        [
+          263,
+          537
+        ],
+        [
+          457,
+          537
+        ],
+        [
+          457,
+          549
+        ],
+        [
+          263,
+          549
+        ]
+      ],
+      "opening_polygon": [
+        [
+          263,
+          537
+        ],
+        [
+          457,
+          537
+        ],
+        [
+          457,
+          585
+        ],
+        [
+          263,
+          585
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_room.png",
+        "polygons": [],
+        "depth_segment": [
+          [
+            263,
+            543
+          ],
+          [
+            457,
+            543
+          ]
+        ],
+        "reason": "South door behind camera, no invented visible frame."
+      },
+      "moving_leaf_occlusion": [],
+      "leaf_physics": {
+        "height": 8,
+        "width_inset": 1
+      },
+      "safety_polygon": [
+        [
+          243,
+          472
+        ],
+        [
+          477,
+          472
+        ],
+        [
+          477,
+          586
+        ],
+        [
+          243,
+          586
+        ]
+      ],
+      "passage": {
+        "station_door_id": "internal-25",
+        "target_room": "N-03",
+        "target_door": "server_exit",
+        "direction": "south",
+        "exit_polygon": [
+          [
+            263,
+            555
+          ],
+          [
+            457,
+            555
+          ],
+          [
+            457,
+            577
+          ],
+          [
+            263,
+            577
+          ]
+        ],
+        "center_segment": [
+          [
+            272,
+            543
+          ],
+          [
+            448,
+            543
+          ]
+        ],
+        "arrival_segment": [
+          [
+            272,
+            494
+          ],
+          [
+            448,
+            494
+          ]
+        ],
+        "arrival_facing": 1
+      }
+    },
+    "extra_exit": {
+      "station_door_id": "internal-35",
+      "target": "R-05",
+      "type": "closed_work_door",
+      "state": "closed_not_connected",
+      "visible_polygon": [
+        [
+          252,
+          110
+        ],
+        [
+          462,
+          110
+        ],
+        [
+          462,
+          375
+        ],
+        [
+          252,
+          375
+        ]
+      ],
+      "opening_polygon": [
+        [
+          270,
+          145
+        ],
+        [
+          450,
+          145
+        ],
+        [
+          450,
+          367
+        ],
+        [
+          270,
+          367
+        ]
+      ],
+      "collider_polygon": [
+        [
+          252,
+          372
+        ],
+        [
+          462,
+          372
+        ],
+        [
+          462,
+          387
+        ],
+        [
+          252,
+          387
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_room.png",
+        "polygons": [
+          [
+            [
+              252,
+              110
+            ],
+            [
+              462,
+              110
+            ],
+            [
+              462,
+              375
+            ],
+            [
+              252,
+              375
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            252,
+            387
+          ],
+          [
+            462,
+            387
+          ]
+        ]
+      }
+    },
+    "server_terminal": {
+      "type": "terminal",
+      "planned_box": [
+        172,
+        235,
+        94,
+        106
+      ],
+      "visible_polygon": [
+        [
+          172,
+          235
+        ],
+        [
+          266,
+          235
+        ],
+        [
+          266,
+          341
+        ],
+        [
+          172,
+          341
+        ]
+      ],
+      "collider_polygon": [
+        [
+          175,
+          355
+        ],
+        [
+          255,
+          355
+        ],
+        [
+          255,
+          377
+        ],
+        [
+          175,
+          377
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_server_terminal_foreground.png",
+        "polygons": [
+          [
+            [
+              172,
+              235
+            ],
+            [
+              266,
+              235
+            ],
+            [
+              266,
+              341
+            ],
+            [
+              172,
+              341
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            172,
+            380
+          ],
+          [
+            266,
+            366
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "fcfebdbf23d4406277a0e4ce07635d0d587a48871aad41ca8b5b311cc03d2a93",
+      "screen_polygon": [
+        [
+          201,
+          248
+        ],
+        [
+          230,
+          257
+        ],
+        [
+          230,
+          285
+        ],
+        [
+          200,
+          276
+        ]
+      ],
+      "interaction": "terminal",
+      "approach": [
+        260,
+        400
+      ],
+      "reach": 70
+    },
+    "patchbay": {
+      "type": "patch",
+      "planned_box": [
+        32,
+        185,
+        132,
+        217
+      ],
+      "visible_polygon": [
+        [
+          32,
+          185
+        ],
+        [
+          164,
+          185
+        ],
+        [
+          164,
+          402
+        ],
+        [
+          32,
+          402
+        ]
+      ],
+      "collider_polygon": [
+        [
+          26,
+          393
+        ],
+        [
+          148,
+          393
+        ],
+        [
+          148,
+          415
+        ],
+        [
+          26,
+          415
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_patchbay_foreground.png",
+        "polygons": [
+          [
+            [
+              32,
+              185
+            ],
+            [
+              164,
+              185
+            ],
+            [
+              164,
+              402
+            ],
+            [
+              32,
+              402
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            32,
+            410
+          ],
+          [
+            164,
+            396
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "296e0a7a1c36f6786d2abe84c4f65671d7e66a2b5f5bb4879d65c314f8a338af",
+      "socket_positions": {
+        "A_source": {
+          "KESTREL": [
+            67,
+            235
+          ],
+          "MIRA": [
+            83,
+            235
+          ],
+          "S12": [
+            98,
+            235
+          ],
+          "RELAY17": [
+            114,
+            235
+          ],
+          "EARTH": [
+            130,
+            235
+          ]
+        },
+        "A_destination": {
+          "KESTREL": [
+            67,
+            277
+          ],
+          "MIRA": [
+            83,
+            277
+          ],
+          "S12": [
+            98,
+            277
+          ],
+          "RELAY17": [
+            114,
+            277
+          ],
+          "EARTH": [
+            130,
+            277
+          ]
+        },
+        "B_source": {
+          "KESTREL": [
+            67,
+            319
+          ],
+          "MIRA": [
+            83,
+            319
+          ],
+          "S12": [
+            98,
+            319
+          ],
+          "RELAY17": [
+            114,
+            319
+          ],
+          "EARTH": [
+            130,
+            319
+          ]
+        },
+        "B_destination": {
+          "KESTREL": [
+            67,
+            362
+          ],
+          "MIRA": [
+            83,
+            362
+          ],
+          "S12": [
+            98,
+            362
+          ],
+          "RELAY17": [
+            114,
+            362
+          ],
+          "EARTH": [
+            130,
+            362
+          ]
+        }
+      },
+      "interaction": "patch",
+      "approach": [
+        192,
+        438
+      ],
+      "reach": 65
+    },
+    "rack_01": {
+      "type": "rack_install",
+      "planned_box": [
+        480,
+        125,
+        66,
+        260
+      ],
+      "visible_polygon": [
+        [
+          480,
+          125
+        ],
+        [
+          546,
+          125
+        ],
+        [
+          546,
+          385
+        ],
+        [
+          480,
+          385
+        ]
+      ],
+      "collider_polygon": [
+        [
+          480,
+          372
+        ],
+        [
+          538,
+          368
+        ],
+        [
+          546,
+          385
+        ],
+        [
+          487,
+          389
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_rack_01_foreground.png",
+        "polygons": [
+          [
+            [
+              480,
+              125
+            ],
+            [
+              546,
+              125
+            ],
+            [
+              546,
+              385
+            ],
+            [
+              480,
+              385
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            480,
+            385
+          ],
+          [
+            546,
+            385
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "9927d582f6fc1b4373a4874787577796579dd4908f5c39f744c2687ceb5a2492",
+      "interaction": "rack_install",
+      "approach": [
+        453,
+        406
+      ],
+      "reach": 65
+    },
+    "rack_02": {
+      "type": "rack",
+      "planned_box": [
+        522,
+        130,
+        69,
+        283
+      ],
+      "visible_polygon": [
+        [
+          522,
+          130
+        ],
+        [
+          591,
+          130
+        ],
+        [
+          591,
+          413
+        ],
+        [
+          522,
+          413
+        ]
+      ],
+      "collider_polygon": [
+        [
+          522,
+          400
+        ],
+        [
+          583,
+          396
+        ],
+        [
+          591,
+          413
+        ],
+        [
+          529,
+          417
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_rack_02_foreground.png",
+        "polygons": [
+          [
+            [
+              522,
+              130
+            ],
+            [
+              591,
+              130
+            ],
+            [
+              591,
+              413
+            ],
+            [
+              522,
+              413
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            522,
+            413
+          ],
+          [
+            591,
+            413
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "be19fbeea2f45f0e02253d92997f100432ccecc0aa4f33c38bc363776cbf2a3a"
+    },
+    "rack_03": {
+      "type": "rack_repair",
+      "planned_box": [
+        565,
+        135,
+        77,
+        317
+      ],
+      "visible_polygon": [
+        [
+          565,
+          135
+        ],
+        [
+          642,
+          135
+        ],
+        [
+          642,
+          452
+        ],
+        [
+          565,
+          452
+        ]
+      ],
+      "collider_polygon": [
+        [
+          565,
+          439
+        ],
+        [
+          634,
+          435
+        ],
+        [
+          642,
+          452
+        ],
+        [
+          572,
+          456
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_rack_03_foreground.png",
+        "polygons": [
+          [
+            [
+              565,
+              135
+            ],
+            [
+              642,
+              135
+            ],
+            [
+              642,
+              452
+            ],
+            [
+              565,
+              452
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            565,
+            452
+          ],
+          [
+            642,
+            452
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "40cbb9eafa5cc69beb73634d56f35cffad0cbd12570f6b44cd5a763e13fb509f",
+      "interaction": "rack_repair",
+      "approach": [
+        523,
+        472
+      ],
+      "reach": 65
+    },
+    "rack_04": {
+      "type": "rack",
+      "planned_box": [
+        614,
+        140,
+        98,
+        355
+      ],
+      "visible_polygon": [
+        [
+          614,
+          140
+        ],
+        [
+          712,
+          140
+        ],
+        [
+          712,
+          495
+        ],
+        [
+          614,
+          495
+        ]
+      ],
+      "collider_polygon": [
+        [
+          614,
+          482
+        ],
+        [
+          704,
+          478
+        ],
+        [
+          712,
+          495
+        ],
+        [
+          621,
+          499
+        ]
+      ],
+      "occlusion": {
+        "texture": "s04_rack_04_foreground.png",
+        "polygons": [
+          [
+            [
+              614,
+              140
+            ],
+            [
+              712,
+              140
+            ],
+            [
+              712,
+              495
+            ],
+            [
+              614,
+              495
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            614,
+            495
+          ],
+          [
+            712,
+            495
+          ]
+        ]
+      },
+      "foreground_alpha_sha256": "91e805f1c63d0183052767699dccfcd52dba15a30684610fa7027cddaac15862"
+    }
+  }
+}

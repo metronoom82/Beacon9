@@ -1,0 +1,2503 @@
+{
+  "schema": "beacon9-o01-godot-room-proxy/1",
+  "status": "ISOLATED_QA_RUNTIME_CANDIDATE / NOT_ART_OR_PHYSICAL_FIT_APPROVAL",
+  "sources": {
+    "layout_json_sha256": "b60e8fd1bb5a8dbc275f53f02ce91547948b6398abb18202c043b77c72b2cdd4",
+    "functional_raster_sha256": "05d1e433fbcd6924c67c3780840ba66e2216af02f0ad1650943891b4165ea9d8",
+    "functional_raster_report_sha256": "a8f12353d5dd0554862f93d7fb077eac9885b24c3741a884569c1616a4da0a0e"
+  },
+  "coordinate_contract": {
+    "canvas": [
+      720,
+      540
+    ],
+    "units": "unmeasured relative 2D units",
+    "physical_scale_bridge": "NONE",
+    "player_entry": "QA_ONLY"
+  },
+  "interaction_policy": {
+    "provisional_reach_units": 16.0,
+    "source": "Gate3 technical candidate only; not browser 76 or Gate1 snap 20",
+    "line_of_sight_required": true,
+    "mouse_world_pathfinding": false,
+    "movement_speed": "Existing painted host candidate 130 units/second; not O-01 approval"
+  },
+  "variants": {
+    "MCR-IBM5170": {
+      "scene_id": "MCR-IBM5170",
+      "scene_name": "Operator Room · IBM PC/AT 5170 start state",
+      "room_id": "O-01",
+      "computer_index": 0,
+      "display": "standard",
+      "spawn": [
+        360,
+        515
+      ],
+      "spawn_scope": "QA_ONLY_NOT_A_PLAYER_ENTRY",
+      "walk_boundary": [
+        [
+          20,
+          175
+        ],
+        [
+          700,
+          175
+        ],
+        [
+          700,
+          530
+        ],
+        [
+          20,
+          530
+        ]
+      ],
+      "player": {
+        "radius": 9.0,
+        "speed_pixels_per_second": 130.0,
+        "pixels_per_walk_frame": 12.0,
+        "depth_y": [
+          175.0,
+          530.0
+        ],
+        "scale_far": 1.0,
+        "scale_near": 1.0,
+        "shadow": [
+          28.0,
+          8.0
+        ]
+      },
+      "objects": [
+        {
+          "id": "desk-collision",
+          "collider_polygon": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        {
+          "id": "chair-collision",
+          "collider_polygon": [
+            [
+              298.0,
+              407.0
+            ],
+            [
+              422.0,
+              407.0
+            ],
+            [
+              422.0,
+              437.0
+            ],
+            [
+              298.0,
+              437.0
+            ]
+          ]
+        },
+        {
+          "id": "computer-bay-collision",
+          "collider_polygon": [
+            [
+              315.0,
+              216.0
+            ],
+            [
+              414.0,
+              216.0
+            ],
+            [
+              414.0,
+              238.0
+            ],
+            [
+              315.0,
+              238.0
+            ]
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "hotspot-primary",
+          "interaction": "primary",
+          "approach": [
+            430,
+            270
+          ],
+          "target_point": [
+            364.5,
+            184.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "primary-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-life-support",
+          "interaction": "life-support",
+          "approach": [
+            140,
+            300
+          ],
+          "target_point": [
+            64.0,
+            254.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "life-support-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-route-screen",
+          "interaction": "route-screen",
+          "approach": [
+            275,
+            270
+          ],
+          "target_point": [
+            275.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "route-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-comms",
+          "interaction": "comms",
+          "approach": [
+            490,
+            270
+          ],
+          "target_point": [
+            460.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "comms-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-control-rail",
+          "interaction": "control-rail",
+          "approach": [
+            355,
+            280
+          ],
+          "target_point": [
+            356.0,
+            249.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "control-rail",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-computer-bay",
+          "interaction": "computer-bay",
+          "approach": [
+            440,
+            270
+          ],
+          "target_point": [
+            364.5,
+            227.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "computer-bay",
+          "line_of_sight_required": true
+        }
+      ],
+      "visual": {
+        "walkable-room": {
+          "kind": "polygon",
+          "points": [
+            [
+              20,
+              175
+            ],
+            [
+              700,
+              175
+            ],
+            [
+              700,
+              530
+            ],
+            [
+              20,
+              530
+            ]
+          ]
+        },
+        "window-frame": {
+          "kind": "rect",
+          "x": 35,
+          "y": 22,
+          "width": 650,
+          "height": 140
+        },
+        "window-space-base": {
+          "kind": "rect",
+          "x": 42,
+          "y": 28,
+          "width": 636,
+          "height": 128
+        },
+        "life-support-screen": {
+          "kind": "rect",
+          "x": 36,
+          "y": 220,
+          "width": 56,
+          "height": 68
+        },
+        "route-screen": {
+          "kind": "rect",
+          "x": 250,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "primary-screen": {
+          "kind": "rect",
+          "x": 319,
+          "y": 150,
+          "width": 91,
+          "height": 68
+        },
+        "comms-screen": {
+          "kind": "rect",
+          "x": 435,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "screen-housing-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              245,
+              145
+            ],
+            [
+              493,
+              145
+            ],
+            [
+              493,
+              235
+            ],
+            [
+              245,
+              235
+            ]
+          ]
+        },
+        "desk-visible": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-front-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              300
+            ],
+            [
+              698,
+              300
+            ],
+            [
+              720,
+              322
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              350
+            ],
+            [
+              130,
+              350
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "control-rail": {
+          "kind": "rect",
+          "x": 210,
+          "y": 236,
+          "width": 292,
+          "height": 26
+        },
+        "route-selector": {
+          "kind": "point",
+          "x": 310,
+          "y": 248
+        },
+        "route-adjuster": {
+          "kind": "point",
+          "x": 342,
+          "y": 248
+        },
+        "connect-control": {
+          "kind": "point",
+          "x": 385,
+          "y": 248
+        },
+        "disconnect-control": {
+          "kind": "point",
+          "x": 423,
+          "y": 248
+        },
+        "chair-visible": {
+          "kind": "rect",
+          "x": 295,
+          "y": 255,
+          "width": 130,
+          "height": 180
+        },
+        "chair-collision": {
+          "kind": "rect",
+          "x": 298,
+          "y": 407,
+          "width": 124,
+          "height": 30
+        },
+        "computer-bay": {
+          "kind": "rect",
+          "x": 315,
+          "y": 216,
+          "width": 99,
+          "height": 22
+        },
+        "computer-bay-collision": {
+          "kind": "rect",
+          "x": 315,
+          "y": 216,
+          "width": 99,
+          "height": 22
+        },
+        "computer-bay-occlusion": {
+          "kind": "rect",
+          "x": 315,
+          "y": 216,
+          "width": 99,
+          "height": 22
+        },
+        "console-service-face": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        },
+        "console-service-face-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        }
+      }
+    },
+    "MCR-HPZ800": {
+      "scene_id": "MCR-HPZ800",
+      "scene_name": "Operator Room · HP Z800 middle state",
+      "room_id": "O-01",
+      "computer_index": 1,
+      "display": "standard",
+      "spawn": [
+        360,
+        515
+      ],
+      "spawn_scope": "QA_ONLY_NOT_A_PLAYER_ENTRY",
+      "walk_boundary": [
+        [
+          20,
+          175
+        ],
+        [
+          700,
+          175
+        ],
+        [
+          700,
+          530
+        ],
+        [
+          20,
+          530
+        ]
+      ],
+      "player": {
+        "radius": 9.0,
+        "speed_pixels_per_second": 130.0,
+        "pixels_per_walk_frame": 12.0,
+        "depth_y": [
+          175.0,
+          530.0
+        ],
+        "scale_far": 1.0,
+        "scale_near": 1.0,
+        "shadow": [
+          28.0,
+          8.0
+        ]
+      },
+      "objects": [
+        {
+          "id": "desk-collision",
+          "collider_polygon": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        {
+          "id": "chair-collision",
+          "collider_polygon": [
+            [
+              298.0,
+              407.0
+            ],
+            [
+              422.0,
+              407.0
+            ],
+            [
+              422.0,
+              437.0
+            ],
+            [
+              298.0,
+              437.0
+            ]
+          ]
+        },
+        {
+          "id": "computer-bay-collision",
+          "collider_polygon": [
+            [
+              568.0,
+              249.0
+            ],
+            [
+              636.0,
+              249.0
+            ],
+            [
+              636.0,
+              357.0
+            ],
+            [
+              568.0,
+              357.0
+            ]
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "hotspot-primary",
+          "interaction": "primary",
+          "approach": [
+            430,
+            270
+          ],
+          "target_point": [
+            360.0,
+            191.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "primary-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-life-support",
+          "interaction": "life-support",
+          "approach": [
+            140,
+            300
+          ],
+          "target_point": [
+            64.0,
+            254.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "life-support-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-route-screen",
+          "interaction": "route-screen",
+          "approach": [
+            275,
+            270
+          ],
+          "target_point": [
+            275.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "route-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-comms",
+          "interaction": "comms",
+          "approach": [
+            490,
+            270
+          ],
+          "target_point": [
+            460.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "comms-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-control-rail",
+          "interaction": "control-rail",
+          "approach": [
+            355,
+            280
+          ],
+          "target_point": [
+            356.0,
+            249.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "control-rail",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-computer-bay",
+          "interaction": "computer-bay",
+          "approach": [
+            550,
+            370
+          ],
+          "target_point": [
+            602.0,
+            303.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "computer-bay",
+          "line_of_sight_required": true
+        }
+      ],
+      "visual": {
+        "walkable-room": {
+          "kind": "polygon",
+          "points": [
+            [
+              20,
+              175
+            ],
+            [
+              700,
+              175
+            ],
+            [
+              700,
+              530
+            ],
+            [
+              20,
+              530
+            ]
+          ]
+        },
+        "window-frame": {
+          "kind": "rect",
+          "x": 35,
+          "y": 22,
+          "width": 650,
+          "height": 140
+        },
+        "window-space-base": {
+          "kind": "rect",
+          "x": 42,
+          "y": 28,
+          "width": 636,
+          "height": 128
+        },
+        "life-support-screen": {
+          "kind": "rect",
+          "x": 36,
+          "y": 220,
+          "width": 56,
+          "height": 68
+        },
+        "route-screen": {
+          "kind": "rect",
+          "x": 250,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "primary-screen": {
+          "kind": "rect",
+          "x": 309,
+          "y": 157,
+          "width": 102,
+          "height": 68
+        },
+        "comms-screen": {
+          "kind": "rect",
+          "x": 435,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "screen-housing-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              245,
+              145
+            ],
+            [
+              493,
+              145
+            ],
+            [
+              493,
+              235
+            ],
+            [
+              245,
+              235
+            ]
+          ]
+        },
+        "desk-visible": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-front-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              300
+            ],
+            [
+              698,
+              300
+            ],
+            [
+              720,
+              322
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              350
+            ],
+            [
+              130,
+              350
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "control-rail": {
+          "kind": "rect",
+          "x": 210,
+          "y": 236,
+          "width": 292,
+          "height": 26
+        },
+        "route-selector": {
+          "kind": "point",
+          "x": 310,
+          "y": 248
+        },
+        "route-adjuster": {
+          "kind": "point",
+          "x": 342,
+          "y": 248
+        },
+        "connect-control": {
+          "kind": "point",
+          "x": 385,
+          "y": 248
+        },
+        "disconnect-control": {
+          "kind": "point",
+          "x": 423,
+          "y": 248
+        },
+        "chair-visible": {
+          "kind": "rect",
+          "x": 295,
+          "y": 255,
+          "width": 130,
+          "height": 180
+        },
+        "chair-collision": {
+          "kind": "rect",
+          "x": 298,
+          "y": 407,
+          "width": 124,
+          "height": 30
+        },
+        "computer-bay": {
+          "kind": "rect",
+          "x": 568,
+          "y": 249,
+          "width": 68,
+          "height": 108
+        },
+        "computer-bay-collision": {
+          "kind": "rect",
+          "x": 568,
+          "y": 249,
+          "width": 68,
+          "height": 108
+        },
+        "computer-bay-occlusion": {
+          "kind": "rect",
+          "x": 568,
+          "y": 249,
+          "width": 68,
+          "height": 108
+        },
+        "console-service-face": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        },
+        "console-service-face-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        }
+      }
+    },
+    "MCR-WINBOT": {
+      "scene_id": "MCR-WINBOT",
+      "scene_name": "Operator Room · WINBOT normal end state",
+      "room_id": "O-01",
+      "computer_index": 2,
+      "display": "standard",
+      "spawn": [
+        360,
+        515
+      ],
+      "spawn_scope": "QA_ONLY_NOT_A_PLAYER_ENTRY",
+      "walk_boundary": [
+        [
+          20,
+          175
+        ],
+        [
+          700,
+          175
+        ],
+        [
+          700,
+          530
+        ],
+        [
+          20,
+          530
+        ]
+      ],
+      "player": {
+        "radius": 9.0,
+        "speed_pixels_per_second": 130.0,
+        "pixels_per_walk_frame": 12.0,
+        "depth_y": [
+          175.0,
+          530.0
+        ],
+        "scale_far": 1.0,
+        "scale_near": 1.0,
+        "shadow": [
+          28.0,
+          8.0
+        ]
+      },
+      "objects": [
+        {
+          "id": "desk-collision",
+          "collider_polygon": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        {
+          "id": "chair-collision",
+          "collider_polygon": [
+            [
+              298.0,
+              407.0
+            ],
+            [
+              422.0,
+              407.0
+            ],
+            [
+              422.0,
+              437.0
+            ],
+            [
+              298.0,
+              437.0
+            ]
+          ]
+        },
+        {
+          "id": "computer-bay-collision",
+          "collider_polygon": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "hotspot-primary",
+          "interaction": "primary",
+          "approach": [
+            430,
+            270
+          ],
+          "target_point": [
+            360.0,
+            191.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "primary-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-life-support",
+          "interaction": "life-support",
+          "approach": [
+            140,
+            300
+          ],
+          "target_point": [
+            64.0,
+            254.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "life-support-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-route-screen",
+          "interaction": "route-screen",
+          "approach": [
+            275,
+            270
+          ],
+          "target_point": [
+            275.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "route-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-comms",
+          "interaction": "comms",
+          "approach": [
+            490,
+            270
+          ],
+          "target_point": [
+            460.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "comms-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-control-rail",
+          "interaction": "control-rail",
+          "approach": [
+            355,
+            280
+          ],
+          "target_point": [
+            356.0,
+            249.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "control-rail",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-computer-bay",
+          "interaction": "computer-bay",
+          "approach": [
+            550,
+            370
+          ],
+          "target_point": [
+            610.0,
+            298.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "computer-bay",
+          "line_of_sight_required": true
+        }
+      ],
+      "visual": {
+        "walkable-room": {
+          "kind": "polygon",
+          "points": [
+            [
+              20,
+              175
+            ],
+            [
+              700,
+              175
+            ],
+            [
+              700,
+              530
+            ],
+            [
+              20,
+              530
+            ]
+          ]
+        },
+        "window-frame": {
+          "kind": "rect",
+          "x": 35,
+          "y": 22,
+          "width": 650,
+          "height": 140
+        },
+        "window-space-base": {
+          "kind": "rect",
+          "x": 42,
+          "y": 28,
+          "width": 636,
+          "height": 128
+        },
+        "life-support-screen": {
+          "kind": "rect",
+          "x": 36,
+          "y": 220,
+          "width": 56,
+          "height": 68
+        },
+        "route-screen": {
+          "kind": "rect",
+          "x": 250,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "primary-screen": {
+          "kind": "polygon",
+          "points": [
+            [
+              286,
+              168
+            ],
+            [
+              304,
+              153
+            ],
+            [
+              416,
+              153
+            ],
+            [
+              434,
+              168
+            ],
+            [
+              434,
+              215
+            ],
+            [
+              416,
+              230
+            ],
+            [
+              304,
+              230
+            ],
+            [
+              286,
+              215
+            ]
+          ]
+        },
+        "comms-screen": {
+          "kind": "rect",
+          "x": 435,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "screen-housing-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              245,
+              145
+            ],
+            [
+              493,
+              145
+            ],
+            [
+              493,
+              235
+            ],
+            [
+              245,
+              235
+            ]
+          ]
+        },
+        "desk-visible": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-front-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              300
+            ],
+            [
+              698,
+              300
+            ],
+            [
+              720,
+              322
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              350
+            ],
+            [
+              130,
+              350
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "control-rail": {
+          "kind": "rect",
+          "x": 210,
+          "y": 236,
+          "width": 292,
+          "height": 26
+        },
+        "route-selector": {
+          "kind": "point",
+          "x": 310,
+          "y": 248
+        },
+        "route-adjuster": {
+          "kind": "point",
+          "x": 342,
+          "y": 248
+        },
+        "connect-control": {
+          "kind": "point",
+          "x": 385,
+          "y": 248
+        },
+        "disconnect-control": {
+          "kind": "point",
+          "x": 423,
+          "y": 248
+        },
+        "chair-visible": {
+          "kind": "rect",
+          "x": 295,
+          "y": 255,
+          "width": 130,
+          "height": 180
+        },
+        "chair-collision": {
+          "kind": "rect",
+          "x": 298,
+          "y": 407,
+          "width": 124,
+          "height": 30
+        },
+        "computer-bay": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "computer-bay-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "computer-bay-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "console-service-face": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        },
+        "console-service-face-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        }
+      }
+    },
+    "MCR-WINBOT-AW3225QF": {
+      "scene_id": "MCR-WINBOT-AW3225QF",
+      "scene_name": "Operator Room · WINBOT optional Nexuz AW3225QF state",
+      "room_id": "O-01",
+      "computer_index": 2,
+      "display": "aw3225qf",
+      "spawn": [
+        360,
+        515
+      ],
+      "spawn_scope": "QA_ONLY_NOT_A_PLAYER_ENTRY",
+      "walk_boundary": [
+        [
+          20,
+          175
+        ],
+        [
+          700,
+          175
+        ],
+        [
+          700,
+          530
+        ],
+        [
+          20,
+          530
+        ]
+      ],
+      "player": {
+        "radius": 9.0,
+        "speed_pixels_per_second": 130.0,
+        "pixels_per_walk_frame": 12.0,
+        "depth_y": [
+          175.0,
+          530.0
+        ],
+        "scale_far": 1.0,
+        "scale_near": 1.0,
+        "shadow": [
+          28.0,
+          8.0
+        ]
+      },
+      "objects": [
+        {
+          "id": "desk-collision",
+          "collider_polygon": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        {
+          "id": "chair-collision",
+          "collider_polygon": [
+            [
+              298.0,
+              407.0
+            ],
+            [
+              422.0,
+              407.0
+            ],
+            [
+              422.0,
+              437.0
+            ],
+            [
+              298.0,
+              437.0
+            ]
+          ]
+        },
+        {
+          "id": "computer-bay-collision",
+          "collider_polygon": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        }
+      ],
+      "interactions": [
+        {
+          "id": "hotspot-primary",
+          "interaction": "primary",
+          "approach": [
+            430,
+            270
+          ],
+          "target_point": [
+            360.0,
+            189.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "primary-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-life-support",
+          "interaction": "life-support",
+          "approach": [
+            140,
+            300
+          ],
+          "target_point": [
+            64.0,
+            254.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "life-support-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-route-screen",
+          "interaction": "route-screen",
+          "approach": [
+            275,
+            270
+          ],
+          "target_point": [
+            275.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "route-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-comms",
+          "interaction": "comms",
+          "approach": [
+            490,
+            270
+          ],
+          "target_point": [
+            460.0,
+            204.5
+          ],
+          "reach": 16.0,
+          "candidate_target": "comms-screen",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-control-rail",
+          "interaction": "control-rail",
+          "approach": [
+            355,
+            280
+          ],
+          "target_point": [
+            356.0,
+            249.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "control-rail",
+          "line_of_sight_required": true
+        },
+        {
+          "id": "hotspot-computer-bay",
+          "interaction": "computer-bay",
+          "approach": [
+            550,
+            370
+          ],
+          "target_point": [
+            610.0,
+            298.0
+          ],
+          "reach": 16.0,
+          "candidate_target": "computer-bay",
+          "line_of_sight_required": true
+        }
+      ],
+      "visual": {
+        "walkable-room": {
+          "kind": "polygon",
+          "points": [
+            [
+              20,
+              175
+            ],
+            [
+              700,
+              175
+            ],
+            [
+              700,
+              530
+            ],
+            [
+              20,
+              530
+            ]
+          ]
+        },
+        "window-frame": {
+          "kind": "rect",
+          "x": 35,
+          "y": 22,
+          "width": 650,
+          "height": 140
+        },
+        "window-space-base": {
+          "kind": "rect",
+          "x": 42,
+          "y": 28,
+          "width": 636,
+          "height": 128
+        },
+        "life-support-screen": {
+          "kind": "rect",
+          "x": 36,
+          "y": 220,
+          "width": 56,
+          "height": 68
+        },
+        "route-screen": {
+          "kind": "rect",
+          "x": 250,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "primary-screen": {
+          "kind": "polygon",
+          "points": [
+            [
+              297,
+              157
+            ],
+            [
+              312,
+              148
+            ],
+            [
+              408,
+              148
+            ],
+            [
+              423,
+              157
+            ],
+            [
+              423,
+              222
+            ],
+            [
+              408,
+              231
+            ],
+            [
+              312,
+              231
+            ],
+            [
+              297,
+              222
+            ]
+          ]
+        },
+        "comms-screen": {
+          "kind": "rect",
+          "x": 435,
+          "y": 183,
+          "width": 50,
+          "height": 43
+        },
+        "screen-housing-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              245,
+              145
+            ],
+            [
+              493,
+              145
+            ],
+            [
+              493,
+              235
+            ],
+            [
+              245,
+              235
+            ]
+          ]
+        },
+        "desk-visible": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              180
+            ],
+            [
+              698,
+              180
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              260
+            ],
+            [
+              130,
+              260
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "desk-front-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              18,
+              300
+            ],
+            [
+              698,
+              300
+            ],
+            [
+              720,
+              322
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ],
+            [
+              650,
+              350
+            ],
+            [
+              130,
+              350
+            ],
+            [
+              130,
+              425
+            ],
+            [
+              18,
+              395
+            ]
+          ]
+        },
+        "control-rail": {
+          "kind": "rect",
+          "x": 210,
+          "y": 236,
+          "width": 292,
+          "height": 26
+        },
+        "route-selector": {
+          "kind": "point",
+          "x": 310,
+          "y": 248
+        },
+        "route-adjuster": {
+          "kind": "point",
+          "x": 342,
+          "y": 248
+        },
+        "connect-control": {
+          "kind": "point",
+          "x": 385,
+          "y": 248
+        },
+        "disconnect-control": {
+          "kind": "point",
+          "x": 423,
+          "y": 248
+        },
+        "chair-visible": {
+          "kind": "rect",
+          "x": 295,
+          "y": 255,
+          "width": 130,
+          "height": 180
+        },
+        "chair-collision": {
+          "kind": "rect",
+          "x": 298,
+          "y": 407,
+          "width": 124,
+          "height": 30
+        },
+        "computer-bay": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "computer-bay-collision": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "computer-bay-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              610,
+              238
+            ],
+            [
+              643,
+              250
+            ],
+            [
+              656,
+              281
+            ],
+            [
+              656,
+              315
+            ],
+            [
+              643,
+              346
+            ],
+            [
+              610,
+              358
+            ],
+            [
+              577,
+              346
+            ],
+            [
+              564,
+              315
+            ],
+            [
+              564,
+              281
+            ],
+            [
+              577,
+              250
+            ]
+          ]
+        },
+        "console-service-face": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        },
+        "console-service-face-occlusion": {
+          "kind": "polygon",
+          "points": [
+            [
+              650,
+              218
+            ],
+            [
+              720,
+              202
+            ],
+            [
+              720,
+              475
+            ],
+            [
+              650,
+              480
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

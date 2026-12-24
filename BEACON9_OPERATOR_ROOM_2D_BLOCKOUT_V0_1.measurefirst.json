@@ -1,0 +1,5714 @@
+{
+  "format": "measurefirst.project",
+  "schemaVersion": 1,
+  "id": "beacon9-operator-room-blockout-v01",
+  "name": "BEACON 9 · Operator Room · 2D Blockout v0.1",
+  "game": "BEACON9",
+  "adapter": "generic-2d-proposal",
+  "toolVersion": "0.2.0",
+  "revision": 0,
+  "createdAt": "2026-12-21T03:37:40.530027+00:00",
+  "updatedAt": "2026-12-21T03:37:40.530027+00:00",
+  "lastEditor": "",
+  "generationAdapter": null,
+  "scenes": [
+    {
+      "id": "MCR-IBM5170",
+      "name": "Operator Room · IBM PC/AT 5170 start state",
+      "canvas": {
+        "width": 720,
+        "height": 540,
+        "units": "relative-2D-layout-units (unmeasured)",
+        "origin": "top-left",
+        "x": "right",
+        "y": "down"
+      },
+      "background": {
+        "file": "",
+        "url": "",
+        "dataUrl": "",
+        "enabled": false,
+        "role": "reference-only",
+        "sha256": ""
+      },
+      "player": {
+        "radius": 10,
+        "spawn": [
+          360,
+          515
+        ],
+        "probe": [
+          360,
+          515
+        ],
+        "scaleNear": 1,
+        "scaleFar": 1,
+        "depthY": [
+          320,
+          530
+        ]
+      },
+      "layers": [
+        {
+          "id": "walk",
+          "name": "Loopvlak",
+          "color": "#69a9ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "collision",
+          "name": "Collision",
+          "color": "#ff8066",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "visible",
+          "name": "Zichtbaar vlak",
+          "color": "#e7c36b",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "occlusion",
+          "name": "Occlusie",
+          "color": "#55d6c2",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "interaction",
+          "name": "Interactie",
+          "color": "#d98cff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "device",
+          "name": "Apparaat",
+          "color": "#8ea7ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "camera",
+          "name": "Close-up / camera",
+          "color": "#ffbd66",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "animation",
+          "name": "Animatie",
+          "color": "#ff7eb6",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "reference",
+          "name": "Referentie",
+          "color": "#9aa8b2",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "elements": [
+        {
+          "id": "walkable-room",
+          "name": "Provisional walk/approach area",
+          "layer": "walk",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                20,
+                175
+              ],
+              [
+                700,
+                175
+              ],
+              [
+                700,
+                530
+              ],
+              [
+                20,
+                530
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: verify actual 2D player radius and gameplay route.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-wide",
+          "name": "Wide rear window",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 42,
+            "y": 28,
+            "width": 636,
+            "height": 128
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-frame",
+          "name": "Window frame / rear wall edge",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 35,
+            "y": 22,
+            "width": 650,
+            "height": 140
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen",
+          "name": "Separate air / power / life-support display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen-hit",
+          "name": "Life-support display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen",
+          "name": "Route proposal / trade-off display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen-hit",
+          "name": "Route display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen",
+          "name": "Generation-matched primary monitor · IBM 5151 monochrome CRT (candidate)",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 322,
+            "y": 140,
+            "width": 76,
+            "height": 88
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Model/silhouette is provisional; verify official dimensions and correct 2D aspect before art.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen-hit",
+          "name": "Primary monitor interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 322,
+            "y": 140,
+            "width": 76,
+            "height": 88
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen",
+          "name": "Communications / receipt-state display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen-hit",
+          "name": "Communications display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "screen-housing-occlusion",
+          "name": "Display housings / border occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                210,
+                148
+              ],
+              [
+                508,
+                148
+              ],
+              [
+                508,
+                235
+              ],
+              [
+                210,
+                235
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: hand-check that this mask never hides active screen faces or essential UI.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-visible",
+          "name": "Continuous three-sided ¾ console/desk silhouette",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-collision",
+          "name": "Desk body collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-front-occlusion",
+          "name": "Foreground console fascia occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                320
+              ],
+              [
+                650,
+                320
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                365
+              ],
+              [
+                130,
+                365
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: draw-order mask proposal; verify against the final ¾ composition.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "control-rail",
+          "name": "Physical control rail below primary display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 255,
+            "y": 276,
+            "width": 210,
+            "height": 38
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-selector",
+          "name": "Route/channel selector knob",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 292,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-adjuster",
+          "name": "Route adjustment control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 335,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; controls existing route trade-offs only.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "connect-control",
+          "name": "Confirm/connect control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 385,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "disconnect-control",
+          "name": "Disconnect/abort control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 430,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-visible",
+          "name": "Centered operator chair",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-collision",
+          "name": "Chair collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-occlusion",
+          "name": "Chair/operator foreground occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                316,
+                395
+              ],
+              [
+                404,
+                395
+              ],
+              [
+                404,
+                440
+              ],
+              [
+                316,
+                440
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: keep seated operator silhouette below the display faces.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay",
+          "name": "Integrated rear/side computer service bay · IBM PC/AT 5170 desktop unit",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 557,
+            "y": 263,
+            "width": 80,
+            "height": 52
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "One complete computer at a time. The rear inspection is a view of this same console, not a separate wall panel.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-collision",
+          "name": "Computer enclosure / bay collision envelope",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 557,
+            "y": 263,
+            "width": 80,
+            "height": 52
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: external dimensions are placeholders; replace with measured model-specific 2D silhouette.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-occlusion",
+          "name": "Computer housing and console edge occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "rect",
+            "x": 557,
+            "y": 263,
+            "width": 80,
+            "height": 52
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: review per computer state; the WINBOT silhouette is intentionally wider.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "rear-inspection-hit",
+          "name": "Rear console / computer inspection approach",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 640,
+            "y": 220
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Same console, opposite-side 2D inspection view. No repair action implied.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "task-lamp",
+          "name": "Small task lamp, outside screen sightlines",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 84,
+            "y": 285,
+            "width": 24,
+            "height": 28
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "personal-storage",
+          "name": "Small personal storage / warm domestic detail",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 610,
+            "y": 385,
+            "width": 28,
+            "height": 30
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        }
+      ],
+      "devices": [
+        {
+          "id": "device-operator-console",
+          "elementId": "desk-visible",
+          "objectKey": "beacon9:mcr:operator-console",
+          "name": "Operator / Main Control console",
+          "kind": "terminal",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Mapping OPEN. Existing BEACON 9 action/state IDs must be confirmed before action binding.",
+          "openQuestions": [
+            "Exact display count and action/state bindings remain to be reviewed.",
+            "Rear-inspection view is the same console; exact 2D presentation remains open."
+          ],
+          "parts": [
+            {
+              "id": "part-life-support",
+              "name": "Life-support display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 72,
+                "y": 205,
+                "width": 116,
+                "height": 72
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route",
+              "name": "Route proposal display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 220,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-primary",
+              "name": "Generation-matched primary monitor",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 322,
+                "y": 140,
+                "width": 76,
+                "height": 88
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Monitor dimensions and art reference OPEN; IBM 5151 monochrome CRT (candidate)",
+              "sourcePath": null
+            },
+            {
+              "id": "part-comms",
+              "name": "Communication display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 408,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-selector",
+              "name": "Route selector",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 292,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-adjuster",
+              "name": "Route adjustment control",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 335,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-connect",
+              "name": "Confirm/connect",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 385,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-disconnect",
+              "name": "Disconnect/abort",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 430,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-status-lamps",
+              "name": "Status indicators",
+              "type": "lamp",
+              "geometry": {
+                "kind": "rect",
+                "x": 450,
+                "y": 282,
+                "width": 12,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            }
+          ]
+        },
+        {
+          "id": "device-computer-unit",
+          "elementId": "computer-bay",
+          "objectKey": "beacon9:mcr:computer-unit:MCR-IBM5170",
+          "name": "IBM PC/AT 5170 desktop unit",
+          "kind": "other",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Complete-unit replacement only; no player repair. Enclosure and internal component map remain OPEN pending source verification.",
+          "openQuestions": [
+            "Measure the outer enclosure silhouette from reliable references.",
+            "Map visually relevant internal components in a separate 2D reference view; do not make them repair interactions.",
+            "Verify the rear-facing connector/label positions; do not invent connector types."
+          ],
+          "parts": [
+            {
+              "id": "part-case-shell",
+              "name": "Complete enclosure shell",
+              "type": "other",
+              "geometry": {
+                "kind": "rect",
+                "x": 557,
+                "y": 263,
+                "width": 80,
+                "height": 52
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "External case silhouette is a provisional collision/occlusion proxy; exact measurements OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-front-io",
+              "name": "Visible front I/O / controls zone",
+              "type": "port",
+              "geometry": {
+                "kind": "rect",
+                "x": 590,
+                "y": 300,
+                "width": 34,
+                "height": 10
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; actual ports require reference verification.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-vent",
+              "name": "Ventilation opening zone",
+              "type": "vent",
+              "geometry": {
+                "kind": "rect",
+                "x": 574,
+                "y": 275,
+                "width": 22,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; model-specific placement OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-rear-labels",
+              "name": "Rear connector and label zone",
+              "type": "label",
+              "geometry": {
+                "kind": "rect",
+                "x": 616,
+                "y": 255,
+                "width": 22,
+                "height": 18
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Inspection-view annotation only; connector types and labels are not specified.",
+              "sourcePath": null
+            }
+          ]
+        }
+      ],
+      "cameras": [],
+      "animations": [],
+      "routes": [
+        {
+          "id": "route-entry-to-controls",
+          "name": "Open access side → controls",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              500,
+              515
+            ],
+            [
+              500,
+              445
+            ],
+            [
+              500,
+              345
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; verify with the actual player radius and scene geometry."
+        },
+        {
+          "id": "route-side-to-rear-console",
+          "name": "Open access side → rear console inspection",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              680,
+              515
+            ],
+            [
+              680,
+              220
+            ],
+            [
+              640,
+              220
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; preserves a side approach to inspect/replace the complete unit."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "function",
+          "label": "Functie, objecten en vaste grenzen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "walk",
+          "label": "Loopvlak, spawns en doorgangen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "collision",
+          "label": "Collision-footprints en spelersradius",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "interaction",
+          "label": "Hotspots, approche en bereik",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "player",
+          "label": "Speler, voetanker en schaal",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "occlusion",
+          "label": "Zicht, depth en occlusie",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "composition",
+          "label": "Compositie en leesbaarheid",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "devices",
+          "label": "Apparaatdetails en toestandkoppeling",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "closeups",
+          "label": "Close-upcamera's en klikzones (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "animations",
+          "label": "Animatie-ankers, timing en triggers (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        }
+      ],
+      "notes": "Pre-art 2D blockout only. Coordinates are relative placeholders, not measured pixels. This scene is one mutually exclusive computer state; the room furniture is shared. Collision is 2D proposal geometry. Occlusion requires manual review. No runtime apply or art approval.",
+      "source": null
+    },
+    {
+      "id": "MCR-HPZ800",
+      "name": "Operator Room · HP Z800 middle state",
+      "canvas": {
+        "width": 720,
+        "height": 540,
+        "units": "relative-2D-layout-units (unmeasured)",
+        "origin": "top-left",
+        "x": "right",
+        "y": "down"
+      },
+      "background": {
+        "file": "",
+        "url": "",
+        "dataUrl": "",
+        "enabled": false,
+        "role": "reference-only",
+        "sha256": ""
+      },
+      "player": {
+        "radius": 10,
+        "spawn": [
+          360,
+          515
+        ],
+        "probe": [
+          360,
+          515
+        ],
+        "scaleNear": 1,
+        "scaleFar": 1,
+        "depthY": [
+          320,
+          530
+        ]
+      },
+      "layers": [
+        {
+          "id": "walk",
+          "name": "Loopvlak",
+          "color": "#69a9ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "collision",
+          "name": "Collision",
+          "color": "#ff8066",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "visible",
+          "name": "Zichtbaar vlak",
+          "color": "#e7c36b",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "occlusion",
+          "name": "Occlusie",
+          "color": "#55d6c2",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "interaction",
+          "name": "Interactie",
+          "color": "#d98cff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "device",
+          "name": "Apparaat",
+          "color": "#8ea7ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "camera",
+          "name": "Close-up / camera",
+          "color": "#ffbd66",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "animation",
+          "name": "Animatie",
+          "color": "#ff7eb6",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "reference",
+          "name": "Referentie",
+          "color": "#9aa8b2",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "elements": [
+        {
+          "id": "walkable-room",
+          "name": "Provisional walk/approach area",
+          "layer": "walk",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                20,
+                175
+              ],
+              [
+                700,
+                175
+              ],
+              [
+                700,
+                530
+              ],
+              [
+                20,
+                530
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: verify actual 2D player radius and gameplay route.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-wide",
+          "name": "Wide rear window",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 42,
+            "y": 28,
+            "width": 636,
+            "height": 128
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-frame",
+          "name": "Window frame / rear wall edge",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 35,
+            "y": 22,
+            "width": 650,
+            "height": 140
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen",
+          "name": "Separate air / power / life-support display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen-hit",
+          "name": "Life-support display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen",
+          "name": "Route proposal / trade-off display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen-hit",
+          "name": "Route display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen",
+          "name": "Generation-matched primary monitor · HP ZR22w (candidate; LP2475w remains alternative)",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 309,
+            "y": 157,
+            "width": 102,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Model/silhouette is provisional; verify official dimensions and correct 2D aspect before art.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen-hit",
+          "name": "Primary monitor interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 309,
+            "y": 157,
+            "width": 102,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen",
+          "name": "Communications / receipt-state display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen-hit",
+          "name": "Communications display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "screen-housing-occlusion",
+          "name": "Display housings / border occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                210,
+                148
+              ],
+              [
+                508,
+                148
+              ],
+              [
+                508,
+                235
+              ],
+              [
+                210,
+                235
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: hand-check that this mask never hides active screen faces or essential UI.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-visible",
+          "name": "Continuous three-sided ¾ console/desk silhouette",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-collision",
+          "name": "Desk body collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-front-occlusion",
+          "name": "Foreground console fascia occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                320
+              ],
+              [
+                650,
+                320
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                365
+              ],
+              [
+                130,
+                365
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: draw-order mask proposal; verify against the final ¾ composition.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "control-rail",
+          "name": "Physical control rail below primary display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 255,
+            "y": 276,
+            "width": 210,
+            "height": 38
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-selector",
+          "name": "Route/channel selector knob",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 292,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-adjuster",
+          "name": "Route adjustment control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 335,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; controls existing route trade-offs only.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "connect-control",
+          "name": "Confirm/connect control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 385,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "disconnect-control",
+          "name": "Disconnect/abort control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 430,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-visible",
+          "name": "Centered operator chair",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-collision",
+          "name": "Chair collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-occlusion",
+          "name": "Chair/operator foreground occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                316,
+                395
+              ],
+              [
+                404,
+                395
+              ],
+              [
+                404,
+                440
+              ],
+              [
+                316,
+                440
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: keep seated operator silhouette below the display faces.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay",
+          "name": "Integrated rear/side computer service bay · HP Z800 tower",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 568,
+            "y": 249,
+            "width": 68,
+            "height": 108
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "One complete computer at a time. The rear inspection is a view of this same console, not a separate wall panel.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-collision",
+          "name": "Computer enclosure / bay collision envelope",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 568,
+            "y": 249,
+            "width": 68,
+            "height": 108
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: external dimensions are placeholders; replace with measured model-specific 2D silhouette.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-occlusion",
+          "name": "Computer housing and console edge occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "rect",
+            "x": 568,
+            "y": 249,
+            "width": 68,
+            "height": 108
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: review per computer state; the WINBOT silhouette is intentionally wider.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "rear-inspection-hit",
+          "name": "Rear console / computer inspection approach",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 640,
+            "y": 220
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Same console, opposite-side 2D inspection view. No repair action implied.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "task-lamp",
+          "name": "Small task lamp, outside screen sightlines",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 84,
+            "y": 285,
+            "width": 24,
+            "height": 28
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "personal-storage",
+          "name": "Small personal storage / warm domestic detail",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 610,
+            "y": 385,
+            "width": 28,
+            "height": 30
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        }
+      ],
+      "devices": [
+        {
+          "id": "device-operator-console",
+          "elementId": "desk-visible",
+          "objectKey": "beacon9:mcr:operator-console",
+          "name": "Operator / Main Control console",
+          "kind": "terminal",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Mapping OPEN. Existing BEACON 9 action/state IDs must be confirmed before action binding.",
+          "openQuestions": [
+            "Exact display count and action/state bindings remain to be reviewed.",
+            "Rear-inspection view is the same console; exact 2D presentation remains open."
+          ],
+          "parts": [
+            {
+              "id": "part-life-support",
+              "name": "Life-support display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 72,
+                "y": 205,
+                "width": 116,
+                "height": 72
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route",
+              "name": "Route proposal display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 220,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-primary",
+              "name": "Generation-matched primary monitor",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 309,
+                "y": 157,
+                "width": 102,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Monitor dimensions and art reference OPEN; HP ZR22w (candidate; LP2475w remains alternative)",
+              "sourcePath": null
+            },
+            {
+              "id": "part-comms",
+              "name": "Communication display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 408,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-selector",
+              "name": "Route selector",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 292,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-adjuster",
+              "name": "Route adjustment control",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 335,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-connect",
+              "name": "Confirm/connect",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 385,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-disconnect",
+              "name": "Disconnect/abort",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 430,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-status-lamps",
+              "name": "Status indicators",
+              "type": "lamp",
+              "geometry": {
+                "kind": "rect",
+                "x": 450,
+                "y": 282,
+                "width": 12,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            }
+          ]
+        },
+        {
+          "id": "device-computer-unit",
+          "elementId": "computer-bay",
+          "objectKey": "beacon9:mcr:computer-unit:MCR-HPZ800",
+          "name": "HP Z800 tower",
+          "kind": "other",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Complete-unit replacement only; no player repair. Enclosure and internal component map remain OPEN pending source verification.",
+          "openQuestions": [
+            "Measure the outer enclosure silhouette from reliable references.",
+            "Map visually relevant internal components in a separate 2D reference view; do not make them repair interactions.",
+            "Verify the rear-facing connector/label positions; do not invent connector types."
+          ],
+          "parts": [
+            {
+              "id": "part-case-shell",
+              "name": "Complete enclosure shell",
+              "type": "other",
+              "geometry": {
+                "kind": "rect",
+                "x": 568,
+                "y": 249,
+                "width": 68,
+                "height": 108
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "External case silhouette is a provisional collision/occlusion proxy; exact measurements OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-front-io",
+              "name": "Visible front I/O / controls zone",
+              "type": "port",
+              "geometry": {
+                "kind": "rect",
+                "x": 590,
+                "y": 300,
+                "width": 34,
+                "height": 10
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; actual ports require reference verification.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-vent",
+              "name": "Ventilation opening zone",
+              "type": "vent",
+              "geometry": {
+                "kind": "rect",
+                "x": 574,
+                "y": 275,
+                "width": 22,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; model-specific placement OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-rear-labels",
+              "name": "Rear connector and label zone",
+              "type": "label",
+              "geometry": {
+                "kind": "rect",
+                "x": 616,
+                "y": 255,
+                "width": 22,
+                "height": 18
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Inspection-view annotation only; connector types and labels are not specified.",
+              "sourcePath": null
+            }
+          ]
+        }
+      ],
+      "cameras": [],
+      "animations": [],
+      "routes": [
+        {
+          "id": "route-entry-to-controls",
+          "name": "Open access side → controls",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              500,
+              515
+            ],
+            [
+              500,
+              445
+            ],
+            [
+              500,
+              345
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; verify with the actual player radius and scene geometry."
+        },
+        {
+          "id": "route-side-to-rear-console",
+          "name": "Open access side → rear console inspection",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              680,
+              515
+            ],
+            [
+              680,
+              220
+            ],
+            [
+              640,
+              220
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; preserves a side approach to inspect/replace the complete unit."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "function",
+          "label": "Functie, objecten en vaste grenzen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "walk",
+          "label": "Loopvlak, spawns en doorgangen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "collision",
+          "label": "Collision-footprints en spelersradius",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "interaction",
+          "label": "Hotspots, approche en bereik",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "player",
+          "label": "Speler, voetanker en schaal",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "occlusion",
+          "label": "Zicht, depth en occlusie",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "composition",
+          "label": "Compositie en leesbaarheid",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "devices",
+          "label": "Apparaatdetails en toestandkoppeling",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "closeups",
+          "label": "Close-upcamera's en klikzones (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "animations",
+          "label": "Animatie-ankers, timing en triggers (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        }
+      ],
+      "notes": "Pre-art 2D blockout only. Coordinates are relative placeholders, not measured pixels. This scene is one mutually exclusive computer state; the room furniture is shared. Collision is 2D proposal geometry. Occlusion requires manual review. No runtime apply or art approval.",
+      "source": null
+    },
+    {
+      "id": "MCR-WINBOT",
+      "name": "Operator Room · WINBOT normal end state",
+      "canvas": {
+        "width": 720,
+        "height": 540,
+        "units": "relative-2D-layout-units (unmeasured)",
+        "origin": "top-left",
+        "x": "right",
+        "y": "down"
+      },
+      "background": {
+        "file": "",
+        "url": "",
+        "dataUrl": "",
+        "enabled": false,
+        "role": "reference-only",
+        "sha256": ""
+      },
+      "player": {
+        "radius": 10,
+        "spawn": [
+          360,
+          515
+        ],
+        "probe": [
+          360,
+          515
+        ],
+        "scaleNear": 1,
+        "scaleFar": 1,
+        "depthY": [
+          320,
+          530
+        ]
+      },
+      "layers": [
+        {
+          "id": "walk",
+          "name": "Loopvlak",
+          "color": "#69a9ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "collision",
+          "name": "Collision",
+          "color": "#ff8066",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "visible",
+          "name": "Zichtbaar vlak",
+          "color": "#e7c36b",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "occlusion",
+          "name": "Occlusie",
+          "color": "#55d6c2",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "interaction",
+          "name": "Interactie",
+          "color": "#d98cff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "device",
+          "name": "Apparaat",
+          "color": "#8ea7ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "camera",
+          "name": "Close-up / camera",
+          "color": "#ffbd66",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "animation",
+          "name": "Animatie",
+          "color": "#ff7eb6",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "reference",
+          "name": "Referentie",
+          "color": "#9aa8b2",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "elements": [
+        {
+          "id": "walkable-room",
+          "name": "Provisional walk/approach area",
+          "layer": "walk",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                20,
+                175
+              ],
+              [
+                700,
+                175
+              ],
+              [
+                700,
+                530
+              ],
+              [
+                20,
+                530
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: verify actual 2D player radius and gameplay route.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-wide",
+          "name": "Wide rear window",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 42,
+            "y": 28,
+            "width": 636,
+            "height": 128
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-frame",
+          "name": "Window frame / rear wall edge",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 35,
+            "y": 22,
+            "width": 650,
+            "height": 140
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen",
+          "name": "Separate air / power / life-support display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen-hit",
+          "name": "Life-support display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen",
+          "name": "Route proposal / trade-off display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen-hit",
+          "name": "Route display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen",
+          "name": "Generation-matched primary monitor · Alienware AW3423DW as provisional standard-screen candidate",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                286,
+                168
+              ],
+              [
+                304,
+                153
+              ],
+              [
+                416,
+                153
+              ],
+              [
+                434,
+                168
+              ],
+              [
+                434,
+                215
+              ],
+              [
+                416,
+                230
+              ],
+              [
+                304,
+                230
+              ],
+              [
+                286,
+                215
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Model/silhouette is provisional; verify official dimensions and correct 2D aspect before art.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen-hit",
+          "name": "Primary monitor interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                286,
+                168
+              ],
+              [
+                304,
+                153
+              ],
+              [
+                416,
+                153
+              ],
+              [
+                434,
+                168
+              ],
+              [
+                434,
+                215
+              ],
+              [
+                416,
+                230
+              ],
+              [
+                304,
+                230
+              ],
+              [
+                286,
+                215
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen",
+          "name": "Communications / receipt-state display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen-hit",
+          "name": "Communications display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "screen-housing-occlusion",
+          "name": "Display housings / border occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                210,
+                148
+              ],
+              [
+                508,
+                148
+              ],
+              [
+                508,
+                235
+              ],
+              [
+                210,
+                235
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: hand-check that this mask never hides active screen faces or essential UI.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-visible",
+          "name": "Continuous three-sided ¾ console/desk silhouette",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-collision",
+          "name": "Desk body collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-front-occlusion",
+          "name": "Foreground console fascia occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                320
+              ],
+              [
+                650,
+                320
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                365
+              ],
+              [
+                130,
+                365
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: draw-order mask proposal; verify against the final ¾ composition.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "control-rail",
+          "name": "Physical control rail below primary display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 255,
+            "y": 276,
+            "width": 210,
+            "height": 38
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-selector",
+          "name": "Route/channel selector knob",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 292,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-adjuster",
+          "name": "Route adjustment control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 335,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; controls existing route trade-offs only.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "connect-control",
+          "name": "Confirm/connect control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 385,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "disconnect-control",
+          "name": "Disconnect/abort control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 430,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-visible",
+          "name": "Centered operator chair",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-collision",
+          "name": "Chair collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-occlusion",
+          "name": "Chair/operator foreground occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                316,
+                395
+              ],
+              [
+                404,
+                395
+              ],
+              [
+                404,
+                440
+              ],
+              [
+                316,
+                440
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: keep seated operator silhouette below the display faces.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay",
+          "name": "Integrated rear/side computer service bay · InWin WINBOT spherical enclosure",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "One complete computer at a time. The rear inspection is a view of this same console, not a separate wall panel.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-collision",
+          "name": "Computer enclosure / bay collision envelope",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: external dimensions are placeholders; replace with measured model-specific 2D silhouette.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-occlusion",
+          "name": "Computer housing and console edge occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: review per computer state; the WINBOT silhouette is intentionally wider.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "rear-inspection-hit",
+          "name": "Rear console / computer inspection approach",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 640,
+            "y": 220
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Same console, opposite-side 2D inspection view. No repair action implied.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "task-lamp",
+          "name": "Small task lamp, outside screen sightlines",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 84,
+            "y": 285,
+            "width": 24,
+            "height": 28
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "personal-storage",
+          "name": "Small personal storage / warm domestic detail",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 610,
+            "y": 385,
+            "width": 28,
+            "height": 30
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        }
+      ],
+      "devices": [
+        {
+          "id": "device-operator-console",
+          "elementId": "desk-visible",
+          "objectKey": "beacon9:mcr:operator-console",
+          "name": "Operator / Main Control console",
+          "kind": "terminal",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Mapping OPEN. Existing BEACON 9 action/state IDs must be confirmed before action binding.",
+          "openQuestions": [
+            "Exact display count and action/state bindings remain to be reviewed.",
+            "Rear-inspection view is the same console; exact 2D presentation remains open."
+          ],
+          "parts": [
+            {
+              "id": "part-life-support",
+              "name": "Life-support display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 72,
+                "y": 205,
+                "width": 116,
+                "height": 72
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route",
+              "name": "Route proposal display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 220,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-primary",
+              "name": "Generation-matched primary monitor",
+              "type": "screen",
+              "geometry": {
+                "kind": "polygon",
+                "points": [
+                  [
+                    286,
+                    168
+                  ],
+                  [
+                    304,
+                    153
+                  ],
+                  [
+                    416,
+                    153
+                  ],
+                  [
+                    434,
+                    168
+                  ],
+                  [
+                    434,
+                    215
+                  ],
+                  [
+                    416,
+                    230
+                  ],
+                  [
+                    304,
+                    230
+                  ],
+                  [
+                    286,
+                    215
+                  ]
+                ]
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Monitor dimensions and art reference OPEN; Alienware AW3423DW as provisional standard-screen candidate",
+              "sourcePath": null
+            },
+            {
+              "id": "part-comms",
+              "name": "Communication display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 408,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-selector",
+              "name": "Route selector",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 292,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-adjuster",
+              "name": "Route adjustment control",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 335,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-connect",
+              "name": "Confirm/connect",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 385,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-disconnect",
+              "name": "Disconnect/abort",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 430,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-status-lamps",
+              "name": "Status indicators",
+              "type": "lamp",
+              "geometry": {
+                "kind": "rect",
+                "x": 450,
+                "y": 282,
+                "width": 12,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            }
+          ]
+        },
+        {
+          "id": "device-computer-unit",
+          "elementId": "computer-bay",
+          "objectKey": "beacon9:mcr:computer-unit:MCR-WINBOT",
+          "name": "InWin WINBOT spherical enclosure",
+          "kind": "other",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Complete-unit replacement only; no player repair. Enclosure and internal component map remain OPEN pending source verification.",
+          "openQuestions": [
+            "Measure the outer enclosure silhouette from reliable references.",
+            "Map visually relevant internal components in a separate 2D reference view; do not make them repair interactions.",
+            "Verify the rear-facing connector/label positions; do not invent connector types."
+          ],
+          "parts": [
+            {
+              "id": "part-case-shell",
+              "name": "Complete enclosure shell",
+              "type": "other",
+              "geometry": {
+                "kind": "polygon",
+                "points": [
+                  [
+                    610,
+                    238
+                  ],
+                  [
+                    643,
+                    250
+                  ],
+                  [
+                    656,
+                    281
+                  ],
+                  [
+                    656,
+                    315
+                  ],
+                  [
+                    643,
+                    346
+                  ],
+                  [
+                    610,
+                    358
+                  ],
+                  [
+                    577,
+                    346
+                  ],
+                  [
+                    564,
+                    315
+                  ],
+                  [
+                    564,
+                    281
+                  ],
+                  [
+                    577,
+                    250
+                  ]
+                ]
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "External case silhouette is a provisional collision/occlusion proxy; exact measurements OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-front-io",
+              "name": "Visible front I/O / controls zone",
+              "type": "port",
+              "geometry": {
+                "kind": "rect",
+                "x": 590,
+                "y": 300,
+                "width": 34,
+                "height": 10
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; actual ports require reference verification.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-vent",
+              "name": "Ventilation opening zone",
+              "type": "vent",
+              "geometry": {
+                "kind": "rect",
+                "x": 574,
+                "y": 275,
+                "width": 22,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; model-specific placement OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-rear-labels",
+              "name": "Rear connector and label zone",
+              "type": "label",
+              "geometry": {
+                "kind": "rect",
+                "x": 616,
+                "y": 255,
+                "width": 22,
+                "height": 18
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Inspection-view annotation only; connector types and labels are not specified.",
+              "sourcePath": null
+            }
+          ]
+        }
+      ],
+      "cameras": [],
+      "animations": [],
+      "routes": [
+        {
+          "id": "route-entry-to-controls",
+          "name": "Open access side → controls",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              500,
+              515
+            ],
+            [
+              500,
+              445
+            ],
+            [
+              500,
+              345
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; verify with the actual player radius and scene geometry."
+        },
+        {
+          "id": "route-side-to-rear-console",
+          "name": "Open access side → rear console inspection",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              680,
+              515
+            ],
+            [
+              680,
+              220
+            ],
+            [
+              640,
+              220
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; preserves a side approach to inspect/replace the complete unit."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "function",
+          "label": "Functie, objecten en vaste grenzen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "walk",
+          "label": "Loopvlak, spawns en doorgangen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "collision",
+          "label": "Collision-footprints en spelersradius",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "interaction",
+          "label": "Hotspots, approche en bereik",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "player",
+          "label": "Speler, voetanker en schaal",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "occlusion",
+          "label": "Zicht, depth en occlusie",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "composition",
+          "label": "Compositie en leesbaarheid",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "devices",
+          "label": "Apparaatdetails en toestandkoppeling",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "closeups",
+          "label": "Close-upcamera's en klikzones (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "animations",
+          "label": "Animatie-ankers, timing en triggers (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        }
+      ],
+      "notes": "Pre-art 2D blockout only. Coordinates are relative placeholders, not measured pixels. This scene is one mutually exclusive computer state; the room furniture is shared. Collision is 2D proposal geometry. Occlusion requires manual review. No runtime apply or art approval.",
+      "source": null
+    },
+    {
+      "id": "MCR-WINBOT-AW3225QF",
+      "name": "Operator Room · WINBOT optional Nexuz AW3225QF state",
+      "canvas": {
+        "width": 720,
+        "height": 540,
+        "units": "relative-2D-layout-units (unmeasured)",
+        "origin": "top-left",
+        "x": "right",
+        "y": "down"
+      },
+      "background": {
+        "file": "",
+        "url": "",
+        "dataUrl": "",
+        "enabled": false,
+        "role": "reference-only",
+        "sha256": ""
+      },
+      "player": {
+        "radius": 10,
+        "spawn": [
+          360,
+          515
+        ],
+        "probe": [
+          360,
+          515
+        ],
+        "scaleNear": 1,
+        "scaleFar": 1,
+        "depthY": [
+          320,
+          530
+        ]
+      },
+      "layers": [
+        {
+          "id": "walk",
+          "name": "Loopvlak",
+          "color": "#69a9ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "collision",
+          "name": "Collision",
+          "color": "#ff8066",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "visible",
+          "name": "Zichtbaar vlak",
+          "color": "#e7c36b",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "occlusion",
+          "name": "Occlusie",
+          "color": "#55d6c2",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "interaction",
+          "name": "Interactie",
+          "color": "#d98cff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "device",
+          "name": "Apparaat",
+          "color": "#8ea7ff",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "camera",
+          "name": "Close-up / camera",
+          "color": "#ffbd66",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "animation",
+          "name": "Animatie",
+          "color": "#ff7eb6",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "reference",
+          "name": "Referentie",
+          "color": "#9aa8b2",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "elements": [
+        {
+          "id": "walkable-room",
+          "name": "Provisional walk/approach area",
+          "layer": "walk",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                20,
+                175
+              ],
+              [
+                700,
+                175
+              ],
+              [
+                700,
+                530
+              ],
+              [
+                20,
+                530
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: verify actual 2D player radius and gameplay route.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-wide",
+          "name": "Wide rear window",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 42,
+            "y": 28,
+            "width": 636,
+            "height": 128
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "window-frame",
+          "name": "Window frame / rear wall edge",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 35,
+            "y": 22,
+            "width": 650,
+            "height": 140
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen",
+          "name": "Separate air / power / life-support display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "life-support-screen-hit",
+          "name": "Life-support display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 72,
+            "y": 205,
+            "width": 116,
+            "height": 72
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen",
+          "name": "Route proposal / trade-off display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-screen-hit",
+          "name": "Route display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 220,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen",
+          "name": "Generation-matched primary monitor · White Alienware AW3225QF · optional Nexuz-only Easter egg",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                297,
+                157
+              ],
+              [
+                312,
+                148
+              ],
+              [
+                408,
+                148
+              ],
+              [
+                423,
+                157
+              ],
+              [
+                423,
+                222
+              ],
+              [
+                408,
+                231
+              ],
+              [
+                312,
+                231
+              ],
+              [
+                297,
+                222
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Model/silhouette is provisional; verify official dimensions and correct 2D aspect before art.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "primary-screen-hit",
+          "name": "Primary monitor interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                297,
+                157
+              ],
+              [
+                312,
+                148
+              ],
+              [
+                408,
+                148
+              ],
+              [
+                423,
+                157
+              ],
+              [
+                423,
+                222
+              ],
+              [
+                408,
+                231
+              ],
+              [
+                312,
+                231
+              ],
+              [
+                297,
+                222
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen",
+          "name": "Communications / receipt-state display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "comms-screen-hit",
+          "name": "Communications display interaction area",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "rect",
+            "x": 408,
+            "y": 158,
+            "width": 92,
+            "height": 68
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "screen-housing-occlusion",
+          "name": "Display housings / border occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                210,
+                148
+              ],
+              [
+                508,
+                148
+              ],
+              [
+                508,
+                235
+              ],
+              [
+                210,
+                235
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: hand-check that this mask never hides active screen faces or essential UI.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-visible",
+          "name": "Continuous three-sided ¾ console/desk silhouette",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-collision",
+          "name": "Desk body collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                235
+              ],
+              [
+                650,
+                235
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                320
+              ],
+              [
+                130,
+                320
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "desk-front-occlusion",
+          "name": "Foreground console fascia occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                70,
+                320
+              ],
+              [
+                650,
+                320
+              ],
+              [
+                650,
+                380
+              ],
+              [
+                590,
+                425
+              ],
+              [
+                590,
+                365
+              ],
+              [
+                130,
+                365
+              ],
+              [
+                130,
+                425
+              ],
+              [
+                70,
+                380
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: draw-order mask proposal; verify against the final ¾ composition.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "control-rail",
+          "name": "Physical control rail below primary display",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 255,
+            "y": 276,
+            "width": 210,
+            "height": 38
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-selector",
+          "name": "Route/channel selector knob",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 292,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "route-adjuster",
+          "name": "Route adjustment control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 335,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed physical control; controls existing route trade-offs only.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "connect-control",
+          "name": "Confirm/connect control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 385,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "disconnect-control",
+          "name": "Disconnect/abort control",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 430,
+            "y": 295
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Proposed familiar control; action ID intentionally OPEN.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-visible",
+          "name": "Centered operator chair",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-collision",
+          "name": "Chair collision footprint",
+          "layer": "collision",
+          "geometry": {
+            "kind": "rect",
+            "x": 318,
+            "y": 360,
+            "width": 84,
+            "height": 80
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "chair-occlusion",
+          "name": "Chair/operator foreground occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                316,
+                395
+              ],
+              [
+                404,
+                395
+              ],
+              [
+                404,
+                440
+              ],
+              [
+                316,
+                440
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: keep seated operator silhouette below the display faces.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay",
+          "name": "Integrated rear/side computer service bay · InWin WINBOT spherical enclosure",
+          "layer": "visible",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "One complete computer at a time. The rear inspection is a view of this same console, not a separate wall panel.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-collision",
+          "name": "Computer enclosure / bay collision envelope",
+          "layer": "collision",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: external dimensions are placeholders; replace with measured model-specific 2D silhouette.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "computer-bay-occlusion",
+          "name": "Computer housing and console edge occlusion",
+          "layer": "occlusion",
+          "geometry": {
+            "kind": "polygon",
+            "points": [
+              [
+                610,
+                238
+              ],
+              [
+                643,
+                250
+              ],
+              [
+                656,
+                281
+              ],
+              [
+                656,
+                315
+              ],
+              [
+                643,
+                346
+              ],
+              [
+                610,
+                358
+              ],
+              [
+                577,
+                346
+              ],
+              [
+                564,
+                315
+              ],
+              [
+                564,
+                281
+              ],
+              [
+                577,
+                250
+              ]
+            ]
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "OPEN: review per computer state; the WINBOT silhouette is intentionally wider.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "rear-inspection-hit",
+          "name": "Rear console / computer inspection approach",
+          "layer": "interaction",
+          "geometry": {
+            "kind": "point",
+            "x": 640,
+            "y": 220
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Same console, opposite-side 2D inspection view. No repair action implied.",
+          "required": true,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "task-lamp",
+          "name": "Small task lamp, outside screen sightlines",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 84,
+            "y": 285,
+            "width": 24,
+            "height": 28
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        },
+        {
+          "id": "personal-storage",
+          "name": "Small personal storage / warm domestic detail",
+          "layer": "visible",
+          "geometry": {
+            "kind": "rect",
+            "x": 610,
+            "y": 385,
+            "width": 28,
+            "height": 30
+          },
+          "verification": "open",
+          "evidence": "",
+          "notes": "Voorstel; niet gemeten of goedgekeurd.",
+          "required": false,
+          "visible": true,
+          "locked": false,
+          "sourcePath": null,
+          "metadata": {
+            "draft": true
+          },
+          "interaction": {}
+        }
+      ],
+      "devices": [
+        {
+          "id": "device-operator-console",
+          "elementId": "desk-visible",
+          "objectKey": "beacon9:mcr:operator-console",
+          "name": "Operator / Main Control console",
+          "kind": "terminal",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Mapping OPEN. Existing BEACON 9 action/state IDs must be confirmed before action binding.",
+          "openQuestions": [
+            "Exact display count and action/state bindings remain to be reviewed.",
+            "Rear-inspection view is the same console; exact 2D presentation remains open."
+          ],
+          "parts": [
+            {
+              "id": "part-life-support",
+              "name": "Life-support display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 72,
+                "y": 205,
+                "width": 116,
+                "height": 72
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route",
+              "name": "Route proposal display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 220,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-primary",
+              "name": "Generation-matched primary monitor",
+              "type": "screen",
+              "geometry": {
+                "kind": "polygon",
+                "points": [
+                  [
+                    297,
+                    157
+                  ],
+                  [
+                    312,
+                    148
+                  ],
+                  [
+                    408,
+                    148
+                  ],
+                  [
+                    423,
+                    157
+                  ],
+                  [
+                    423,
+                    222
+                  ],
+                  [
+                    408,
+                    231
+                  ],
+                  [
+                    312,
+                    231
+                  ],
+                  [
+                    297,
+                    222
+                  ]
+                ]
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Monitor dimensions and art reference OPEN; White Alienware AW3225QF · optional Nexuz-only Easter egg",
+              "sourcePath": null
+            },
+            {
+              "id": "part-comms",
+              "name": "Communication display",
+              "type": "screen",
+              "geometry": {
+                "kind": "rect",
+                "x": 408,
+                "y": 158,
+                "width": 92,
+                "height": 68
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-selector",
+              "name": "Route selector",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 292,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-route-adjuster",
+              "name": "Route adjustment control",
+              "type": "knob",
+              "geometry": {
+                "kind": "point",
+                "x": 335,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-connect",
+              "name": "Confirm/connect",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 385,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-disconnect",
+              "name": "Disconnect/abort",
+              "type": "button",
+              "geometry": {
+                "kind": "point",
+                "x": 430,
+                "y": 295
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-status-lamps",
+              "name": "Status indicators",
+              "type": "lamp",
+              "geometry": {
+                "kind": "rect",
+                "x": 450,
+                "y": 282,
+                "width": 12,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Voorlopige 2D-partmapping; broncontrole en meting OPEN.",
+              "sourcePath": null
+            }
+          ]
+        },
+        {
+          "id": "device-computer-unit",
+          "elementId": "computer-bay",
+          "objectKey": "beacon9:mcr:computer-unit:MCR-WINBOT-AW3225QF",
+          "name": "InWin WINBOT spherical enclosure",
+          "kind": "other",
+          "mappingStatus": "open",
+          "inventoryStatus": "open",
+          "inventoryEvidence": "",
+          "actionId": "",
+          "stateBinding": "",
+          "evidence": "",
+          "notes": "Complete-unit replacement only; no player repair. Enclosure and internal component map remain OPEN pending source verification.",
+          "openQuestions": [
+            "Measure the outer enclosure silhouette from reliable references.",
+            "Map visually relevant internal components in a separate 2D reference view; do not make them repair interactions.",
+            "Verify the rear-facing connector/label positions; do not invent connector types."
+          ],
+          "parts": [
+            {
+              "id": "part-case-shell",
+              "name": "Complete enclosure shell",
+              "type": "other",
+              "geometry": {
+                "kind": "polygon",
+                "points": [
+                  [
+                    610,
+                    238
+                  ],
+                  [
+                    643,
+                    250
+                  ],
+                  [
+                    656,
+                    281
+                  ],
+                  [
+                    656,
+                    315
+                  ],
+                  [
+                    643,
+                    346
+                  ],
+                  [
+                    610,
+                    358
+                  ],
+                  [
+                    577,
+                    346
+                  ],
+                  [
+                    564,
+                    315
+                  ],
+                  [
+                    564,
+                    281
+                  ],
+                  [
+                    577,
+                    250
+                  ]
+                ]
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "External case silhouette is a provisional collision/occlusion proxy; exact measurements OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-front-io",
+              "name": "Visible front I/O / controls zone",
+              "type": "port",
+              "geometry": {
+                "kind": "rect",
+                "x": 590,
+                "y": 300,
+                "width": 34,
+                "height": 10
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; actual ports require reference verification.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-vent",
+              "name": "Ventilation opening zone",
+              "type": "vent",
+              "geometry": {
+                "kind": "rect",
+                "x": 574,
+                "y": 275,
+                "width": 22,
+                "height": 22
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Placeholder zone only; model-specific placement OPEN.",
+              "sourcePath": null
+            },
+            {
+              "id": "part-rear-labels",
+              "name": "Rear connector and label zone",
+              "type": "label",
+              "geometry": {
+                "kind": "rect",
+                "x": 616,
+                "y": 255,
+                "width": 22,
+                "height": 18
+              },
+              "verification": "open",
+              "evidence": "",
+              "notes": "Inspection-view annotation only; connector types and labels are not specified.",
+              "sourcePath": null
+            }
+          ]
+        }
+      ],
+      "cameras": [],
+      "animations": [],
+      "routes": [
+        {
+          "id": "route-entry-to-controls",
+          "name": "Open access side → controls",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              500,
+              515
+            ],
+            [
+              500,
+              445
+            ],
+            [
+              500,
+              345
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; verify with the actual player radius and scene geometry."
+        },
+        {
+          "id": "route-side-to-rear-console",
+          "name": "Open access side → rear console inspection",
+          "points": [
+            [
+              360,
+              515
+            ],
+            [
+              680,
+              515
+            ],
+            [
+              680,
+              220
+            ],
+            [
+              640,
+              220
+            ]
+          ],
+          "required": false,
+          "status": "open",
+          "sampleSpacing": 5,
+          "evidence": "",
+          "notes": "OPEN proposal; preserves a side approach to inspect/replace the complete unit."
+        }
+      ],
+      "checklist": [
+        {
+          "id": "function",
+          "label": "Functie, objecten en vaste grenzen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "walk",
+          "label": "Loopvlak, spawns en doorgangen",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "collision",
+          "label": "Collision-footprints en spelersradius",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "interaction",
+          "label": "Hotspots, approche en bereik",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "player",
+          "label": "Speler, voetanker en schaal",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "occlusion",
+          "label": "Zicht, depth en occlusie",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "composition",
+          "label": "Compositie en leesbaarheid",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "devices",
+          "label": "Apparaatdetails en toestandkoppeling",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "closeups",
+          "label": "Close-upcamera's en klikzones (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        },
+        {
+          "id": "animations",
+          "label": "Animatie-ankers, timing en triggers (of gemotiveerd N/A)",
+          "required": true,
+          "status": "open",
+          "evidence": "",
+          "notes": "Nog te meten / expliciet te bevestigen.",
+          "measuredBy": "",
+          "measuredAt": null
+        }
+      ],
+      "notes": "Pre-art 2D blockout only. Coordinates are relative placeholders, not measured pixels. This scene is one mutually exclusive computer state; the room furniture is shared. Collision is 2D proposal geometry. Occlusion requires manual review. No runtime apply or art approval.",
+      "source": null
+    }
+  ],
+  "measurement": {
+    "status": "open",
+    "contentHash": null,
+    "by": "",
+    "note": "",
+    "at": null
+  },
+  "validation": {
+    "status": "not_run",
+    "contentHash": null,
+    "report": null,
+    "at": null
+  },
+  "approval": {
+    "status": "pending",
+    "contentHash": null,
+    "measurementHash": null,
+    "by": "",
+    "note": "",
+    "at": null
+  },
+  "notes": "Generic MeasureFirst draft for design review only. 2D, unmeasured, unapproved. Four mutually exclusive room states cover IBM 5170, HP Z800, normal WINBOT and optional Nexuz AW3225QF. No source scene was imported or modified; no art generated; no game runtime apply."
+}

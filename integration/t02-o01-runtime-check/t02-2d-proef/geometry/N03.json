@@ -1,0 +1,651 @@
+{
+  "schema": 1,
+  "room_id": "N-03",
+  "basis": "Remeasured existing 720x540 runtime plate; background hash binds geometry to image.",
+  "background_sha256": "ae6b6c73cd6d29cbf699cb567fcc4ba324941429a591c7a1a1ea0ca6e0210671",
+  "coordinate_system": "720x540 top-left origin; anchor is soles/ground point; occlusion polygons are screen pixels, collision polygons are ground-plane footprints.",
+  "scene_fields": {
+    "walk_boundary": [
+      [
+        21,
+        539
+      ],
+      [
+        126,
+        443
+      ],
+      [
+        198,
+        380
+      ],
+      [
+        211,
+        373
+      ],
+      [
+        211,
+        315
+      ],
+      [
+        397,
+        315
+      ],
+      [
+        397,
+        373
+      ],
+      [
+        590,
+        379
+      ],
+      [
+        674,
+        463
+      ],
+      [
+        705,
+        539
+      ],
+      [
+        457,
+        539
+      ],
+      [
+        457,
+        585
+      ],
+      [
+        263,
+        585
+      ],
+      [
+        263,
+        539
+      ]
+    ],
+    "connections": {
+      "south": {
+        "door": "internal-15",
+        "target": "T-02",
+        "walkable": true
+      },
+      "north": {
+        "door": "internal-25",
+        "target": "S-04",
+        "walkable": true
+      },
+      "west": {
+        "door": "dock",
+        "target": "D-06",
+        "walkable": false
+      },
+      "east": {
+        "door": "eva_inner",
+        "target": "E-07",
+        "walkable": false
+      }
+    }
+  },
+  "objects": {
+    "door_n03": {
+      "visible_polygon": [],
+      "opening_polygon": [
+        [
+          263,
+          537
+        ],
+        [
+          457,
+          537
+        ],
+        [
+          457,
+          585
+        ],
+        [
+          263,
+          585
+        ]
+      ],
+      "collider_polygon": [
+        [
+          263,
+          537
+        ],
+        [
+          457,
+          537
+        ],
+        [
+          457,
+          549
+        ],
+        [
+          263,
+          549
+        ]
+      ],
+      "occlusion": {
+        "texture": "n03_connected.png",
+        "polygons": [],
+        "depth_segment": [
+          [
+            263,
+            543
+          ],
+          [
+            457,
+            543
+          ]
+        ],
+        "reason": "Shared south doorway lies behind the camera; y543 physical plane is outside the 540-high image. No invented visible foreground doorway."
+      },
+      "moving_leaf_occlusion": [],
+      "leaf_physics": {
+        "height": 8,
+        "width_inset": 1,
+        "motion_rounding": "nearest_pixel_matches_visible_leaf"
+      },
+      "safety_polygon": [
+        [
+          243,
+          472
+        ],
+        [
+          477,
+          472
+        ],
+        [
+          477,
+          585
+        ],
+        [
+          243,
+          585
+        ]
+      ],
+      "passage": {
+        "station_door_id": "internal-15",
+        "target_room": "T-02",
+        "direction": "south",
+        "exit_polygon": [
+          [
+            263,
+            555
+          ],
+          [
+            457,
+            555
+          ],
+          [
+            457,
+            577
+          ],
+          [
+            263,
+            577
+          ]
+        ],
+        "center_segment": [
+          [
+            272,
+            543
+          ],
+          [
+            448,
+            543
+          ]
+        ],
+        "arrival_segment": [
+          [
+            272,
+            494
+          ],
+          [
+            448,
+            494
+          ]
+        ],
+        "arrival_facing": 1,
+        "transition_requires_real_motion": true,
+        "mapping": "Preserve normalized lateral position between the source center segment and target arrival segment; no recentering."
+      }
+    },
+    "server_exit": {
+      "visible_polygon": [
+        [
+          196,
+          115
+        ],
+        [
+          408,
+          115
+        ],
+        [
+          408,
+          376
+        ],
+        [
+          196,
+          376
+        ]
+      ],
+      "opening_polygon": [
+        [
+          211,
+          141
+        ],
+        [
+          397,
+          141
+        ],
+        [
+          397,
+          367
+        ],
+        [
+          211,
+          367
+        ]
+      ],
+      "collider_polygon": [
+        [
+          211,
+          367
+        ],
+        [
+          397,
+          367
+        ],
+        [
+          397,
+          379
+        ],
+        [
+          211,
+          379
+        ]
+      ],
+      "occlusion": {
+        "texture": "n03_connected.png",
+        "polygons": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              211,
+              0
+            ],
+            [
+              211,
+              375
+            ],
+            [
+              0,
+              375
+            ]
+          ],
+          [
+            [
+              397,
+              0
+            ],
+            [
+              720,
+              0
+            ],
+            [
+              720,
+              375
+            ],
+            [
+              397,
+              375
+            ]
+          ],
+          [
+            [
+              211,
+              0
+            ],
+            [
+              397,
+              0
+            ],
+            [
+              397,
+              141
+            ],
+            [
+              211,
+              141
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            211,
+            375
+          ],
+          [
+            397,
+            375
+          ]
+        ]
+      },
+      "moving_leaf_occlusion": [
+        {
+          "file": "n03_server_left.png",
+          "polygon_local": [
+            [
+              0,
+              0
+            ],
+            [
+              95,
+              0
+            ],
+            [
+              95,
+              226
+            ],
+            [
+              0,
+              226
+            ]
+          ],
+          "closed_origin": [
+            211,
+            141
+          ],
+          "travel": [
+            -98,
+            0
+          ]
+        },
+        {
+          "file": "n03_server_right.png",
+          "polygon_local": [
+            [
+              0,
+              0
+            ],
+            [
+              91,
+              0
+            ],
+            [
+              91,
+              226
+            ],
+            [
+              0,
+              226
+            ]
+          ],
+          "closed_origin": [
+            306,
+            141
+          ],
+          "travel": [
+            98,
+            0
+          ]
+        }
+      ],
+      "geometry_note": "Existing closed, unconnected server door. No animation or new access added.",
+      "state": "connected",
+      "type": "sliding_work_door",
+      "portal_rect": [
+        211,
+        141,
+        186,
+        226
+      ],
+      "threshold": [
+        304,
+        373
+      ],
+      "width": 186,
+      "leaf_widths": [
+        95,
+        91
+      ],
+      "leaf_slide": 98,
+      "duration": 0.72,
+      "hold": 1.15,
+      "passable_fraction": 0.995,
+      "leaf_files": [
+        "n03_server_left.png",
+        "n03_server_right.png"
+      ],
+      "barrier_rect": [
+        211,
+        367,
+        186,
+        12
+      ],
+      "sensor_rect": [
+        193,
+        330,
+        222,
+        133
+      ],
+      "leaf_physics": {
+        "height": 8,
+        "width_inset": 1
+      },
+      "safety_polygon": [
+        [
+          193,
+          315
+        ],
+        [
+          415,
+          315
+        ],
+        [
+          415,
+          405
+        ],
+        [
+          193,
+          405
+        ]
+      ],
+      "passage": {
+        "station_door_id": "internal-25",
+        "target_room": "S-04",
+        "target_door": "door_n03",
+        "direction": "north",
+        "exit_polygon": [
+          [
+            211,
+            315
+          ],
+          [
+            397,
+            315
+          ],
+          [
+            397,
+            330
+          ],
+          [
+            211,
+            330
+          ]
+        ],
+        "center_segment": [
+          [
+            220,
+            373
+          ],
+          [
+            388,
+            373
+          ]
+        ],
+        "arrival_segment": [
+          [
+            220,
+            353
+          ],
+          [
+            388,
+            353
+          ]
+        ],
+        "arrival_facing": 0
+      }
+    },
+    "dock_exit": {
+      "visible_polygon": [
+        [
+          44,
+          126
+        ],
+        [
+          132,
+          145
+        ],
+        [
+          132,
+          424
+        ],
+        [
+          44,
+          464
+        ]
+      ],
+      "collider_polygon": [
+        [
+          43,
+          439
+        ],
+        [
+          131,
+          401
+        ],
+        [
+          145,
+          412
+        ],
+        [
+          57,
+          457
+        ]
+      ],
+      "occlusion": {
+        "texture": "n03_connected.png",
+        "polygons": [
+          [
+            [
+              44,
+              126
+            ],
+            [
+              132,
+              145
+            ],
+            [
+              132,
+              424
+            ],
+            [
+              44,
+              464
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            44,
+            464
+          ],
+          [
+            132,
+            424
+          ]
+        ],
+        "rule": "Layer depth is interpolated at actor foot x; exact background pixels clipped by JSON polygon. Front actor is not covered."
+      },
+      "moving_leaf_occlusion": []
+    },
+    "eva_exit": {
+      "visible_polygon": [
+        [
+          605,
+          143
+        ],
+        [
+          683,
+          127
+        ],
+        [
+          683,
+          465
+        ],
+        [
+          605,
+          426
+        ]
+      ],
+      "collider_polygon": [
+        [
+          594,
+          410
+        ],
+        [
+          681,
+          449
+        ],
+        [
+          693,
+          435
+        ],
+        [
+          608,
+          397
+        ]
+      ],
+      "occlusion": {
+        "texture": "n03_connected.png",
+        "polygons": [
+          [
+            [
+              605,
+              143
+            ],
+            [
+              683,
+              127
+            ],
+            [
+              683,
+              465
+            ],
+            [
+              605,
+              426
+            ]
+          ]
+        ],
+        "depth_segment": [
+          [
+            605,
+            426
+          ],
+          [
+            683,
+            465
+          ]
+        ],
+        "rule": "Layer depth is interpolated at actor foot x; exact background pixels clipped by JSON polygon. Front actor is not covered."
+      },
+      "moving_leaf_occlusion": []
+    }
+  }
+}

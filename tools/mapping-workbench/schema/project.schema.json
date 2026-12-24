@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://measurefirst.invalid/schema/project.schema.json",
+  "title": "MeasureFirst project",
+  "description": "Portable mapping proposals and provenance. JSON/schema validation is not art, runtime, gameplay, or approval evidence.",
+  "type": "object",
+  "required": ["format", "schemaVersion", "id", "name", "game", "adapter", "scenes"],
+  "properties": {
+    "format": {"const": "measurefirst.project"},
+    "schemaVersion": {"const": 1},
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9_.-]{1,80}$"},
+    "name": {"type": "string"},
+    "game": {"type": "string"},
+    "adapter": {"type": "string"},
+    "toolVersion": {"type": "string"},
+    "revision": {"type": "integer", "minimum": 0},
+    "createdAt": {"type": ["string", "null"]},
+    "updatedAt": {"type": ["string", "null"]},
+    "lastEditor": {"type": "string"},
+    "generationAdapter": {"type": ["object", "null"]},
+    "scenes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/scene"}},
+    "measurement": {"$ref": "#/$defs/measurement"},
+    "validation": {"$ref": "#/$defs/validation"},
+    "approval": {"$ref": "#/$defs/approval"},
+    "gate": {"type": "object", "description": "Server-derived display field; ignored on writes."}
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "point": {
+      "type": "array",
+      "prefixItems": [{"type": "number"}, {"type": "number"}],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "geometry": {
+      "oneOf": [
+        {"type": "object", "required": ["kind", "x", "y"], "properties": {"kind": {"const": "point"}, "x": {"type": "number"}, "y": {"type": "number"}}, "additionalProperties": true},
+        {"type": "object", "required": ["kind", "x", "y", "width", "height"], "properties": {"kind": {"const": "rect"}, "x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number"}, "height": {"type": "number"}}, "additionalProperties": true},
+        {"type": "object", "required": ["kind", "points"], "properties": {"kind": {"const": "polygon"}, "points": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/point"}}, "allowEmpty": {"type": "boolean"}}, "additionalProperties": true},
+        {"type": "object", "required": ["kind", "points"], "properties": {"kind": {"const": "segment"}, "points": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/point"}}, "allowEmpty": {"type": "boolean"}}, "additionalProperties": true},
+        {"type": "object", "required": ["kind", "points", "allowEmpty"], "properties": {"kind": {"const": "polygon"}, "points": {"type": "array", "maxItems": 0}, "allowEmpty": {"const": true}}, "additionalProperties": true}
+      ]
+    },
+    "layer": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "color": {"type": "string"}, "visible": {"type": "boolean"}, "locked": {"type": "boolean"}},
+      "additionalProperties": true
+    },
+    "checklist": {
+      "type": "object",
+      "required": ["id", "label", "status"],
+      "properties": {"id": {"type": "string"}, "label": {"type": "string"}, "required": {"type": "boolean"}, "status": {"enum": ["open", "done", "not_applicable"]}, "evidence": {"type": "string"}, "notes": {"type": "string"}, "measuredBy": {"type": "string"}, "measuredAt": {"type": ["string", "null"]}},
+      "additionalProperties": true
+    },
+    "element": {
+      "type": "object",
+      "required": ["id", "layer", "geometry"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "layer": {"type": "string"}, "geometry": {"$ref": "#/$defs/geometry"}, "verification": {"enum": ["open", "imported", "measured", "not_applicable"]}, "evidence": {"type": "string"}, "notes": {"type": "string"}, "required": {"type": "boolean"}, "visible": {"type": "boolean"}, "locked": {"type": "boolean"}, "sourcePath": {"type": ["string", "null"]}, "metadata": {"type": "object"}, "interaction": {"type": "object"}},
+      "additionalProperties": true
+    },
+    "part": {
+      "type": "object",
+      "required": ["id", "type", "geometry"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "type": {"type": "string"}, "geometry": {"$ref": "#/$defs/geometry"}, "verification": {"enum": ["open", "imported", "measured", "not_applicable"]}, "evidence": {"type": "string"}, "sourcePath": {"type": ["string", "null"]}},
+      "additionalProperties": true
+    },
+    "device": {
+      "type": "object",
+      "required": ["id", "name", "parts"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "kind": {"type": "string"}, "elementId": {"type": ["string", "null"]}, "objectKey": {"type": "string"}, "mappingStatus": {"enum": ["open", "done", "not_applicable"]}, "inventoryStatus": {"enum": ["open", "complete", "not_applicable"]}, "parts": {"type": "array", "items": {"$ref": "#/$defs/part"}}, "approach": {"anyOf": [{"$ref": "#/$defs/point"}, {"type": "null"}]}, "reach": {"type": ["number", "null"]}, "evidence": {"type": "string"}, "notes": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "camera": {
+      "type": "object",
+      "required": ["id", "deviceId", "position", "target", "zoom", "viewport", "clickZones", "status"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "deviceId": {"type": "string"}, "objectKey": {"type": "string"}, "stateBinding": {"type": "string"}, "position": {"$ref": "#/$defs/point"}, "target": {"$ref": "#/$defs/point"}, "zoom": {"type": "number", "exclusiveMinimum": 0}, "viewport": {"type": "array", "prefixItems": [{"type": "number", "exclusiveMinimum": 0}, {"type": "number", "exclusiveMinimum": 0}], "minItems": 2, "maxItems": 2}, "partIds": {"type": "array", "items": {"type": "string"}}, "clickZones": {"type": "array"}, "status": {"enum": ["open", "done", "not_applicable"]}, "evidence": {"type": "string"}, "notes": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "animation": {
+      "type": "object",
+      "required": ["id", "kind", "targetType", "targetId", "anchor", "trigger", "timing", "status"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "kind": {"type": "string"}, "targetType": {"enum": ["element", "device", "part"]}, "targetId": {"type": "string"}, "anchor": {"$ref": "#/$defs/geometry"}, "trigger": {"type": "string"}, "stateBinding": {"type": "string"}, "timing": {"type": "object"}, "status": {"enum": ["open", "reserved", "implemented", "not_applicable"]}, "evidence": {"type": "string"}, "notes": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "route": {
+      "type": "object",
+      "required": ["id", "points", "status"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "points": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/point"}}, "required": {"type": "boolean"}, "status": {"enum": ["open", "done", "not_applicable"]}, "sampleSpacing": {"type": "number", "exclusiveMinimum": 0}, "evidence": {"type": "string"}, "notes": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "scene": {
+      "type": "object",
+      "required": ["id", "canvas", "background", "player", "layers", "elements", "devices", "cameras", "animations", "routes", "checklist"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string"},
+        "canvas": {"type": "object", "required": ["width", "height"], "properties": {"width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}}, "additionalProperties": true},
+        "background": {"type": "object", "additionalProperties": true},
+        "player": {"type": "object", "required": ["radius", "spawn", "probe"], "properties": {"radius": {"type": "number", "exclusiveMinimum": 0}, "spawn": {"$ref": "#/$defs/point"}, "probe": {"$ref": "#/$defs/point"}}, "additionalProperties": true},
+        "layers": {"type": "array", "items": {"$ref": "#/$defs/layer"}},
+        "elements": {"type": "array", "items": {"$ref": "#/$defs/element"}},
+        "devices": {"type": "array", "items": {"$ref": "#/$defs/device"}},
+        "cameras": {"type": "array", "items": {"$ref": "#/$defs/camera"}},
+        "animations": {"type": "array", "items": {"$ref": "#/$defs/animation"}},
+        "routes": {"type": "array", "items": {"$ref": "#/$defs/route"}},
+        "checklist": {"type": "array", "items": {"$ref": "#/$defs/checklist"}},
+        "source": {"type": ["object", "null"]},
+        "notes": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "measurement": {
+      "type": "object",
+      "properties": {"status": {"enum": ["open", "registered"]}, "contentHash": {"type": ["string", "null"]}, "by": {"type": "string"}, "note": {"type": "string"}, "at": {"type": ["string", "null"]}},
+      "additionalProperties": true
+    },
+    "validation": {
+      "type": "object",
+      "properties": {"status": {"enum": ["not_run", "passed", "failed"]}, "contentHash": {"type": ["string", "null"]}, "report": {"type": ["object", "null"]}, "at": {"type": ["string", "null"]}},
+      "additionalProperties": true
+    },
+    "approval": {
+      "type": "object",
+      "properties": {"status": {"enum": ["pending", "approved", "rejected"]}, "contentHash": {"type": ["string", "null"]}, "measurementHash": {"type": ["string", "null"]}, "by": {"type": "string"}, "note": {"type": "string"}, "at": {"type": ["string", "null"]}},
+      "additionalProperties": true
+    }
+  }
+}

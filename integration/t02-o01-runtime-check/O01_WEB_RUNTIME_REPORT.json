@@ -1,0 +1,658 @@
+{
+  "passed": true,
+  "count": 49,
+  "passed_count": 49,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "actual_Godot_WebGL_menu_loaded",
+      "passed": true,
+      "detail": {
+        "capacity": 1,
+        "coolant": 1,
+        "door_fraction": 0,
+        "door_gate_collision_enabled": true,
+        "door_leaf_offset": 0,
+        "door_passable": false,
+        "door_wanted": false,
+        "doors": {
+          "internal-15": {
+            "fraction": 0,
+            "gate_enabled": true,
+            "passable": false
+          }
+        },
+        "eva_safety": {
+          "bus": true,
+          "cover": false,
+          "inner": true,
+          "outer": false,
+          "pressure": 101,
+          "repaired": false,
+          "suit": false,
+          "target": 101,
+          "test": false,
+          "tether": false
+        },
+        "fps": 1,
+        "game_time": 0,
+        "heat": 24,
+        "jobs": {
+          "earth_clearance": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "kestrel_call": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "OFFERED"
+          },
+          "kestrel_certificate": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "liability_records": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "mira_missing": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "mira_reply": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "priority_window": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "private_channel": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "relay17_exchange": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "relay_backup": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "s12_catalog": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "LOCKED"
+          },
+          "store_forward": {
+            "generation": 0,
+            "paid": false,
+            "progress": 0,
+            "state": "OFFERED"
+          }
+        },
+        "json_layout": true,
+        "last_crossing": {},
+        "local_power": true,
+        "local_screen_power": true,
+        "mode": "menu",
+        "model_context": "technique",
+        "moving": false,
+        "occlusion_layers": [
+          {
+            "actor_behind": false,
+            "id": "door_n03",
+            "polygon_count": 3,
+            "z": 374
+          },
+          {
+            "actor_behind": false,
+            "id": "cooler_te01",
+            "polygon_count": 4,
+            "z": 441
+          },
+          {
+            "actor_behind": false,
+            "id": "orison_te02",
+            "polygon_count": 5,
+            "z": 420
+          }
+        ],
+        "pilot": "T02 actual Godot 2D",
+        "pos": [
+          350,
+          494
+        ],
+        "restored": false,
+        "room_id": "T-02",
+        "room_scene": "T02-painted-v2",
+        "routes": {
+          "A": {
+            "destination": "",
+            "source": ""
+          },
+          "B": {
+            "destination": "",
+            "source": ""
+          }
+        },
+        "scene": "T02-painted-v2",
+        "source_frames": 36,
+        "sprite_frame": [
+          0,
+          0
+        ],
+        "stock": {
+          "coolant": 1,
+          "fuse": 2,
+          "mre": 4,
+          "server": 0
+        },
+        "threshold_crossed": false,
+        "tokens": 120,
+        "transitions": 0,
+        "ui_buttons": [
+          {
+            "disabled": false,
+            "rect": [
+              66,
+              227,
+              588,
+              32
+            ],
+            "text": "VERDER IN T-02"
+          },
+          {
+            "disabled": false,
+            "rect": [
+              66,
+              268,
+              588,
+              32
+            ],
+            "text": "PROEF OPSLAAN"
+          },
+          {
+            "disabled": false,
+            "rect": [
+              66,
+              309,
+              588,
+              32
+            ],
+            "text": "PROEF LADEN"
+          },
+          {
+            "disabled": false,
+            "rect": [
+              66,
+              350,
+              588,
+              32
+            ],
+            "text": "NIEUWE PROEF — aparte opslag"
+          },
+          {
+            "disabled": false,
+            "rect": [
+              66,
+              391,
+              588,
+              32
+            ],
+            "text": "QA ONLY — DIRECT O-01 ROOM TEST"
+          }
+        ],
+        "viewport": [
+          720,
+          540
+        ]
+      }
+    },
+    {
+      "name": "QA_only_O01_entry_is_visible_in_menu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "direct_QA_entry_not_a_player_route",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "QA_spawn_position_is_candidate_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "remote_E_and_F2_do_not_open_O01_panel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_IBM_bay_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          360,
+          515
+        ],
+        "after": [
+          466.166168212891,
+          515
+        ]
+      }
+    },
+    {
+      "name": "walk_IBM_bay_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          466.166168212891,
+          515
+        ],
+        "after": [
+          466.166168212891,
+          269.074737548828
+        ]
+      }
+    },
+    {
+      "name": "near_computer-bay_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          435.832977294922,
+          269.075958251953
+        ],
+        "nearest": "computer-bay"
+      }
+    },
+    {
+      "name": "IBM_stand_is_geometry_fitted",
+      "passed": true,
+      "detail": {
+        "pos": [
+          435.832977294922,
+          269.075958251953
+        ],
+        "nearest": "computer-bay"
+      }
+    },
+    {
+      "name": "IBM_local_power_on",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "IBM_local_self_test",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "IBM_power_down_clears_diagnostic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "IBM_to_HP_one_step",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_HP_bay_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          435.832977294922,
+          269.075958251953
+        ],
+        "after": [
+          554.999694824219,
+          269.075958251953
+        ]
+      }
+    },
+    {
+      "name": "walk_HP_bay_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          554.999694824219,
+          269.075958251953
+        ],
+        "after": [
+          554.999694824219,
+          375.242126464844
+        ]
+      }
+    },
+    {
+      "name": "near_computer-bay_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          554.999694824219,
+          375.242126464844
+        ],
+        "nearest": "computer-bay"
+      }
+    },
+    {
+      "name": "HP_stand_is_geometry_fitted",
+      "passed": true,
+      "detail": {
+        "pos": [
+          554.999694824219,
+          375.242126464844
+        ],
+        "nearest": "computer-bay"
+      }
+    },
+    {
+      "name": "HP_to_WINBOT_one_step",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "AW3225QF_is_optional_WINBOT_display",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "standard_display_restored_without_new_unit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "WINBOT_local_self_test_and_one_active_unit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_primary_monitor_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          554.999694824219,
+          375.242126464844
+        ],
+        "after": [
+          418.499755859375,
+          375.242126464844
+        ]
+      }
+    },
+    {
+      "name": "walk_primary_monitor_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          411.999786376953,
+          375.242126464844
+        ],
+        "after": [
+          411.999786376953,
+          269.074737548828
+        ]
+      }
+    },
+    {
+      "name": "near_primary_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          424.999725341797,
+          269.075958251953
+        ],
+        "nearest": "primary"
+      }
+    },
+    {
+      "name": "primary_monitor_panel_opened_by_E",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_life_support_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          424.999725341797,
+          269.075958251953
+        ],
+        "after": [
+          139.000244140625,
+          269.075988769531
+        ]
+      }
+    },
+    {
+      "name": "walk_life_support_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          139.075988769531,
+          269.076080322266
+        ],
+        "after": [
+          139.075988769531,
+          305.909240722656
+        ]
+      }
+    },
+    {
+      "name": "near_life-support_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          139.075988769531,
+          310.242553710938
+        ],
+        "nearest": "life-support"
+      }
+    },
+    {
+      "name": "life_support_panel_opened_by_E",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_route_screen_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          139.075988769531,
+          310.242553710938
+        ],
+        "after": [
+          299.409393310547,
+          310.242553710938
+        ]
+      }
+    },
+    {
+      "name": "walk_route_screen_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          299.409393310547,
+          310.242553710938
+        ],
+        "after": [
+          299.409393310547,
+          269.000640869141
+        ]
+      }
+    },
+    {
+      "name": "near_route-screen_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          277.742828369141,
+          269.075958251953
+        ],
+        "nearest": "route-screen"
+      }
+    },
+    {
+      "name": "route_screen_action_is_local_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_control_rail_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          277.742828369141,
+          269.075958251953
+        ],
+        "after": [
+          357.909118652344,
+          269.075958251953
+        ]
+      }
+    },
+    {
+      "name": "walk_control_rail_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          357.909118652344,
+          269.075958251953
+        ],
+        "after": [
+          357.909118652344,
+          290.742523193359
+        ]
+      }
+    },
+    {
+      "name": "near_control-rail_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          355.370788574219,
+          275.79345703125
+        ],
+        "nearest": "control-rail"
+      }
+    },
+    {
+      "name": "control_rail_is_local_proposal_only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "walk_comms_x",
+      "passed": true,
+      "detail": {
+        "before": [
+          355.370788574219,
+          275.79345703125
+        ],
+        "after": [
+          509.203399658203,
+          275.79345703125
+        ]
+      }
+    },
+    {
+      "name": "walk_comms_y",
+      "passed": true,
+      "detail": {
+        "before": [
+          509.203399658203,
+          275.79345703125
+        ],
+        "after": [
+          509.203399658203,
+          269.000640869141
+        ]
+      }
+    },
+    {
+      "name": "near_comms_is_selected",
+      "passed": true,
+      "detail": {
+        "pos": [
+          481.036865234375,
+          269.075958251953
+        ],
+        "nearest": "comms"
+      }
+    },
+    {
+      "name": "comms_receipt_is_local_and_not_sent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "schema3_O01_save_reports_success",
+      "passed": true,
+      "detail": "Proef opgeslagen in geïsoleerde v4-opslag."
+    },
+    {
+      "name": "fresh_game_starts_in_existing_main_room",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "schema3_load_restores_O01_view_and_position",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "schema3_load_restores_local_computer_and_global_model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "load_keeps_QA_only_entry_boundary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "QA_exit_is_direct_and_original_T02_active",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_page_or_runtime_script_errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "QA_return_reaches_original_T02_main_menu",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "page_errors": [],
+  "base_url": "http://127.0.0.1:8098/",
+  "browser": "@sparticuz/chromium with Playwright keyboard and mouse input, software WebGL",
+  "save_storage": "fresh ephemeral browser context; no pre-existing user profile or production save base",
+  "scope": "Godot Web runtime, real keyboard/mouse only; no teleport, direct state injection, grants, pathfinding, or door-route changes. Relative-unit QA spawn/reach, physical fit, art approval, and native performance remain NOT_APPROVED/NOT_EVALUATED."
+}

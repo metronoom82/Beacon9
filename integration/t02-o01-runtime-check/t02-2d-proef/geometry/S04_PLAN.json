@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "status": "LAYOUT_LOCKED_BEFORE_ART",
+  "resolution": [
+    720,
+    540
+  ],
+  "room_id": "S-04",
+  "source": "spelbasis/volledige_game/compact_world.gd: rooms[3] 4.8x6.4x2.78; servers() four SV-01 racks with eight SV-02 modules each, SV-03 patchbay, local monitor, SV-04 desktop tester.",
+  "coordinate_system": "Top-left 720x540; y down. Boxes [x,y,width,height]. Art is fitted to these boxes, not boxes fitted silently to art.",
+  "north_door": {
+    "station_door_id": "internal-35",
+    "target": "R-05",
+    "state": "closed_unconnected",
+    "portal_rect": [
+      270,
+      145,
+      180,
+      222
+    ],
+    "frame_rect": [
+      252,
+      110,
+      210,
+      265
+    ],
+    "construction": "Exact reused T02 frame/throat and approved leaves, translated +54px. R05 plaque placed deterministically."
+  },
+  "south_door": {
+    "station_door_id": "internal-25",
+    "target": "N-03",
+    "threshold": [
+      360,
+      543
+    ],
+    "width": 194,
+    "portal_rect": [
+      263,
+      537,
+      194,
+      26
+    ]
+  },
+  "objects": [
+    {
+      "id": "server_terminal",
+      "kind": "terminal",
+      "box": [
+        172,
+        235,
+        94,
+        106
+      ],
+      "approach": [
+        260,
+        400
+      ],
+      "reach": 70
+    },
+    {
+      "id": "patchbay",
+      "kind": "patch",
+      "box": [
+        32,
+        185,
+        132,
+        217
+      ],
+      "approach": [
+        192,
+        438
+      ],
+      "reach": 65
+    },
+    {
+      "id": "rack_01",
+      "kind": "rack_install",
+      "box": [
+        480,
+        125,
+        66,
+        260
+      ],
+      "approach": [
+        453,
+        406
+      ],
+      "reach": 65
+    },
+    {
+      "id": "rack_02",
+      "kind": "rack",
+      "box": [
+        522,
+        130,
+        69,
+        283
+      ]
+    },
+    {
+      "id": "rack_03",
+      "kind": "rack_repair",
+      "box": [
+        565,
+        135,
+        77,
+        317
+      ],
+      "approach": [
+        523,
+        472
+      ],
+      "reach": 65
+    },
+    {
+      "id": "rack_04",
+      "kind": "rack",
+      "box": [
+        614,
+        140,
+        98,
+        355
+      ]
+    }
+  ],
+  "central_walk_lane": [
+    200,
+    375,
+    270,
+    165
+  ],
+  "player": {
+    "source": "unchanged original full-resolution atlas",
+    "scale_curve": "unchanged 1.704..2.968 with .5 atlas multiplier"
+  },
+  "asset_policy": "Background generated without equipment. Each equipment cutout fitted losslessly into planned canvas box with nearest-neighbor; exact planned doors composited from retained T02 assets. Alpha foregrounds and JSON occlusion generated from those same placed objects. No AI redraw of the character.",
+  "connections": {
+    "south": {
+      "door": "internal-25",
+      "target": "N-03",
+      "walkable": true
+    },
+    "north": {
+      "door": "internal-35",
+      "target": "R-05",
+      "walkable": false
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/relay_model.gd",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/virtual_shell.gd",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/content.gd",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/content/campaign.json",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/art/terminal.ttf",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/scripts/save_store.gd",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/session_store.gd",
+      "source_and_copy_match_baseline": true
+    },
+    {
+      "source": "build/beacon9-machine-controls/project/session_policy.gd",
+      "source_and_copy_match_baseline": true
+    }
+  ],
+  "note": "Reused original-source and copy hashes checked; not a full-project certification"
+}
