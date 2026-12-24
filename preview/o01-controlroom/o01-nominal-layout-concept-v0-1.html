@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10191c">
+  <title>O-01 — nominale layoutstudie v0.1</title>
+  <style>
+    :root { color-scheme:dark; --bg:#10191c; --panel:#172226; --line:#34484c; --text:#e5e8dc; --muted:#a4afa8; --cyan:#8dd3e1; --mint:#8fd7c7; --amber:#e2bf73; --pink:#dc9adf; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 18% -12%,#283a40 0,transparent 45%),var(--bg); color:var(--text); font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .shell { max-width:1500px; margin:0 auto; padding:18px clamp(12px,2vw,28px) 32px; }
+    header { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+    .eyebrow { margin:0 0 5px; color:#8fa79d; font:700 9px var(--mono); letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(24px,3.6vw,38px); line-height:1.05; font-weight:600; letter-spacing:-.025em; }
+    .back-link { display:inline-flex; align-items:center; min-height:38px; padding:0 12px; border:1px solid #52645e; color:var(--mint); text-decoration:none; font:700 9px var(--mono); letter-spacing:.08em; white-space:nowrap; }
+    .back-link:hover,.back-link:focus-visible { border-color:var(--mint); background:#8fd7c714; outline:none; }
+    .status { display:inline-flex; align-items:center; gap:7px; margin-top:10px; padding:5px 8px; border:1px solid #806c42; color:#f0d99b; background:#302819; font:700 9px var(--mono); letter-spacing:.08em; }
+    .status::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--amber); }
+    .notice { margin:14px 0; padding:12px 14px; border:1px solid #75613c; background:#2b2519a8; color:#ddcea4; }
+    .notice strong { color:#f1dfae; }
+    .layout { display:grid; grid-template-columns:minmax(520px,1.15fr) minmax(330px,.85fr); gap:14px; align-items:start; }
+    .panel { min-width:0; border:1px solid var(--line); background:linear-gradient(148deg,#1a282c,#121b1e 82%); box-shadow:0 12px 34px #0002; }
+    .panel-head { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; border-bottom:1px solid #ffffff14; }
+    h2 { margin:0; color:var(--text); font-size:13px; font-weight:650; }
+    .micro { color:var(--muted); font:10px var(--mono); }
+    .drawing-wrap { overflow:auto; padding:10px; background:#0a1113; }
+    svg { display:block; width:100%; min-width:620px; height:auto; }
+    svg text { font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    .room-wall { fill:#142126; stroke:var(--cyan); stroke-width:3; }
+    .room-wall-strong { stroke:var(--cyan); stroke-width:3; }
+    .door-symbol { stroke:var(--amber); stroke-width:4; stroke-dasharray:9 6; }
+    .dimension { stroke:#b5c5c0; stroke-width:1.4; fill:none; marker-start:url(#arrow); marker-end:url(#arrow); }
+    .dimension-tick { stroke:#b5c5c0; stroke-width:1.2; }
+    .route { stroke:var(--mint); stroke-width:2; stroke-dasharray:7 7; fill:none; marker-end:url(#mintArrow); opacity:.9; }
+    .assumption-box { fill:#e2bf7314; stroke:var(--amber); stroke-width:2; stroke-dasharray:8 6; }
+    .assumption-line { stroke:var(--amber); stroke-width:1.8; stroke-dasharray:7 5; fill:none; }
+    .screen-marker { fill:#182e32; stroke:var(--mint); stroke-width:1.6; }
+    .screen-primary { fill:#342f20; stroke:var(--amber); stroke-width:2; }
+    .chair-zone { fill:#8fd7c70a; stroke:var(--mint); stroke-width:1.6; stroke-dasharray:6 5; }
+    .chair-mark { fill:#8fd7c731; stroke:var(--mint); stroke-width:2; }
+    .unknown-mark { fill:#dc9adf0d; stroke:var(--pink); stroke-width:1.6; stroke-dasharray:3 5; }
+    .screen-interactive { cursor:grab; touch-action:none; }
+    .screen-static { pointer-events:none; }
+    .screen-interactive:active,#conceptConsole:active { cursor:grabbing; }
+    .rotation-stem { stroke:var(--amber); stroke-width:1.5; stroke-dasharray:3 3; pointer-events:none; }
+    .rotation-hit-area { fill:transparent; cursor:crosshair; pointer-events:all; }
+    .rotation-handle { fill:var(--amber); stroke:#10191c; stroke-width:1.5; cursor:crosshair; pointer-events:none; }
+    #conceptConsole { cursor:grab; touch-action:none; }
+    .console-resize-handle { fill:var(--mint); stroke:#10191c; stroke-width:2; cursor:ew-resize; touch-action:none; }
+    .console-resize-handle[data-console-resize="crossbarDepth"],.console-resize-handle[data-console-resize="returnDepth"] { cursor:ns-resize; }
+    .console-resize-handle:hover,.console-resize-handle:focus-visible { fill:#d1fff2; stroke:#fff; stroke-width:3; outline:none; }
+    .apply-console { width:100%; margin-top:8px; }
+    .json-export-panel { margin-top:10px; padding:10px; border:1px solid #4d645d; background:#0b1416; }
+    #jsonExportText { display:block; width:100%; min-height:220px; max-height:42vh; margin:8px 0; padding:8px; resize:vertical; border:1px solid #43565a; background:#081012; color:#d7e4dc; font:10px/1.4 var(--mono); white-space:pre; overflow:auto; }
+    .download-link { display:inline-flex; align-items:center; justify-content:center; min-height:34px; padding:6px 9px; border:1px solid #4d645d; background:#172522; color:var(--mint); font:700 9px var(--mono); letter-spacing:.04em; text-decoration:none; }
+    .download-link:hover,.download-link:focus-visible { border-color:var(--mint); background:#203a35; outline:2px solid transparent; }
+    .source-text { fill:#c4e8ec; font-size:13px; }
+    .assumption-text { fill:#f1d99b; font-size:12px; }
+    .label-text { fill:#e5e8dc; font-size:12px; }
+    .small-text { fill:#a9b4ad; font-size:11px; }
+    .tiny-text { fill:#bbc5bd; font-size:10px; }
+    .side { display:grid; gap:10px; }
+    .card { padding:12px; border:1px solid #ffffff16; background:#0f181b80; }
+    .control-buttons { display:flex; flex-wrap:wrap; gap:7px; margin:8px 0; }
+    button { min-height:34px; padding:6px 9px; border:1px solid #4d645d; background:#172522; color:var(--mint); font:700 9px var(--mono); letter-spacing:.04em; cursor:pointer; }
+    button:hover,button:focus-visible { border-color:var(--mint); background:#203a35; outline:2px solid transparent; }
+    button.secondary { color:#e2c58e; border-color:#725c42; background:#292419; }
+    fieldset { min-width:0; margin:9px 0 0; padding:8px; border:1px solid #ffffff1a; }
+    legend { padding:0 5px; color:#c7d4cb; font:700 9px var(--mono); letter-spacing:.04em; }
+    .control-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+    .control-grid label { display:grid; gap:4px; min-width:0; color:#aebbb4; font:700 8px var(--mono); letter-spacing:.04em; }
+    .control-grid input { width:100%; min-height:32px; padding:5px 7px; border:1px solid #43565a; border-radius:0; background:#10191c; color:var(--text); font:12px var(--mono); }
+    .control-grid input:focus-visible { outline:2px solid var(--mint); outline-offset:1px; }
+    #editStatus { min-height:32px; padding-top:7px; color:#a8deca; font-size:10px; }
+    h3 { margin:0 0 7px; color:var(--mint); font:700 9px var(--mono); letter-spacing:.09em; text-transform:uppercase; }
+    p { margin:5px 0; color:#c7cec5; font-size:12px; }
+    ul { margin:6px 0 0; padding-left:18px; color:#c7cec5; font-size:11px; }
+    li+li { margin-top:5px; }
+    .metric { color:#f1e5c5; font:12px var(--mono); overflow-wrap:anywhere; }
+    .assumption-list li::marker { color:var(--amber); }
+    .open-list li::marker { color:var(--pink); }
+    .legend { display:grid; gap:6px; margin-top:8px; color:#bdc7be; font-size:10px; }
+    .legend span { display:flex; align-items:center; gap:8px; }
+    .legend i { display:inline-block; width:24px; height:0; border-top:2px solid var(--cyan); }
+    .legend i.assumed { border-top:2px dashed var(--amber); }
+    .legend i.unknown { border-top:2px dotted var(--pink); }
+    .legend i.route-line { border-top:2px dashed var(--mint); }
+    .foot { margin:12px 0 0; color:#8e9b94; font-size:10px; }
+    @media (max-width:980px) { .layout { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .shell { padding:12px 10px 24px; } header { flex-direction:column; } .back-link { white-space:normal; } .layout { grid-template-columns:minmax(0,1fr); } .drawing-wrap { padding:6px; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">BEACON 9 · O-01 · APARTE STUDIE</p>
+        <h1>Nominale layoutconcept</h1>
+        <span id="layoutStatus" class="status">CONCEPT · NIET GOEDGEKEURD · LOKAAL AANPASBAAR</span>
+      </div>
+      <a id="returnToSelectedArt" class="back-link" href="selected-art-preview.html">← TERUG NAAR INTERACTIEVE PREVIEW</a>
+    </header>
+
+    <p class="notice"><strong>Bron versus voorstel:</strong> alleen de buitencontour en rasterkalibratie komen uit de nominale plattegrond. Console, stoel, schermmarkers en looplijn zijn expliciete ontwerp-aannames voor bespreking—geen as-built-meting, fysieke fitcheck, goedgekeurde ergonomie of cameracalibratie. De bestaande art, 2D-blockout en runtime zijn niet aangepast.</p>
+
+    <section class="layout">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>O-01 · top-down concept</h2>
+          <span class="micro">schematisch · X rechts · Z omlaag</span>
+        </div>
+        <div class="drawing-wrap">
+          <svg id="layoutSvg" viewBox="0 0 940 850" role="img" aria-labelledby="drawingTitle drawingDesc">
+            <title id="drawingTitle">Nominale O-01-contour met afzonderlijk gemarkeerde layoutaannames</title>
+            <desc id="drawingDesc">Een nominale kamercontour van 5,1954 bij 6 meter uit de plattegrond; de U-vormige console met dwarsdeel en twee naar de operator gerichte zijarmen, vier displayfuncties, toetsenbord, stoelzone en toegangslijn zijn gestippelde ontwerp-aannames.</desc>
+            <defs>
+              <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0,0 L7,3.5 L0,7" fill="none" stroke="#b5c5c0" stroke-width="1.2"/></marker>
+              <marker id="mintArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8fd7c7"/></marker>
+            </defs>
+            <!-- Scale is 100 SVG units per nominal plan metre. -->
+            <g id="nominalRoom" data-source="plattegrond-v0.7.2.png" data-source-sha256="60f6d7e14156bafe700037d54de9fe3c53dbe4ff63bfce9bea529384215c92aa" data-source-width-px="1875" data-source-height-px="1545" data-width-mm="5195.402" data-depth-mm="6000" data-status="nominal-raster-not-site-survey">
+              <line class="dimension-tick" x1="120" y1="122" x2="120" y2="148"/>
+              <line class="dimension-tick" x1="639.54" y1="122" x2="639.54" y2="148"/>
+              <line class="dimension" x1="126" y1="128" x2="633.5" y2="128"/>
+              <text class="source-text" x="379.77" y="112" text-anchor="middle">5,1954 m · nominale rasterbreedte</text>
+              <line class="dimension-tick" x1="92" y1="150" x2="120" y2="150"/>
+              <line class="dimension-tick" x1="92" y1="750" x2="120" y2="750"/>
+              <line class="dimension" x1="100" y1="156" x2="100" y2="744"/>
+              <text class="source-text" x="82" y="450" text-anchor="middle" transform="rotate(-90 82 450)">6,000 m · nominale rasterdiepte</text>
+              <path class="room-wall" d="M120 150 H304.77 M454.77 150 H639.54 V750 H120 V150"/>
+              <line class="door-symbol" x1="304.77" y1="150" x2="454.77" y2="150"/>
+              <text class="source-text" x="379.77" y="174" text-anchor="middle">T-02-aansluitzijde volgens bronplan</text>
+              <text class="small-text" x="379.77" y="190" text-anchor="middle">1,50 m nominale deursymboolbreedte · vrije opening onbekend</text>
+            </g>
+
+            <g id="assumedApproach" data-design-assumption="proposed-route-centerline-only" aria-label="Aangenomen toegangslijn zonder gevalideerde vrije breedte">
+              <path class="route" d="M379.77 205 L379.77 526"/>
+              <text class="small-text" x="391" y="330">voorgestelde toegangslijn</text>
+              <text class="tiny-text" x="391" y="344">geen vrije breedte gevalideerd</text>
+            </g>
+
+            <g id="conceptConsole" data-design-role="provisional-u-console" transform="translate(174.77 630)" aria-label="Aangenomen console in U-vorm, open naar de operator; sleep om te verplaatsen">
+              <path id="consoleFootprint" class="assumption-box" d="M0 -120 H87.78 V0 H322.22 V-120 H410 V120 H0 Z"/>
+              <text id="consoleLabel" class="assumption-text" x="10" y="17">CONSOLE U · 4,10 × 1,20 m</text>
+              <rect id="keyboardMarker" class="unknown-mark" x="177.5" y="8" width="55" height="24" rx="3"/>
+              <text id="keyboardLabel" class="tiny-text" x="205" y="24" text-anchor="middle">KBD / TBD</text>
+            </g>
+            <g id="consoleResizeHandles" data-design-role="console-resize-handles" transform="translate(174.77 630)" aria-label="Sleep de gekleurde handgrepen om de U-console te vervormen">
+              <circle class="console-resize-handle" data-console-resize="crossbarWidth" cx="410" cy="-60" r="8" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="0.8" aria-valuemax="4.65" aria-valuenow="4.1" aria-label="Breedte dwarsdeel aanpassen"><title>Breedte dwarsdeel — sleep horizontaal of gebruik links/rechts</title></circle>
+              <circle class="console-resize-handle" data-console-resize="crossbarDepth" cx="205" cy="120" r="8" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="0.55" aria-valuemax="5.8" aria-valuenow="1.2" aria-label="Diepte dwarsdeel aanpassen"><title>Diepte dwarsdeel — sleep verticaal of gebruik omhoog/omlaag</title></circle>
+              <circle class="console-resize-handle" data-console-resize="returnWidth" data-side="left" cx="87.78" cy="-60" r="8" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="0.2" aria-valuemax="2.05" aria-valuenow="0.8778" aria-label="Breedte linker zijarm aanpassen"><title>Breedte linker zijarm — sleep horizontaal of gebruik links/rechts</title></circle>
+              <circle class="console-resize-handle" data-console-resize="returnWidth" data-side="right" cx="322.22" cy="-60" r="8" tabindex="0" role="slider" aria-orientation="horizontal" aria-valuemin="0.2" aria-valuemax="2.05" aria-valuenow="0.8778" aria-label="Breedte rechter zijarm aanpassen"><title>Breedte rechter zijarm — sleep horizontaal of gebruik links/rechts</title></circle>
+              <circle class="console-resize-handle" data-console-resize="returnDepth" cx="43.89" cy="-120" r="8" tabindex="0" role="slider" aria-orientation="vertical" aria-valuemin="0.2" aria-valuemax="4.8" aria-valuenow="1.2" aria-label="Uitloop zijarmen naar operator aanpassen"><title>Uitloop zijarmen — sleep verticaal of gebruik omhoog/omlaag</title></circle>
+            </g>
+
+            <g id="screen-life" data-screen-id="life" class="screen-interactive" transform="translate(239.05 587.8) rotate(90)" role="group" aria-label="Life-support marker; sleep om te verplaatsen, draaihendel of invoer om te roteren">
+              <line class="rotation-stem" x1="0" y1="-13" x2="0" y2="-24"/>
+              <circle class="rotation-hit-area" cx="0" cy="-24" r="18" aria-label="Draai Life-support"/>
+              <circle class="rotation-handle" cx="0" cy="-24" r="4" aria-hidden="true"/>
+              <rect class="screen-marker" x="-25" y="-12.5" width="50" height="25" rx="3"/>
+              <text class="tiny-text" x="0" y="3" text-anchor="middle" pointer-events="none">LIFE</text>
+            </g>
+            <g id="screen-route" class="screen-static" transform="translate(340 695)" aria-label="Route display marker">
+              <rect class="screen-marker" x="-25" y="-12.5" width="50" height="25" rx="3"/>
+              <text class="tiny-text" x="0" y="3" text-anchor="middle" pointer-events="none">ROUTE</text>
+            </g>
+            <g id="screen-primary" class="screen-static" transform="translate(410 695)" aria-label="Primary display marker">
+              <rect class="screen-primary" x="-25" y="-14.5" width="50" height="29" rx="3"/>
+              <text class="tiny-text" x="0" y="3" text-anchor="middle" pointer-events="none">PRIMARY</text>
+            </g>
+            <g id="screen-comms" data-screen-id="comms" class="screen-interactive" transform="translate(521.4 586.09) rotate(-90)" role="group" aria-label="Communications marker; sleep om te verplaatsen, draaihendel of invoer om te roteren">
+              <line class="rotation-stem" x1="0" y1="-13" x2="0" y2="-24"/>
+              <circle class="rotation-hit-area" cx="0" cy="-24" r="18" aria-label="Draai Comms"/>
+              <circle class="rotation-handle" cx="0" cy="-24" r="4" aria-hidden="true"/>
+              <rect class="screen-marker" x="-25" y="-12.5" width="50" height="25" rx="3"/>
+              <text class="tiny-text" x="0" y="3" text-anchor="middle" pointer-events="none">COMMS</text>
+            </g>
+
+            <g id="assumedOperator" data-design-assumption="chair-centerline-aligned-to-primary-display" aria-label="Aangenomen operatorzone, geen fysieke stoel- of camerapositie">
+              <circle class="chair-zone" cx="379.77" cy="575" r="55"/>
+              <circle class="chair-mark" cx="379.77" cy="575" r="20"/>
+              <text class="assumption-text" x="379.77" y="569" text-anchor="middle">OPERATOR</text>
+              <text class="tiny-text" x="379.77" y="584" text-anchor="middle">zone aanname</text>
+              <path class="assumption-line" d="M379.77 594 L379.77 630" marker-end="url(#arrow)"/>
+              <text class="tiny-text" x="399" y="612">aangenomen kijkas</text>
+            </g>
+
+            <g id="unplacedSystems" data-status="not-located">
+              <rect class="unknown-mark" x="675" y="236" width="238" height="142" rx="4"/>
+              <text class="label-text" x="692" y="261">NIET GEPLAATST / OPEN</text>
+              <text class="small-text" x="692" y="285">• Eén actieve computer tegelijk;</text>
+              <text class="small-text" x="703" y="301">model, bay en serviceclearance TBD.</text>
+              <text class="small-text" x="692" y="325">• OP-03 is apart hardware;</text>
+              <text class="small-text" x="703" y="341">envelope en positie TBD.</text>
+              <text class="small-text" x="692" y="365">Geen kast of extra tafel ingetekend.</text>
+            </g>
+
+            <g id="legend" aria-label="Legenda">
+              <line class="room-wall-strong" x1="675" y1="428" x2="711" y2="428"/>
+              <text class="small-text" x="721" y="432">bronplan-contour (nominaal)</text>
+              <line class="assumption-line" x1="675" y1="453" x2="711" y2="453"/>
+              <text class="small-text" x="721" y="457">ontwerpaanname (gestippeld)</text>
+              <line class="unknown-mark" x1="675" y1="478" x2="711" y2="478"/>
+              <text class="small-text" x="721" y="482">onbekend / niet geplaatst</text>
+              <line class="route" x1="675" y1="503" x2="711" y2="503"/>
+              <text class="small-text" x="721" y="507">voorgestelde route-as</text>
+            </g>
+          </svg>
+        </div>
+        <div class="panel-head"><span class="micro">Solid = nominal source footprint · dashed = concept only · dotted = unresolved</span></div>
+      </div>
+
+      <aside class="side" aria-label="Bron, aannames en open punten">
+        <section class="card" id="editControls" aria-label="Lokale layoutinstellingen">
+          <h3>Layout aanpassen · lokaal</h3>
+          <p>Sleep het midden van de U om haar te verplaatsen; sleep de <strong>mintkleurige handgrepen</strong> om dwarsdeel en zijarmen direct te vervormen. De handgrepen werken ook met pijltjestoetsen. Of vul de maatvelden in en klik <strong>PAS CONSOLE-U TOE</strong>. De opening blijft naar de operator; LIFE/COMMS blijven losse diagrammarkers.</p>
+          <div class="control-buttons">
+            <button id="resetLayout" class="secondary" type="button">HERSTEL STARTLAYOUT</button>
+            <button id="exportLayout" type="button">EXPORTEER JSON</button>
+          </div>
+          <fieldset>
+            <legend>Console U · X/Z zijn linkerbovenhoek dwarsdeel (m)</legend>
+            <div class="control-grid">
+              <label for="consoleX">X (m)<input id="consoleX" type="number" min="0" step="0.0001" value="0.5477"></label>
+              <label for="consoleZ">Z (m)<input id="consoleZ" type="number" min="1.2" step="0.0001" value="4.80"></label>
+              <label for="consoleWidth">Breedte dwarsdeel (m)<input id="consoleWidth" type="number" min="0.8" step="0.0001" value="4.10"></label>
+              <label for="consoleDepth">Diepte dwarsdeel (m)<input id="consoleDepth" type="number" min="0.55" step="0.0001" value="1.20"></label>
+              <label for="consoleReturnWidth">Breedte zijarm (m)<input id="consoleReturnWidth" type="number" min="0.2" step="0.0001" value="0.8778"></label>
+              <label for="consoleReturnDepth">Uitloop naar operator (m)<input id="consoleReturnDepth" type="number" min="0.2" step="0.0001" value="1.20"></label>
+            </div>
+            <button id="applyConsole" class="apply-console" type="button">PAS CONSOLE-U TOE</button>
+          </fieldset>
+          <fieldset>
+            <legend>Life-support · centrum in plan (m)</legend>
+            <div class="control-grid">
+              <label for="lifeX">X (m)<input id="lifeX" type="number" min="0.125" step="0.0001" value="1.1905"></label>
+              <label for="lifeZ">Z (m)<input id="lifeZ" type="number" min="0.25" step="0.0001" value="4.378"></label>
+              <label for="lifeRotation">Draaiing in plan (°)<input id="lifeRotation" type="number" min="-180" max="180" step="0.1" value="90"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Communications · centrum in plan (m)</legend>
+            <div class="control-grid">
+              <label for="commsX">X (m)<input id="commsX" type="number" min="0.125" step="0.0001" value="4.014"></label>
+              <label for="commsZ">Z (m)<input id="commsZ" type="number" min="0.25" step="0.0001" value="4.3609"></label>
+              <label for="commsRotation">Draaiing in plan (°)<input id="commsRotation" type="number" min="-180" max="180" step="0.1" value="-90"></label>
+            </div>
+          </fieldset>
+          <p id="editStatus" role="status" aria-live="polite">Sleepbare posities zijn aannames; draaien gebeurt in het plattegrondvlak, niet als camerayaw. Verplaatsen van de console neemt markers mee; resizen laat markerposities staan.</p>
+          <p id="fitStatus" class="muted" aria-live="polite">De schermmarkeringen zijn niet op SKU-schaal.</p>
+          <section id="jsonExportPanel" class="json-export-panel" aria-labelledby="jsonExportHeading" hidden>
+            <h3 id="jsonExportHeading">JSON staat klaar</h3>
+            <p>Kopieer de JSON hieronder of klik de downloadlink. Als de previewomgeving downloads blokkeert, kun je de tekst selecteren en kopiëren.</p>
+            <textarea id="jsonExportText" rows="14" readonly spellcheck="false" aria-label="Geëxporteerde huidige conceptinstellingen als JSON"></textarea>
+            <div class="control-buttons">
+              <button id="copyJson" type="button">KOPIEER JSON</button>
+              <a id="downloadJsonLink" class="download-link" href="#" download="o01-adjustable-nominal-layout.json">DOWNLOAD JSON</a>
+              <button id="closeJson" class="secondary" type="button">SLUIT JSON</button>
+            </div>
+          </section>
+        </section>
+        <section class="card">
+          <h3>Rastermeting · bronvlak</h3>
+          <p>Plattegrond: <span class="metric">plattegrond-v0.7.2.png</span> · 1875 × 1545 px.</p>
+          <p>SHA-256: <span class="metric">60f6d7e14156bafe700037d54de9fe3c53dbe4ff63bfce9bea529384215c92aa</span>.</p>
+          <p>Bron-schaal: <span class="metric">217,5 px / 5 m = 43,5 px/m</span>.</p>
+          <p>O-01-contour: <span class="metric">226 × 261 px = 5,1954 × 6,000 m</span>.</p>
+          <p class="muted">Alleen de nominale bronrastercontour. De plaat zegt zelf dat dit geen aparte goedgekeurde maattekening is; geen netto binnenmaat of locatie-survey.</p>
+        </section>
+        <section class="card">
+          <h3>Startlayout-aannames · resetwaarden</h3>
+          <p>Deze bullets beschrijven de startlayout; de huidige bewerkbare posities staan in de tekening en invoervelden en blijven lokale conceptaannames.</p>
+          <ul class="assumption-list">
+            <li>Console-U gecentreerd op de wand tegenover T-02; voorlopig dwarsdeel 4,10 × 1,20 m vanaf Z=4,80 m, met zijarmen van 0,8778 m breed × 1,20 m uitloop. De achterrand blijft binnen de nominale contour; alle maten zijn ontwerp-aannames, niet opgemeten.</li>
+            <li>LIFE en COMMS staan op de aangenomen zijarmen op de posities en planrotaties uit de aangeleverde JSON; die plaatsing is hier bewust behouden. De getekende marge is alleen indicatief en geen hardware-fitcheck.</li>
+            <li>Vier functie-markers links→rechts: life-support, route, primary, comms. Hun rechthoeken zijn diagram-symbolen, geen scherm-SKU-maten.</li>
+            <li>Toetsenbord-/tray-marker en operatorzone staan op één middenas; geen fysieke stoelpositie of eye point afgeleid.</li>
+            <li>De getekende toegangslijn is alleen een routevoorstel; vrije breedte, deurzwaai en botsing met stoel/console zijn niet gevalideerd.</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h3>Bewust open gelaten</h3>
+          <ul class="open-list">
+            <li>Netto wandmaten, wanddikte, vrije deurmaat, deurzwaai, obstakels en draagvermogen.</li>
+            <li>De 2,94 m op de bron is alleen een hoogtelabel; vrije plafondhoogte is niet gemeten.</li>
+            <li>Werkelijke console/stoelmaat, serviceclearance en fysieke hardwarelocaties.</li>
+            <li>Viewport-/raamwand en camerastand staan niet op de bronplattegrond; niet ingetekend.</li>
+            <li>Computerstate blijft één tegelijk; IBM/HP/WINBOT-enveloppen zijn niet als gelijktijdige apparaten getekend.</li>
+            <li>OP-03 blijft een apart apparaat maar is niet geplaatst; SKU, steun en kabelruimte zijn open.</li>
+            <li>Geen 3D-camera, verborgen diepte of exacte links/rechts-yaw uit de frontafbeelding afgeleid.</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h3>Bronclassificatie</h3>
+          <p>De 5 m-schaalbalk kalibreert alleen het platte planraster. De buitencontour van 5,1954 × 6 m is daarom een reproduceerbare <strong>nominale tekeningmaat</strong>, geen bewezen O-01-as-built maat.</p>
+          <p>De console, stoelzone en schermposities zijn <strong>nieuwe aannames</strong> voor een volgende ontwerpbeoordeling. Dit bestand is een aparte conceptstudie; het verandert de geselecteerde art, screen masks, bestaande 2D-blockout of runtime niet.</p>
+          <div class="legend">
+            <span><i></i> Afgelezen uit de nominale planplaat</span>
+            <span><i class="assumed"></i> Nieuw voorstel; expliciet niet gemeten</span>
+            <span><i class="unknown"></i> Geen positie/maat ingevuld</span>
+            <span><i class="route-line"></i> Voorstel zonder clearance-validatie</span>
+          </div>
+        </section>
+      </aside>
+    </section>
+    <p class="foot">Interne reviewstudie v0.1 · niet voor fysieke fit, bouw, safety approval of runtime-integratie. Review alleen op indelingslogica; vervang aannames pas na gezaghebbende maat-/hardwaregegevens.</p>
+  </main>
+  <script>
+    (() => {
+      "use strict";
+      const svg = document.querySelector("#layoutSvg");
+      const room = { x:120, y:150, width:5.195402, depth:6, scale:100 };
+      const initial = {
+        console:{x:(room.width-4.1)/2,z:4.8,width:4.1,depth:1.2,returnWidth:0.8778,returnDepth:1.2},
+        screens:{
+          life:{x:1.1905,z:4.378,rotation:90},
+          route:{x:2.2,z:5.45,rotation:0},
+          primary:{x:2.9,z:5.45,rotation:0},
+          comms:{x:4.014,z:4.3609,rotation:-90},
+        },
+      };
+      const copy = value => JSON.parse(JSON.stringify(value));
+      const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
+      const round = (value,digits=4) => Math.round(value*10**digits)/10**digits;
+      const format = value => Number(value).toFixed(4);
+      const formatSize = value => Number(value).toFixed(2);
+      const normalizeDegrees = value => {
+        const normalized=round(((value+180)%360+360)%360-180,1);
+        return normalized===-180&&value>0?180:normalized;
+      };
+      const diagramEdgeMarginTarget = 0.3;
+      const markerSizes = {
+        life:{width:0.5,depth:0.25},
+        route:{width:0.5,depth:0.25},
+        primary:{width:0.5,depth:0.29},
+        comms:{width:0.5,depth:0.25},
+      };
+      let model = copy(initial);
+      let drag = null;
+      let exportObjectUrl = null;
+      const consoleGroup = document.querySelector("#conceptConsole");
+      const consoleHandleGroup = document.querySelector("#consoleResizeHandles");
+      const consoleResizeHandles = [...document.querySelectorAll("#consoleResizeHandles [data-console-resize]")];
+      const consoleRect = document.querySelector("#consoleFootprint");
+      const consoleLabel = document.querySelector("#consoleLabel");
+      const keyboard = document.querySelector("#keyboardMarker");
+      const keyboardLabel = document.querySelector("#keyboardLabel");
+      const status = document.querySelector("#editStatus");
+      const fitStatus = document.querySelector("#fitStatus");
+
+      function setStatus(message) { status.textContent=message; }
+      function inputValue(id,fallback) {
+        const node=document.getElementById(id);
+        if(!node || node.value.trim()==="") return fallback;
+        const value=Number(node.value);
+        return Number.isFinite(value)?value:fallback;
+      }
+      function screenCenterSvg(point) {
+        return {x:room.x+point.x*room.scale,y:room.y+point.z*room.scale};
+      }
+      function screenHalfExtents(id,rotation=model.screens[id].rotation) {
+        const size=markerSizes[id],radians=rotation*Math.PI/180;
+        const cosine=Math.abs(Math.cos(radians)),sine=Math.abs(Math.sin(radians));
+        return {
+          x:(cosine*size.width+sine*size.depth)/2,
+          z:(sine*size.width+cosine*size.depth)/2,
+        };
+      }
+      function clampScreen(id,screen=model.screens[id]) {
+        const extent=screenHalfExtents(id,screen.rotation);
+        screen.x=round(clamp(screen.x,extent.x,room.width-extent.x),4);
+        screen.z=round(clamp(screen.z,extent.z,room.depth-extent.z),4);
+      }
+      function shiftScreens(dx,dz) {
+        for(const [id,screen] of Object.entries(model.screens)) {
+          screen.x+=dx;
+          screen.z+=dz;
+          clampScreen(id,screen);
+        }
+      }
+      function applyConsole(next) {
+        const old={...model.console};
+        const numeric=(value,fallback)=>Number.isFinite(Number(value))?Number(value):fallback;
+        const width=round(clamp(numeric(next.width,old.width),0.8,room.width),4);
+        const depth=round(clamp(numeric(next.depth,old.depth),0.55,room.depth-0.2),4);
+        const returnWidth=round(clamp(numeric(next.returnWidth,old.returnWidth),0.2,width/2),4);
+        const returnDepth=round(clamp(numeric(next.returnDepth,old.returnDepth),0.2,room.depth-depth),4);
+        const x=round(clamp(numeric(next.x,old.x),0,room.width-width),4);
+        const z=round(clamp(numeric(next.z,old.z),returnDepth,room.depth-depth),4);
+        const dx=x-old.x,dz=z-old.z;
+        model.console={x,z,width,depth,returnWidth,returnDepth};
+        const positionChanged=Math.abs(dx)>0.00005 || Math.abs(dz)>0.00005;
+        const sizeChanged=Math.abs(width-old.width)>0.00005 || Math.abs(depth-old.depth)>0.00005 || Math.abs(returnWidth-old.returnWidth)>0.00005 || Math.abs(returnDepth-old.returnDepth)>0.00005;
+        if(positionChanged) shiftScreens(dx,dz);
+        render();
+        return {positionChanged,sizeChanged};
+      }
+      function readConsoleFields() {
+        const old=model.console;
+        const result=applyConsole({
+          x:inputValue("consoleX",old.x),
+          z:inputValue("consoleZ",old.z),
+          width:inputValue("consoleWidth",old.width),
+          depth:inputValue("consoleDepth",old.depth),
+          returnWidth:inputValue("consoleReturnWidth",old.returnWidth),
+          returnDepth:inputValue("consoleReturnDepth",old.returnDepth),
+        });
+        if(result.positionChanged) setStatus("Console-U verplaatst; alle schermmarkers bewegen mee. X/Z verwijzen naar de linkerbovenhoek van het achterste dwarsdeel.");
+        else if(result.sizeChanged) setStatus("Console-U maten bijgewerkt; schermmarkerposities zijn niet automatisch herschaald.");
+        else setStatus("Consolecoördinaten bevestigd.");
+        return result;
+      }
+      function readScreenFields(id) {
+        const point=model.screens[id];
+        point.rotation=normalizeDegrees(inputValue(`${id}Rotation`,point.rotation));
+        point.x=inputValue(`${id}X`,point.x);
+        point.z=inputValue(`${id}Z`,point.z);
+        clampScreen(id,point);
+        render();
+        setStatus(`${id==="life"?"Life-support":"Communications"} bijgewerkt in het planvlak; dit is geen camera-yaw.`);
+      }
+      function syncInputs() {
+        const c=model.console;
+        const setBounds=(id,min,max)=>{
+          const input=document.getElementById(id);
+          input.min=String(round(min,4));
+          input.max=String(round(max,4));
+        };
+        for(const [id,value] of [["consoleX",c.x],["consoleZ",c.z],["consoleWidth",c.width],["consoleDepth",c.depth],["consoleReturnWidth",c.returnWidth],["consoleReturnDepth",c.returnDepth]]) document.getElementById(id).value=format(value);
+        setBounds("consoleX",0,room.width-c.width);
+        setBounds("consoleZ",c.returnDepth,room.depth-c.depth);
+        setBounds("consoleWidth",0.8,room.width);
+        setBounds("consoleDepth",0.55,room.depth-0.2);
+        setBounds("consoleReturnWidth",0.2,c.width/2);
+        setBounds("consoleReturnDepth",0.2,room.depth-c.depth);
+        for(const id of ["life","comms"]) {
+          const point=model.screens[id],extent=screenHalfExtents(id,point.rotation);
+          document.getElementById(`${id}X`).value=format(point.x);
+          document.getElementById(`${id}Z`).value=format(point.z);
+          document.getElementById(`${id}Rotation`).value=String(Math.round(point.rotation*10)/10);
+          setBounds(`${id}X`,extent.x,room.width-extent.x);
+          setBounds(`${id}Z`,extent.z,room.depth-extent.z);
+          setBounds(`${id}Rotation`,-180,180);
+        }
+      }
+      function consoleSegments(c=model.console) {
+        return [
+          {x:c.x,z:c.z,width:c.width,depth:c.depth},
+          {x:c.x,z:c.z-c.returnDepth,width:c.returnWidth,depth:c.returnDepth},
+          {x:c.x+c.width-c.returnWidth,z:c.z-c.returnDepth,width:c.returnWidth,depth:c.returnDepth},
+        ];
+      }
+      function checkScreenMargins() {
+        const outsideRoom=[],outsideConsole=[],nearEdge=[];
+        const segments=consoleSegments();
+        let minimumMargin=Infinity;
+        for(const [id,screen] of Object.entries(model.screens)) {
+          const extent=screenHalfExtents(id,screen.rotation);
+          const bounds={left:screen.x-extent.x,right:screen.x+extent.x,top:screen.z-extent.z,bottom:screen.z+extent.z};
+          if(bounds.left<-0.0001 || bounds.right>room.width+0.0001 || bounds.top<-0.0001 || bounds.bottom>room.depth+0.0001) outsideRoom.push(id.toUpperCase());
+          const segment=segments.find(part=>bounds.left>=part.x-0.0001 && bounds.right<=part.x+part.width+0.0001 && bounds.top>=part.z-0.0001 && bounds.bottom<=part.z+part.depth+0.0001);
+          if(!segment) {
+            outsideConsole.push(id.toUpperCase());
+            continue;
+          }
+          const margin=Math.max(0,Math.min(bounds.left-segment.x,segment.x+segment.width-bounds.right,bounds.top-segment.z,segment.z+segment.depth-bounds.bottom));
+          minimumMargin=Math.min(minimumMargin,margin);
+          if(margin<diagramEdgeMarginTarget-0.0001) nearEdge.push(id.toUpperCase());
+        }
+        return {outsideRoom,outsideConsole,nearEdge,minimumMargin:Number.isFinite(minimumMargin)?minimumMargin:null};
+      }
+      function render() {
+        const c=model.console;
+        const x=room.x+c.x*room.scale,y=room.y+c.z*room.scale;
+        const width=round(c.width*room.scale),depth=round(c.depth*room.scale);
+        const armWidth=round(c.returnWidth*room.scale),armLength=round(c.returnDepth*room.scale);
+        consoleGroup.setAttribute("transform",`translate(${x} ${y})`);
+        consoleHandleGroup.setAttribute("transform",`translate(${x} ${y})`);
+        consoleRect.setAttribute("d",`M0 ${-armLength} H${armWidth} V0 H${round(width-armWidth)} V${-armLength} H${width} V${depth} H0 Z`);
+        consoleLabel.textContent=width>=190?`CONSOLE U · ${formatSize(c.width)} × ${formatSize(c.depth)} m`:"CONSOLE U · aanname";
+        const keyboardX=Math.max(7,(width-55)/2),keyboardY=8;
+        keyboard.setAttribute("x",String(keyboardX));
+        keyboard.setAttribute("y",String(keyboardY));
+        keyboardLabel.setAttribute("x",String(keyboardX+27.5));
+        keyboardLabel.setAttribute("y",String(keyboardY+16));
+        for(const handle of consoleResizeHandles) {
+          const kind=handle.dataset.consoleResize,side=handle.dataset.side;
+          let hx,hy,value,min,max;
+          if(kind==="crossbarWidth") { hx=width; hy=-armLength/2; value=c.width; min=0.8; max=room.width-c.x; }
+          else if(kind==="crossbarDepth") { hx=width/2; hy=depth; value=c.depth; min=0.55; max=room.depth-c.z; }
+          else if(kind==="returnWidth") { hx=side==="left"?armWidth:width-armWidth; hy=-armLength/2; value=c.returnWidth; min=0.2; max=c.width/2; }
+          else { hx=armWidth/2; hy=-armLength; value=c.returnDepth; min=0.2; max=room.depth-c.depth; }
+          handle.setAttribute("cx",String(round(hx)));
+          handle.setAttribute("cy",String(round(hy)));
+          handle.setAttribute("aria-valuemin",String(round(min)));
+          handle.setAttribute("aria-valuemax",String(round(max)));
+          handle.setAttribute("aria-valuenow",String(round(value)));
+        }
+        for(const [id,point] of Object.entries(model.screens)) {
+          const group=document.querySelector(`#screen-${id}`);
+          const center=screenCenterSvg(point);
+          group.setAttribute("transform",`translate(${center.x} ${center.y})${id==="life"||id==="comms"?` rotate(${point.rotation})`:""}`);
+        }
+        syncInputs();
+        const margins=checkScreenMargins();
+        if(margins.outsideRoom.length) fitStatus.textContent=`Let op: ${margins.outsideRoom.join(", ")} ligt deels buiten de nominale plancontour; geen fysieke fit-validatie.`;
+        else if(margins.outsideConsole.length) fitStatus.textContent=`Let op: ${margins.outsideConsole.join(", ")} ligt deels in de open U of buiten een consolevlak; geen fysieke fit-validatie.`;
+        else if(margins.nearEdge.length) fitStatus.textContent=`Diagramnotitie: ${margins.nearEdge.join(", ")} heeft een kleinste getekende randmarge van ${formatSize(margins.minimumMargin)} m, onder de vrijblijvende ${formatSize(diagramEdgeMarginTarget)} m-richtlijn. Ingestelde markerposities blijven behouden; geen fysieke fit-validatie.`;
+        else fitStatus.textContent=`Alle vier schermsymbolen liggen binnen de U; kleinste diagramrandmarge ${formatSize(margins.minimumMargin)} m (richtlijn ≥ ${formatSize(diagramEdgeMarginTarget)} m; geen fysieke fit-validatie).`;
+      }
+      function moveConsole(x,z) {
+        applyConsole({...model.console,x,z});
+      }
+      function svgPoint(event) {
+        const point=svg.createSVGPoint();
+        point.x=event.clientX; point.y=event.clientY;
+        const matrix=svg.getScreenCTM();
+        return matrix?point.matrixTransform(matrix.inverse()):{x:room.x,y:room.y};
+      }
+      function roomPoint(point) { return {x:(point.x-room.x)/room.scale,z:(point.y-room.y)/room.scale}; }
+      function consoleHandlePlanPosition(kind,side,c=model.console) {
+        if(kind==="crossbarWidth") return {x:c.x+c.width,z:c.z-c.returnDepth/2};
+        if(kind==="crossbarDepth") return {x:c.x+c.width/2,z:c.z+c.depth};
+        if(kind==="returnWidth") return {x:c.x+(side==="left"?c.returnWidth:c.width-c.returnWidth),z:c.z-c.returnDepth/2};
+        return {x:c.x+c.returnWidth/2,z:c.z-c.returnDepth};
+      }
+      function resizeConsoleHandle(kind,side,position) {
+        const c=model.console,next={...c},localX=position.x-c.x,localZ=position.z-c.z;
+        if(kind==="crossbarWidth") next.width=localX;
+        else if(kind==="crossbarDepth") next.depth=localZ;
+        else if(kind==="returnWidth") next.returnWidth=side==="left"?localX:c.width-localX;
+        else if(kind==="returnDepth") next.returnDepth=-localZ;
+        return applyConsole(next);
+      }
+      function consoleResizeDescription(kind,side) {
+        if(kind==="crossbarWidth") return "breedte dwarsdeel";
+        if(kind==="crossbarDepth") return "diepte dwarsdeel";
+        if(kind==="returnWidth") return `breedte ${side==="left"?"linker":"rechter"} zijarm`;
+        return "uitloop zijarmen";
+      }
+
+      function resetLayout() {
+        model=copy(initial);
+        render();
+        setStatus("Startlayout hersteld. Geen exportbestand opgeslagen.");
+      }
+      document.querySelectorAll("#consoleX,#consoleZ,#consoleWidth,#consoleDepth,#consoleReturnWidth,#consoleReturnDepth").forEach(node=>node.addEventListener("change",readConsoleFields));
+      for(const id of ["life","comms"]) for(const suffix of ["X","Z","Rotation"]) document.getElementById(`${id}${suffix}`).addEventListener("change",()=>readScreenFields(id));
+      document.querySelector("#applyConsole").addEventListener("click",()=>{
+        readConsoleFields();
+        setStatus("Console-U toegepast; dwarsdeel en zijarmen tonen de ingevoerde maten. De hoeken blijven haaks.");
+      });
+      document.querySelector("#resetLayout").addEventListener("click",resetLayout);
+      svg.addEventListener("keydown",event=>{
+        const handle=event.target instanceof Element?event.target.closest("[data-console-resize]"):null;
+        if(!handle) return;
+        const kind=handle.dataset.consoleResize,next={...model.console},step=event.shiftKey?0.1:0.01;
+        let handled=true;
+        if(kind==="crossbarWidth"||kind==="returnWidth") {
+          if(event.key==="ArrowRight") next[kind==="crossbarWidth"?"width":"returnWidth"]+=step;
+          else if(event.key==="ArrowLeft") next[kind==="crossbarWidth"?"width":"returnWidth"]-=step;
+          else handled=false;
+        } else if(kind==="crossbarDepth") {
+          if(event.key==="ArrowDown") next.depth+=step;
+          else if(event.key==="ArrowUp") next.depth-=step;
+          else handled=false;
+        } else {
+          if(event.key==="ArrowUp") next.returnDepth+=step;
+          else if(event.key==="ArrowDown") next.returnDepth-=step;
+          else handled=false;
+        }
+        if(!handled) return;
+        event.preventDefault();
+        const result=applyConsole(next);
+        setStatus(`${consoleResizeDescription(kind,handle.dataset.side)} ${result.sizeChanged?"aangepast":"tegen een maatgrens begrensd"}; U-hoeken blijven haaks.`);
+      });
+
+      svg.addEventListener("pointerdown",event=>{
+        const target=event.target instanceof Element?event.target:null;
+        if(!target) return;
+        const point=svgPoint(event),position=roomPoint(point);
+        const resizeHandle=target.closest("[data-console-resize]");
+        const screenGroup=target.closest("[data-screen-id]");
+        if(resizeHandle) {
+          const kind=resizeHandle.dataset.consoleResize,side=resizeHandle.dataset.side,handlePosition=consoleHandlePlanPosition(kind,side);
+          drag={type:"console-resize",kind,side,offsetX:position.x-handlePosition.x,offsetZ:position.z-handlePosition.z};
+        } else if(screenGroup) {
+          const id=screenGroup.dataset.screenId,screen=model.screens[id];
+          if(target.closest(".rotation-handle,.rotation-hit-area")) drag={type:"rotate",id};
+          else drag={type:"screen",id,offsetX:position.x-screen.x,offsetZ:position.z-screen.z};
+        } else if(target.closest("#conceptConsole")) {
+          drag={type:"console",offsetX:position.x-model.console.x,offsetZ:position.z-model.console.z};
+        }
+        if(drag) { svg.setPointerCapture(event.pointerId); event.preventDefault(); }
+      });
+      svg.addEventListener("pointermove",event=>{
+        if(!drag) return;
+        const point=svgPoint(event),position=roomPoint(point);
+        if(drag.type==="console-resize") resizeConsoleHandle(drag.kind,drag.side,{x:position.x-drag.offsetX,z:position.z-drag.offsetZ});
+        else if(drag.type==="console") moveConsole(position.x-drag.offsetX,position.z-drag.offsetZ);
+        else if(drag.type==="screen") {
+          const screen=model.screens[drag.id];
+          screen.x=position.x-drag.offsetX;
+          screen.z=position.z-drag.offsetZ;
+          clampScreen(drag.id,screen);
+          render();
+        } else if(drag.type==="rotate") {
+          const screen=model.screens[drag.id],center=screenCenterSvg(screen);
+          screen.rotation=normalizeDegrees(Math.atan2(point.y-center.y,point.x-center.x)*180/Math.PI+90);
+          clampScreen(drag.id,screen);
+          render();
+        }
+      });
+      function endDrag(event) {
+        if(!drag) return;
+        const ended=drag,kind=ended.type,id=ended.id;
+        drag=null;
+        if(svg.hasPointerCapture(event.pointerId)) svg.releasePointerCapture(event.pointerId);
+        if(kind==="console") setStatus("Console-U en schermmarkers verplaatst. X/Z verwijzen naar de linkerbovenhoek van het achterste dwarsdeel.");
+        else if(kind==="console-resize") setStatus(`${consoleResizeDescription(ended.kind,ended.side)} aangepast; de U-hoeken blijven exact haaks en markerposities zijn niet herschaald.`);
+        else if(kind==="rotate") setStatus(`${id==="life"?"Life-support":"Communications"} gedraaid in het planvlak; geen camera-yaw.`);
+        else setStatus(`${id==="life"?"Life-support":"Communications"} verplaatst; positie blijft een concept-aanname.`);
+      }
+      svg.addEventListener("pointerup",endDrag);
+      svg.addEventListener("pointercancel",endDrag);
+
+      function getDocument() {
+        const screens={};
+        for(const [id,point] of Object.entries(model.screens)) screens[id]={x_m:round(point.x,4),z_m:round(point.z,4),rotation_in_plan_degrees:round(point.rotation,1),meaning:"diagram marker only; not a physical device pose"};
+        const marginCheck=checkScreenMargins();
+        return {
+          schema:"beacon9-o01-adjustable-nominal-layout/2",
+          source:{file:"plattegrond-v0.7.2.png",sha256:"60f6d7e14156bafe700037d54de9fe3c53dbe4ff63bfce9bea529384215c92aa",classification:"nominal source raster, not site survey"},
+          coordinate_system:{origin:"room outline upper-left",x:"right",z:"down",unit:"nominal plan metres",rotation_positive:"clockwise in displayed plan; not camera yaw"},
+          nominal_room:{width_m:room.width,depth_m:room.depth,physical_clear_dimensions_verified:false},
+          console:{
+            shape:"U",
+            open_side:"toward operator; decreasing plan Z",
+            x_m:round(model.console.x,4),
+            z_m:round(model.console.z,4),
+            width_m:round(model.console.width,4),
+            depth_m:round(model.console.depth,4),
+            rear_crossbar:{width_m:round(model.console.width,4),depth_m:round(model.console.depth,4)},
+            return_arms:{
+              width_m:round(model.console.returnWidth,4),
+              depth_m:round(model.console.returnDepth,4),
+              left:{x_m:round(model.console.x,4),z_m:round(model.console.z-model.console.returnDepth,4)},
+              right:{x_m:round(model.console.x+model.console.width-model.console.returnWidth,4),z_m:round(model.console.z-model.console.returnDepth,4)},
+            },
+            outer_envelope:{x_m:round(model.console.x,4),z_m:round(model.console.z-model.console.returnDepth,4),width_m:round(model.console.width,4),depth_m:round(model.console.depth+model.console.returnDepth,4)},
+            status:"user-adjustable U-console design assumption; not measured",
+          },
+          diagram_check:{
+            target_minimum_screen_edge_margin_m:diagramEdgeMarginTarget,
+            visual_margin_target_is_advisory:true,
+            current_minimum_screen_symbol_gap_m:marginCheck.minimumMargin===null?null:round(marginCheck.minimumMargin,4),
+            outside_nominal_room:marginCheck.outsideRoom,
+            outside_console_footprint:marginCheck.outsideConsole,
+            below_visual_margin_target:marginCheck.nearEdge,
+            interpretation:"screen-symbol edges versus modeled U segments only; 0.30 m visual margin target is advisory; not SKU or physical clearance validation",
+          },
+          screens,
+          camera_yaw_degrees:null,
+          limitations:["Console crossbar, side returns, and screen positions are editable concept assumptions only.","The U side returns point toward the assumed operator zone; their dimensions are not measured.","Rotations affect diagram symbols in the plan plane; they are not camera yaw.","The nominal plan outline and scale are not as-built dimensions or clearance validation.","Computer bay, viewport wall, service clearance, and OP-03 placement remain unresolved."]
+        };
+      }
+      document.querySelector("#exportLayout").addEventListener("click",()=>{
+        const data=JSON.stringify(getDocument(),null,2),link=document.querySelector("#downloadJsonLink"),panel=document.querySelector("#jsonExportPanel");
+        document.querySelector("#jsonExportText").value=data;
+        if(exportObjectUrl) URL.revokeObjectURL(exportObjectUrl);
+        try {
+          exportObjectUrl=URL.createObjectURL(new Blob([data],{type:"application/json"}));
+          link.href=exportObjectUrl;
+        } catch {
+          exportObjectUrl=null;
+          link.href=`data:application/json;charset=utf-8,${encodeURIComponent(data)}`;
+        }
+        link.download="o01-adjustable-nominal-layout.json";
+        panel.hidden=false;
+        setStatus("JSON staat in het paneel en is klaar om te kopiëren. Klik Download JSON; als de browser dit blokkeert, kopieer de zichtbare tekst.");
+        panel.scrollIntoView({behavior:"smooth",block:"nearest"});
+      });
+      document.querySelector("#copyJson").addEventListener("click",async()=>{
+        const textarea=document.querySelector("#jsonExportText");
+        textarea.focus();
+        textarea.select();
+        textarea.setSelectionRange(0,textarea.value.length);
+        try {
+          await navigator.clipboard.writeText(textarea.value);
+          setStatus("JSON naar het klembord gekopieerd.");
+        } catch {
+          let copied=false;
+          try { copied=document.execCommand("copy"); } catch {}
+          setStatus(copied?"JSON naar het klembord gekopieerd.":"JSON-tekst is geselecteerd; gebruik Ctrl+C of Cmd+C om te kopiëren.");
+        }
+      });
+      document.querySelector("#downloadJsonLink").addEventListener("click",()=>{
+        setStatus("Download aangevraagd. Verschijnt er geen bestand, kopieer dan de zichtbare JSON-tekst.");
+      });
+      document.querySelector("#closeJson").addEventListener("click",()=>{
+        document.querySelector("#jsonExportPanel").hidden=true;
+        setStatus("JSON-paneel gesloten. Klik EXPORTEER JSON om het opnieuw te openen.");
+      });
+      window.O01LayoutConcept=Object.freeze({
+        getDocument,
+        reset:resetLayout,
+        setConsole:patch=>applyConsole({...model.console,...(patch||{})}),
+        setScreen:(id,patch={})=>{
+          if(!["life","comms"].includes(id)) throw new Error(`screen ${id} is not an editable marker`);
+          patch=patch||{};
+          const screen=model.screens[id];
+          for(const key of ["x","z"]) if(patch[key]!==undefined&&Number.isFinite(Number(patch[key]))) screen[key]=Number(patch[key]);
+          if(patch.rotation!==undefined&&Number.isFinite(Number(patch.rotation))) screen.rotation=normalizeDegrees(Number(patch.rotation));
+          clampScreen(id,screen);
+          render();
+        },
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
